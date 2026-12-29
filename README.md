@@ -5,6 +5,7 @@ A list of **190 sandboxes, agent VMs and compute providers for AI agents**, with
 - Browse and filter: [AI agent sandbox directory](https://ihatereading.in/ai-agent-sandboxes)
 - Estimate your monthly bill: [sandbox cost calculator](https://ihatereading.in/ai-agent-sandboxes/cost-calculator)
 - Machine-readable data: [`providers.json`](providers.json)
+- Free price API and MCP server: [`api/`](api/README.md)
 
 Last updated: 29 December 2026. Prices change often and not every row was rechecked on that date, so confirm on the provider's own page before you buy.
 

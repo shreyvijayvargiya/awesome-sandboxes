@@ -1,0 +1,420 @@
+{
+  "recordedAt": "2026-12-29",
+  "providers": [
+    {
+      "id": "e2b",
+      "name": "E2B",
+      "pricingUrl": "https://e2b.dev/pricing",
+      "billing": "running",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.0504,
+        "gibHour": 0.0162
+      },
+      "watch": [
+        "$0.000014/s",
+        "$0.0000045/s"
+      ],
+      "note": ""
+    },
+    {
+      "id": "daytona",
+      "name": "Daytona",
+      "pricingUrl": "https://www.daytona.io/pricing",
+      "billing": "running",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.0353,
+        "gibHour": 0.0113
+      },
+      "watch": [
+        "$0.0706",
+        "$0.0113"
+      ],
+      "note": "On-demand rate of the lowest CPU tier, where one core is 2 vCPUs. Faster CPU tiers cost more."
+    },
+    {
+      "id": "modal-sandboxes",
+      "name": "Modal Sandboxes",
+      "pricingUrl": "https://modal.com/pricing",
+      "billing": "running",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.07096,
+        "gibHour": 0.024
+      },
+      "watch": [
+        "$0.00003942",
+        "$0.00000667"
+      ],
+      "note": "Modal prices a physical core (2 vCPUs)."
+    },
+    {
+      "id": "northflank-sandboxes",
+      "name": "Northflank Sandboxes",
+      "pricingUrl": "https://northflank.com/pricing",
+      "billing": "running",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.01667,
+        "gibHour": 0.00833
+      },
+      "watch": [
+        "$0.01667",
+        "$0.00833"
+      ],
+      "note": ""
+    },
+    {
+      "id": "vercel-sandbox",
+      "name": "Vercel Sandbox",
+      "pricingUrl": "https://vercel.com/docs/vercel-sandbox/pricing",
+      "billing": "active",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.128,
+        "gibHour": 0.0212
+      },
+      "watch": [
+        "$0.128/hour",
+        "$0.0212/GB-hour"
+      ],
+      "note": "CPU is billed on active time; estimates leave out memory billed while idle."
+    },
+    {
+      "id": "cloudflare-sandbox",
+      "name": "Cloudflare Sandbox",
+      "pricingUrl": "https://developers.cloudflare.com/containers/pricing/",
+      "billing": "active",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.072,
+        "gibHour": 0.009
+      },
+      "watch": [
+        "$0.000020",
+        "$0.0000025"
+      ],
+      "note": "Needs the Workers Paid plan. Disk is extra."
+    },
+    {
+      "id": "fly-io-sprites",
+      "name": "Fly.io Sprites",
+      "pricingUrl": "https://fly.io/sprites/",
+      "billing": "active",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.0385,
+        "gibHour": 0.021875
+      },
+      "watch": [
+        "$0.0385",
+        "$0.021875"
+      ],
+      "note": ""
+    },
+    {
+      "id": "upstash-box",
+      "name": "Upstash Box",
+      "pricingUrl": "https://upstash.com/pricing/box",
+      "billing": "active",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.1,
+        "gibHour": 0
+      },
+      "watch": [
+        "$0.10peractiveCPUhour"
+      ],
+      "note": "Billed per active CPU-hour; RAM is free."
+    },
+    {
+      "id": "agent-37",
+      "name": "Agent 37",
+      "pricingUrl": "https://www.agent37.com/pricing",
+      "billing": "running",
+      "rate": {
+        "type": "size",
+        "hour": 0.0065,
+        "vcpu": 2,
+        "gib": 4
+      },
+      "watch": [
+        "$0.0065"
+      ],
+      "note": "Shared compute."
+    },
+    {
+      "id": "blaxel",
+      "name": "Blaxel",
+      "pricingUrl": "https://blaxel.ai/pricing",
+      "billing": "active",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0,
+        "gibHour": 0.0414
+      },
+      "watch": [
+        "$0.0000115/GBRAM"
+      ],
+      "note": "Billed by allocated memory while active; CPU scales with it."
+    },
+    {
+      "id": "beam",
+      "name": "Beam",
+      "pricingUrl": "https://www.beam.cloud/pricing",
+      "billing": "running",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.05,
+        "gibHour": 0.01
+      },
+      "watch": [
+        "$0.05/hr",
+        "$0.01/hr"
+      ],
+      "note": "Performance tier, the default for new accounts."
+    },
+    {
+      "id": "docker-cloud-sandboxes",
+      "name": "Docker Cloud Sandboxes",
+      "pricingUrl": "https://www.docker.com/products/docker-sandboxes/",
+      "billing": "running",
+      "rate": {
+        "type": "size",
+        "hour": 0.14,
+        "vcpu": 2,
+        "gib": 4
+      },
+      "watch": [
+        "$0.14"
+      ],
+      "note": ""
+    },
+    {
+      "id": "freestyle",
+      "name": "Freestyle",
+      "pricingUrl": "https://www.freestyle.sh/pricing",
+      "billing": "running",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.04032,
+        "gibHour": 0.0129
+      },
+      "watch": [
+        "$0.04032",
+        "$0.0129"
+      ],
+      "note": "Usage rate; paid plans have a monthly fee."
+    },
+    {
+      "id": "digitalocean-harness-runtime",
+      "name": "DigitalOcean Harness Runtime",
+      "pricingUrl": "https://www.digitalocean.com/pricing/harness-runtime",
+      "billing": "active",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.044,
+        "gibHour": 0.0095
+      },
+      "watch": [
+        "$0.044",
+        "$0.0095"
+      ],
+      "note": ""
+    },
+    {
+      "id": "aws-bedrock-agentcore",
+      "name": "AWS Bedrock AgentCore",
+      "pricingUrl": "https://aws.amazon.com/bedrock/agentcore/pricing/",
+      "billing": "active",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.1276,
+        "gibHour": 0.0169
+      },
+      "watch": [
+        "$0.1276",
+        "$0.0169"
+      ],
+      "note": "Runtime v2 on ARM, consumption pricing. x86 costs more."
+    },
+    {
+      "id": "codewire",
+      "name": "Codewire",
+      "pricingUrl": "https://codewire.sh/pricing",
+      "billing": "running",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.01,
+        "gibHour": 0.005
+      },
+      "watch": [
+        "$0.01",
+        "$0.005"
+      ],
+      "note": "Shared VM; disk is extra."
+    },
+    {
+      "id": "chalk-compute",
+      "name": "Chalk",
+      "pricingUrl": "https://chalk.ai/pricing",
+      "billing": "running",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.0249,
+        "gibHour": 0.008
+      },
+      "watch": [
+        "$0.0249",
+        "$0.0080"
+      ],
+      "note": "Preemptible rate. Non-preemptible is three times higher."
+    },
+    {
+      "id": "pandastack",
+      "name": "PandaStack",
+      "pricingUrl": "https://www.pandastack.ai/pricing",
+      "billing": "active",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.054,
+        "gibHour": 0.0162
+      },
+      "watch": [
+        "$0.054",
+        "$0.0162"
+      ],
+      "note": ""
+    },
+    {
+      "id": "inngest-sandboxes",
+      "name": "Inngest Sandboxes",
+      "pricingUrl": "https://www.inngest.com/pricing",
+      "billing": "running",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.0396,
+        "gibHour": 0.0108
+      },
+      "watch": [
+        "$0.0396",
+        "$0.0108"
+      ],
+      "note": ""
+    },
+    {
+      "id": "superserve",
+      "name": "Superserve",
+      "pricingUrl": "https://superserve.ai/pricing",
+      "billing": "running",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.0504,
+        "gibHour": 0.0162
+      },
+      "watch": [
+        "$0.0504",
+        "$0.0162"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hyperbrowser-sandboxes",
+      "name": "Hyperbrowser Sandboxes",
+      "pricingUrl": "https://www.hyperbrowser.ai/sandboxes",
+      "billing": "running",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.045,
+        "gibHour": 0.015
+      },
+      "watch": [
+        "$0.045/vCPU-hour",
+        "$0.015/GiB-hour"
+      ],
+      "note": ""
+    },
+    {
+      "id": "mastra-platform",
+      "name": "Mastra Platform",
+      "pricingUrl": "https://mastra.ai/pricing",
+      "billing": "running",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.25,
+        "gibHour": 0.25
+      },
+      "watch": [
+        "$0.25/GB-hour",
+        "$0.25/vCPU-hour"
+      ],
+      "note": "Price beyond the plan's included usage."
+    },
+    {
+      "id": "exe-dev",
+      "name": "exe.dev",
+      "pricingUrl": "https://exe.dev/pricing",
+      "billing": "running",
+      "rate": {
+        "type": "size",
+        "hour": 0.105,
+        "vcpu": 2,
+        "gib": 4
+      },
+      "watch": [
+        "$0.105/hour"
+      ],
+      "note": "Hourly price of a 2 vCPU / 4 GB pool."
+    },
+    {
+      "id": "together-code-sandbox",
+      "name": "Together Code Sandbox",
+      "pricingUrl": "https://www.together.ai/pricing",
+      "billing": "running",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.0446,
+        "gibHour": 0.0149
+      },
+      "watch": [
+        "$0.0446",
+        "$0.0149"
+      ],
+      "note": ""
+    },
+    {
+      "id": "novita-agent-sandbox",
+      "name": "Novita Agent Sandbox",
+      "pricingUrl": "https://novita.ai/docs/guides/sandbox-pricing",
+      "billing": "running",
+      "rate": {
+        "type": "resources",
+        "vcpuHour": 0.03528,
+        "gibHour": 0.01152
+      },
+      "watch": [
+        "$0.03528",
+        "$0.01152"
+      ],
+      "note": ""
+    },
+    {
+      "id": "morph-cloud",
+      "name": "Morph Cloud",
+      "pricingUrl": "https://cloud.morph.so/web/pricing",
+      "billing": "running",
+      "rate": {
+        "type": "unit",
+        "unitHour": 0.05,
+        "vcpu": 1,
+        "gib": 4
+      },
+      "watch": [
+        "$0.05",
+        "1vCPU-hour+4GBRAM-hours"
+      ],
+      "note": "Billed in MCUs: the larger of vCPUs and RAM / 4 GB."
+    }
+  ]
+}
