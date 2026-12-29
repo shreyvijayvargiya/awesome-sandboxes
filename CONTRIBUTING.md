@@ -27,7 +27,10 @@ npm test
 
 ## Prices
 
-- `pricing.sourceQuote`: the exact text on `pricingUrl` that shows the price, at most 15 words. The checker looks for it.
+- `website`: the product's homepage. The pricing page goes in `pricingUrl`.
+- `pricing.sourceQuote`: the exact text on `pricingUrl` that states one price, at most 15 words. The checker looks for it. The build rejects quotes that repeat a word or number, start or end mid-phrase, hold two prices or include navigation words such as Deploy, Popular, Monthly or Hourly.
+- `priceSource`: `pricing_page`, `docs`, `product_page` or `blog`. `null` without a quote. A blog price is never `comparable`.
+- A figure from a savings calculator, another product or a free credit is not the price.
 - `watch`: other strings on the same page that must still be there, such as the memory rate.
 - `rate`: how the price scales. `{"type":"resources","vcpuHour":0.05,"gibHour":0.016}`, or `{"type":"size","hour":0.16,"vcpu":2,"gib":4}` for a fixed size.
 - `pricing.hourly2x4`: the hourly price of 2 vCPU / 4 GB from that rate, in the listed currency.

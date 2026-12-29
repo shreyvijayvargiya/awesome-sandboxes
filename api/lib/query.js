@@ -45,8 +45,9 @@ export const filterProviders = (providers, f) =>
 			(!f.q || matches(p, f.q)) &&
 			(!f.category || p.category === f.category) &&
 			(!f.billing || p.billing === f.billing) &&
+			(!f.priceSource || p.priceSource === f.priceSource) &&
 			// Unknown (null) matches neither true nor false.
-			["gpu", "openSource", "selfHostable", "mcpServer"].every((k) => f[k] === undefined || p[k] === f[k]) &&
+			["gpu", "openSource", "selfHostable", "mcpServer", "priced"].every((k) => f[k] === undefined || p[k] === f[k]) &&
 			(f.freeTier === undefined || Boolean(p.freeTier) === f.freeTier) &&
 			(f.maxHourly === undefined || (p.hourly2vcpu4gb !== null && p.hourly2vcpu4gb <= f.maxHourly)) &&
 			(!f.region || (p.regions || []).some((r) => r.toLowerCase() === f.region.toLowerCase())) &&

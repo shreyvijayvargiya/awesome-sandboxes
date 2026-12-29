@@ -1,7 +1,7 @@
 {
   "id": "gravix-layer",
   "name": "Gravix Layer",
-  "website": "https://gravixlayer.com/pricing",
+  "website": "https://gravixlayer.com",
   "pricingUrl": "https://gravixlayer.com/pricing",
   "docsUrl": null,
   "githubUrl": "https://github.com/gravixlayer/gravixlayer-python",
@@ -32,8 +32,9 @@
     "hourly2x4": 0.1256,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.0436 per vCPU / hou"
+    "sourceQuote": "$0.0436 per vCPU / hour"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

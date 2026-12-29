@@ -1,7 +1,7 @@
 {
   "id": "freestyle",
   "name": "Freestyle",
-  "website": "https://www.freestyle.sh/pricing",
+  "website": "https://www.freestyle.sh",
   "pricingUrl": "https://www.freestyle.sh/pricing",
   "docsUrl": "https://www.freestyle.sh/docs",
   "githubUrl": "https://github.com/freestyle-sh/adorable",
@@ -29,8 +29,9 @@
     "hourly2x4": 0.1322,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "Included Hour of vCPU $0.04032 200 per month Hour"
+    "sourceQuote": "vCPU $0.04032"
   },
+  "priceSource": "pricing_page",
   "notes": "Usage rate; paid plans have a monthly fee.",
   "comparable": true,
   "checkMode": "http",
@@ -40,7 +41,6 @@
     "gibHour": 0.0129
   },
   "watch": [
-    "$0.04032",
     "$0.0129"
   ],
   "recordedAt": "2026-12-29",

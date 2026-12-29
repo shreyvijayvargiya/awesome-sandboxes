@@ -33,8 +33,9 @@
     "hourly2x4": 0.0065,
     "currency": "USD",
     "unit": "per 2 vCPU / 4 GB sandbox hour",
-    "sourceQuote": "4 GB 4 GB $0.0065 4 8 GB 6"
+    "sourceQuote": "$0.0065"
    },
+   "priceSource": "pricing_page",
    "notes": "Shared compute.",
    "comparable": false,
    "checkMode": "http",
@@ -45,7 +46,7 @@
     "gib": 4
    },
    "watch": [
-    "$0.0065"
+    "USD / hour"
    ],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
@@ -83,6 +84,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -94,7 +96,7 @@
   {
    "id": "agnt-sandbox",
    "name": "AGNT Sandbox",
-   "website": "https://agnt.gg/pricing",
+   "website": "https://agnt.gg",
    "pricingUrl": "https://agnt.gg/pricing",
    "docsUrl": "https://agnt.gg/docs/",
    "githubUrl": "https://github.com/agnt-gg/agnt",
@@ -124,6 +126,7 @@
     "unit": "monthly plan",
     "sourceQuote": "remote runs from $29/mo"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -165,6 +168,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -206,6 +210,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -247,6 +252,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -258,7 +264,7 @@
   {
    "id": "amazon-workspaces-for-ai-agents",
    "name": "Amazon WorkSpaces for AI agents",
-   "website": "https://aws.amazon.com/workspaces/applications/pricing/",
+   "website": "https://aws.amazon.com/workspaces/applications/",
    "pricingUrl": "https://aws.amazon.com/workspaces/applications/pricing/",
    "docsUrl": "https://docs.aws.amazon.com/?nc2=h_rsc_lrn_docs",
    "githubUrl": null,
@@ -288,6 +294,7 @@
     "unit": "per 2 vCPU / 4 GB sandbox hour",
     "sourceQuote": "Windows stream.standard.medium is $0.10 per hour"
    },
+   "priceSource": "pricing_page",
    "notes": "Windows desktop; a $6.42 per user monthly fee is extra.",
    "comparable": false,
    "checkMode": "http",
@@ -332,8 +339,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "and new products $100 / mo"
+    "sourceQuote": "$100 / mo"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -373,8 +381,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "Gigawatt Teams Enterprise $20/mo"
+    "sourceQuote": "Individual $20 ∕ mo."
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -386,7 +395,7 @@
   {
    "id": "anona-compute",
    "name": "Anona Compute",
-   "website": "https://blogs.anonalabs.com/ai-agent-sandbox-pricing",
+   "website": "https://anonalabs.com",
    "pricingUrl": "https://blogs.anonalabs.com/ai-agent-sandbox-pricing",
    "docsUrl": "https://compute.anonalabs.com/docs/pricing",
    "githubUrl": "https://github.com/anonalabs",
@@ -414,17 +423,20 @@
     "hourly2x4": 0.12,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.04 per vCPU-hour plus $0.01 per GiB-hour"
+    "sourceQuote": "$0.04 per vCPU-hour"
    },
-   "notes": null,
-   "comparable": true,
+   "priceSource": "blog",
+   "notes": "Rate taken from the provider's blog post, not a pricing page.",
+   "comparable": false,
    "checkMode": "http",
    "rate": {
     "type": "resources",
     "vcpuHour": 0.04,
     "gibHour": 0.01
    },
-   "watch": [],
+   "watch": [
+    "$0.01 per GiB-hour"
+   ],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
@@ -461,6 +473,7 @@
     "unit": "per 2 vCPU / 8 GB sandbox hour",
     "sourceQuote": "1 GB of RAM/hour $0.2 / CU"
    },
+   "priceSource": "pricing_page",
    "notes": "Two CPU cores need 8 GB, billed by memory.",
    "comparable": true,
    "checkMode": "http",
@@ -507,6 +520,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -546,8 +560,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "hitting a wall. $10 /month"
+    "sourceQuote": "$10 /month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -589,6 +604,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -600,7 +616,7 @@
   {
    "id": "avrea-sandboxes",
    "name": "Avrea Sandboxes",
-   "website": "https://avrea.com/pricing",
+   "website": "https://avrea.com",
    "pricingUrl": "https://avrea.com/pricing",
    "docsUrl": "https://docs.avrea.com/",
    "githubUrl": null,
@@ -630,6 +646,7 @@
     "unit": "per minute",
     "sourceQuote": "2 8 $0.004"
    },
+   "priceSource": "pricing_page",
    "notes": "Smallest 2 vCPU size has 8 GB.",
    "comparable": true,
    "checkMode": "http",
@@ -639,14 +656,16 @@
     "vcpu": 2,
     "gib": 8
    },
-   "watch": [],
+   "watch": [
+    "Price/min"
+   ],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
   {
    "id": "aws-bedrock-agentcore",
    "name": "AWS Bedrock AgentCore",
-   "website": "https://docs.aws.amazon.com/bedrock-agentcore/",
+   "website": "https://aws.amazon.com/bedrock/agentcore/",
    "pricingUrl": "https://aws.amazon.com/bedrock/agentcore/pricing/",
    "docsUrl": "https://docs.aws.amazon.com/bedrock-agentcore/",
    "githubUrl": "https://github.com/aws/bedrock-agentcore-sdk-python",
@@ -676,8 +695,9 @@
     "hourly2x4": 0.3228,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "microVMs v2 CPU (arm) $0.1276 per vCPU-hour (consumption) $0.0997"
+    "sourceQuote": "Runtime microVMs v2 CPU (arm) $0.1276 per vCPU-hour"
    },
+   "priceSource": "pricing_page",
    "notes": "Runtime v2 on ARM, consumption pricing. x86 costs more.",
    "comparable": true,
    "checkMode": "http",
@@ -687,7 +707,6 @@
     "gibHour": 0.0169
    },
    "watch": [
-    "$0.1276",
     "$0.0169"
    ],
    "recordedAt": "2026-12-29",
@@ -696,7 +715,7 @@
   {
    "id": "aws-lambda-microvms",
    "name": "AWS Lambda MicroVMs",
-   "website": "https://docs.aws.amazon.com/lambda/",
+   "website": "https://aws.amazon.com/lambda/",
    "pricingUrl": null,
    "docsUrl": "https://docs.aws.amazon.com/lambda/",
    "githubUrl": null,
@@ -726,6 +745,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -737,7 +757,7 @@
   {
    "id": "azure-container-apps-sandboxes",
    "name": "Azure Container Apps Sandboxes",
-   "website": "https://learn.microsoft.com/azure/container-apps/",
+   "website": "https://azure.microsoft.com/en-us/products/container-apps",
    "pricingUrl": null,
    "docsUrl": null,
    "githubUrl": null,
@@ -767,6 +787,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -808,8 +829,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "Seats | Pro $97/mo"
+    "sourceQuote": "Pro $97 /month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -851,6 +873,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -862,7 +885,7 @@
   {
    "id": "beam",
    "name": "Beam",
-   "website": "https://www.beam.cloud/pricing",
+   "website": "https://www.beam.cloud",
    "pricingUrl": "https://www.beam.cloud/pricing",
    "docsUrl": "https://docs.beam.cloud/v2/getting-started/introduction",
    "githubUrl": null,
@@ -890,8 +913,9 @@
     "hourly2x4": 0.14,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "up to 5.7 GHz. $0.05 /hr $0.01 /hr $0.28 /hr"
+    "sourceQuote": "$0.05 /hr"
    },
+   "priceSource": "pricing_page",
    "notes": "Performance tier, the default for new accounts.",
    "comparable": true,
    "checkMode": "http",
@@ -901,8 +925,7 @@
     "gibHour": 0.01
    },
    "watch": [
-    "$0.05/hr",
-    "$0.01/hr"
+    "$0.01 /hr"
    ],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
@@ -940,6 +963,7 @@
     "unit": "per minute",
     "sourceQuote": "4vCPU, 16GB RAM @3.1GHz Hobby $0.0044"
    },
+   "priceSource": "pricing_page",
    "notes": "Overage rate on top of a subscription.",
    "comparable": false,
    "checkMode": "http",
@@ -956,7 +980,7 @@
   {
    "id": "blaxel",
    "name": "Blaxel",
-   "website": "https://blaxel.ai/pricing",
+   "website": "https://blaxel.ai",
    "pricingUrl": "https://blaxel.ai/pricing",
    "docsUrl": "https://docs.blaxel.ai/Get-started",
    "githubUrl": "https://github.com/blaxel-ai",
@@ -984,8 +1008,9 @@
     "hourly2x4": 0.1656,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "count towards active CPU. $0.0000115 / GB RAM · second Snapshots storage"
+    "sourceQuote": "$0.0000115 / GB RAM · second"
    },
+   "priceSource": "pricing_page",
    "notes": "Billed by allocated memory while active; CPU scales with it.",
    "comparable": true,
    "checkMode": "http",
@@ -994,16 +1019,14 @@
     "vcpuHour": 0,
     "gibHour": 0.0414
    },
-   "watch": [
-    "$0.0000115/GBRAM"
-   ],
+   "watch": [],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
   {
    "id": "blazebox",
    "name": "BlazeBox",
-   "website": "https://blazebox.ai/pricing",
+   "website": "https://blazebox.ai",
    "pricingUrl": "https://blazebox.ai/pricing",
    "docsUrl": "https://blazebox.ai/docs",
    "githubUrl": null,
@@ -1031,8 +1054,9 @@
     "hourly2x4": 0.1492,
     "currency": "USD",
     "unit": "per 2 vCPU / 4 GB sandbox hour",
-    "sourceQuote": "Medium 2 vCPU 4 GiB 2 GiB $0.1492 / hour"
+    "sourceQuote": "$0.1492 / hour"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -1042,7 +1066,9 @@
     "vcpu": 2,
     "gib": 4
    },
-   "watch": [],
+   "watch": [
+    "Medium 2 vCPU 4 GiB"
+   ],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
@@ -1079,6 +1105,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -1120,8 +1147,9 @@
     "hourly2x4": 0.018,
     "currency": "USD",
     "unit": "per machine-hour",
-    "sourceQuote": "2 vCPU · 4 GB RAM · 51 GB disk · $0.018/h"
+    "sourceQuote": "$0.018/h"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -1131,7 +1159,9 @@
     "vcpu": 2,
     "gib": 4
    },
-   "watch": [],
+   "watch": [
+    "2 vCPU · 4 GB RAM"
+   ],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
@@ -1168,6 +1198,7 @@
     "unit": "credits (1,000 = $1)",
     "sourceQuote": "200 credits an hour"
    },
+   "priceSource": "docs",
    "notes": "Smallest box is 4 vCPU / 8 GB.",
    "comparable": true,
    "checkMode": "http",
@@ -1186,7 +1217,7 @@
   {
    "id": "boxcompute",
    "name": "BoxCompute",
-   "website": "https://boxcompute.ai/pricing/",
+   "website": "https://boxcompute.ai",
    "pricingUrl": "https://boxcompute.ai/pricing/",
    "docsUrl": "https://boxcompute.ai/docs/",
    "githubUrl": "https://github.com/boxcompute",
@@ -1214,8 +1245,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "hour Starter includes $40 per month"
+    "sourceQuote": "$16.99 USD / month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -1257,6 +1289,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -1298,6 +1331,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -1309,7 +1343,7 @@
   {
    "id": "boxlite-cloud",
    "name": "BoxLite Cloud",
-   "website": "https://boxlite.ai/pricing",
+   "website": "https://boxlite.ai",
    "pricingUrl": "https://boxlite.ai/pricing",
    "docsUrl": "https://docs.boxlite.ai/",
    "githubUrl": "https://github.com/boxlite-ai/boxlite",
@@ -1339,6 +1373,7 @@
     "unit": "per vCPU-hour and GiB-hour",
     "sourceQuote": "$0.0504 / vCPU / hr"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -1384,8 +1419,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "1 seat (extra: $20 /mo"
+    "sourceQuote": "$20/mo. on Pro"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -1397,7 +1433,7 @@
   {
    "id": "buildfunctions",
    "name": "Buildfunctions",
-   "website": "https://www.buildfunctions.com/pricing",
+   "website": "https://www.buildfunctions.com",
    "pricingUrl": "https://www.buildfunctions.com/pricing",
    "docsUrl": "https://www.buildfunctions.com/docs/introduction",
    "githubUrl": null,
@@ -1425,8 +1461,9 @@
     "hourly2x4": 0.24,
     "currency": "USD",
     "unit": "per GB-second",
-    "sourceQuote": "$ 0.00001667 /GB-s"
+    "sourceQuote": "Memory $ 0.00001667 /GB-s"
    },
+   "priceSource": "pricing_page",
    "notes": "CPU sandboxes are billed by memory only.",
    "comparable": true,
    "checkMode": "http",
@@ -1472,6 +1509,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "browser",
@@ -1483,7 +1521,7 @@
   {
    "id": "capsulate",
    "name": "Capsulate",
-   "website": "https://capsulate.dev/pricing",
+   "website": "https://capsulate.dev",
    "pricingUrl": "https://capsulate.dev/pricing",
    "docsUrl": "https://docs.capsulate.dev/",
    "githubUrl": "https://github.com/capsulatedev/capsulate",
@@ -1513,6 +1551,7 @@
     "unit": "per 2 vCPU / 4 GB sandbox hour",
     "sourceQuote": "Standard 2c4g 2 4 GB $0.16"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -1557,8 +1596,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "first week, then $20/mo"
+    "sourceQuote": "Lite $20/mo"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -1591,15 +1631,16 @@
    "mcpServer": null,
    "mcpServerUrl": null,
    "freeTier": null,
-   "billing": "flat",
+   "billing": null,
    "pricing": {
     "perVcpuHour": null,
     "perGbRamHour": null,
     "hourly2x4": null,
-    "currency": "USD",
-    "unit": "monthly plan",
-    "sourceQuote": "on Celesto Memory $13.33 / month"
+    "currency": null,
+    "unit": null,
+    "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -1641,6 +1682,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -1652,7 +1694,7 @@
   {
    "id": "chalk-compute",
    "name": "Chalk Compute",
-   "website": "https://chalk.ai/pricing",
+   "website": "https://chalk.ai",
    "pricingUrl": "https://chalk.ai/pricing",
    "docsUrl": "https://docs.chalk.ai/docs/billing",
    "githubUrl": "https://github.com/chalk-ai",
@@ -1680,8 +1722,9 @@
     "hourly2x4": 0.0818,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "memory Preemptible Non-preemptible CPU $0.0249 / vCPU / hr"
+    "sourceQuote": "CPU $0.0249 / vCPU / hr"
    },
+   "priceSource": "pricing_page",
    "notes": "Preemptible rate. Non-preemptible is three times higher.",
    "comparable": false,
    "checkMode": "http",
@@ -1691,7 +1734,6 @@
     "gibHour": 0.008
    },
    "watch": [
-    "$0.0249",
     "$0.0080"
    ],
    "recordedAt": "2026-12-29",
@@ -1700,7 +1742,7 @@
   {
    "id": "claude-managed-agents",
    "name": "Claude Managed Agents",
-   "website": "https://platform.claude.com",
+   "website": "https://claude.com",
    "pricingUrl": "https://claude.com/pricing",
    "docsUrl": "https://platform.claude.com/docs",
    "githubUrl": null,
@@ -1730,6 +1772,7 @@
     "unit": "per session hour",
     "sourceQuote": "$0.08 per session-hour"
    },
+   "priceSource": "pricing_page",
    "notes": "Per session-hour; model tokens are extra.",
    "comparable": false,
    "checkMode": "http",
@@ -1774,8 +1817,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "your usage grows. $199 / month"
+    "sourceQuote": "$199 / month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -1787,7 +1831,7 @@
   {
    "id": "cloud-run-sandboxes",
    "name": "Cloud Run sandboxes",
-   "website": "https://docs.cloud.google.com/run/docs/code-execution",
+   "website": "https://cloud.google.com/run",
    "pricingUrl": "https://cloud.google.com/run/pricing",
    "docsUrl": "https://docs.cloud.google.com/run/docs/code-execution",
    "githubUrl": "https://github.com/googlecloudPlatform",
@@ -1817,6 +1861,7 @@
     "unit": "per vCPU-hour and GiB-hour",
     "sourceQuote": "CPU (per vCPU-second) $0.000018"
    },
+   "priceSource": "pricing_page",
    "notes": "Instance-based billing rate of the Cloud Run service that hosts the sandbox.",
    "comparable": true,
    "checkMode": "http",
@@ -1834,7 +1879,7 @@
   {
    "id": "cloudflare-sandbox",
    "name": "Cloudflare Sandbox",
-   "website": "https://developers.cloudflare.com/sandbox/",
+   "website": "https://sandbox.cloudflare.com",
    "pricingUrl": "https://developers.cloudflare.com/containers/pricing/",
    "docsUrl": null,
    "githubUrl": "https://github.com/cloudflare/cloudflare-docs",
@@ -1862,8 +1907,9 @@
     "hourly2x4": 0.18,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "GiB-second 375 vCPU-minutes/month + $0.000020 per additional vCPU-second 200"
+    "sourceQuote": "$0.000020 per additional vCPU-second"
    },
+   "priceSource": "pricing_page",
    "notes": "Needs the Workers Paid plan. Disk is extra.",
    "comparable": true,
    "checkMode": "http",
@@ -1873,7 +1919,6 @@
     "gibHour": 0.009
    },
    "watch": [
-    "$0.000020",
     "$0.0000025"
    ],
    "recordedAt": "2026-12-29",
@@ -1912,6 +1957,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -1951,8 +1997,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "on the API. $19 per month"
+    "sourceQuote": "$19 per month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -1964,7 +2011,7 @@
   {
    "id": "codesandbox-sdk",
    "name": "CodeSandbox SDK",
-   "website": "https://codesandbox.io/sdk",
+   "website": "https://codesandbox.io",
    "pricingUrl": null,
    "docsUrl": null,
    "githubUrl": null,
@@ -1994,6 +2041,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": "Site blocks automated requests.",
    "comparable": true,
    "checkMode": "http",
@@ -2005,7 +2053,7 @@
   {
    "id": "codewire",
    "name": "Codewire",
-   "website": "https://codewire.sh/pricing",
+   "website": "https://codewire.sh",
    "pricingUrl": "https://codewire.sh/pricing",
    "docsUrl": "https://codewire.sh/docs",
    "githubUrl": "https://github.com/codewiresh/codewire",
@@ -2033,8 +2081,9 @@
     "hourly2x4": 0.04,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "SEV-SNP vCPU / hour $0.01 $0.005 $0.035 $0.055 RAM"
+    "sourceQuote": "$0.01 per vCPU-hour"
    },
+   "priceSource": "pricing_page",
    "notes": "Shared VM; disk is extra.",
    "comparable": false,
    "checkMode": "http",
@@ -2044,8 +2093,7 @@
     "gibHour": 0.005
    },
    "watch": [
-    "$0.01",
-    "$0.005"
+    "$0.005 per G"
    ],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
@@ -2085,6 +2133,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2096,7 +2145,7 @@
   {
    "id": "coreweave-sandboxes",
    "name": "CoreWeave Sandboxes",
-   "website": "https://www.coreweave.com/forge-pricing/inference-agents",
+   "website": "https://www.coreweave.com",
    "pricingUrl": "https://www.coreweave.com/forge-pricing/inference-agents",
    "docsUrl": "https://docs.coreweave.com/",
    "githubUrl": "https://github.com/coreweave/reference-architecture",
@@ -2124,8 +2173,9 @@
     "hourly2x4": 0.3408,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "per CPU-core / hour Price $0.128"
+    "sourceQuote": "CPU-core / hour Price $0.128"
    },
+   "priceSource": "pricing_page",
    "notes": "Priced per CPU core.",
    "comparable": true,
    "checkMode": "http",
@@ -2173,6 +2223,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2214,6 +2265,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2255,6 +2307,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2296,6 +2349,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2307,7 +2361,7 @@
   {
    "id": "daytona",
    "name": "Daytona",
-   "website": "https://www.daytona.io/pricing",
+   "website": "https://www.daytona.io",
    "pricingUrl": "https://www.daytona.io/pricing",
    "docsUrl": "https://www.daytona.com/docs",
    "githubUrl": "https://github.com/daytona",
@@ -2335,8 +2389,9 @@
     "hourly2x4": 0.1158,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "Cortex · Apple M4 $0.0706 AMD Zen 4 ·"
+    "sourceQuote": "$0.0706 / core / hr"
    },
+   "priceSource": "pricing_page",
    "notes": "On-demand rate of the lowest CPU tier, where one core is 2 vCPUs. Faster CPU tiers cost more.",
    "comparable": true,
    "checkMode": "http",
@@ -2346,7 +2401,6 @@
     "gibHour": 0.0113
    },
    "watch": [
-    "$0.0706",
     "$0.0113"
    ],
    "recordedAt": "2026-12-29",
@@ -2385,6 +2439,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2424,8 +2479,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "Start free Pro $20 /month"
+    "sourceQuote": "Pro $20 /month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2465,8 +2521,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "you use. Developer $20 per month"
+    "sourceQuote": "Developer $20 per month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2478,7 +2535,7 @@
   {
    "id": "digitalocean-harness-runtime",
    "name": "DigitalOcean Harness Runtime",
-   "website": "https://www.digitalocean.com/pricing/harness-runtime",
+   "website": "https://www.digitalocean.com",
    "pricingUrl": "https://www.digitalocean.com/pricing/harness-runtime",
    "docsUrl": "https://docs.digitalocean.com/products",
    "githubUrl": "https://github.com/digitalocean",
@@ -2506,8 +2563,9 @@
     "hourly2x4": 0.126,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "Price Billing basis CPU $0.044 per vCPU-hour Actual CPU"
+    "sourceQuote": "CPU $0.044 per vCPU-hour"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2517,7 +2575,6 @@
     "gibHour": 0.0095
    },
    "watch": [
-    "$0.044",
     "$0.0095"
    ],
    "recordedAt": "2026-12-29",
@@ -2547,15 +2604,16 @@
    "mcpServer": null,
    "mcpServerUrl": null,
    "freeTier": null,
-   "billing": "flat",
+   "billing": null,
    "pricing": {
     "perVcpuHour": null,
     "perGbRamHour": null,
     "hourly2x4": null,
-    "currency": "USD",
-    "unit": "monthly plan",
-    "sourceQuote": "Droplets Starting at $4 /month"
+    "currency": null,
+    "unit": null,
+    "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2597,6 +2655,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2636,8 +2695,9 @@
     "hourly2x4": 0.14,
     "currency": "USD",
     "unit": "per 2 vCPU / 4 GB sandbox hour",
-    "sourceQuote": "Small 2 4 GB $ 0.14 Medium 4 8 GB"
+    "sourceQuote": "Small 2 4 GB $ 0.14"
    },
+   "priceSource": "product_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2647,16 +2707,14 @@
     "vcpu": 2,
     "gib": 4
    },
-   "watch": [
-    "$0.14"
-   ],
+   "watch": [],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
   {
    "id": "e2b",
    "name": "E2B",
-   "website": "https://e2b.dev/pricing",
+   "website": "https://e2b.dev",
    "pricingUrl": "https://e2b.dev/pricing",
    "docsUrl": "https://docs.e2b.dev/",
    "githubUrl": "https://github.com/e2b-dev/E2B",
@@ -2687,8 +2745,9 @@
     "hourly2x4": 0.1656,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "1 Hobby / Pro $0.000014/s 2 Hobby / Pro"
+    "sourceQuote": "$0.000014/s"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2698,7 +2757,6 @@
     "gibHour": 0.0162
    },
    "watch": [
-    "$0.000014/s",
     "$0.0000045/s"
    ],
    "recordedAt": "2026-12-29",
@@ -2737,6 +2795,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2778,6 +2837,7 @@
     "unit": "per second",
     "sourceQuote": "$0.0000164 per vCPU"
    },
+   "priceSource": "product_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2795,7 +2855,7 @@
   {
    "id": "eqvps-sandboxes",
    "name": "EQVPS Sandboxes",
-   "website": "https://eqvps.com/en/sandboxes",
+   "website": "https://eqvps.com",
    "pricingUrl": "https://eqvps.com/en/sandboxes",
    "docsUrl": "https://eqvps.com/en/docs",
    "githubUrl": null,
@@ -2826,8 +2886,9 @@
     "hourly2x4": 0.132,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.040 per vCPU-hour + $0.013 per GiB-hour"
+    "sourceQuote": "$0.040 per vCPU-hour"
    },
+   "priceSource": "product_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2836,7 +2897,9 @@
     "vcpuHour": 0.04,
     "gibHour": 0.013
    },
-   "watch": [],
+   "watch": [
+    "$0.013 per GiB-hour"
+   ],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
@@ -2871,8 +2934,9 @@
     "hourly2x4": 0.105,
     "currency": "USD",
     "unit": "per 2 vCPU / 4 GB sandbox hour",
-    "sourceQuote": "64 128 256 512 +$0.105 / hour / pool Hourly Monthly"
+    "sourceQuote": "$0.105 / hour / pool"
    },
+   "priceSource": "pricing_page",
    "notes": "Hourly price of a 2 vCPU / 4 GB pool.",
    "comparable": true,
    "checkMode": "http",
@@ -2882,9 +2946,7 @@
     "vcpu": 2,
     "gib": 4
    },
-   "watch": [
-    "$0.105/hour"
-   ],
+   "watch": [],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
@@ -2921,6 +2983,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2932,7 +2995,7 @@
   {
    "id": "floo",
    "name": "floo",
-   "website": "https://getfloo.com/pricing",
+   "website": "https://getfloo.com",
    "pricingUrl": "https://getfloo.com/pricing",
    "docsUrl": "https://getfloo.com/docs",
    "githubUrl": null,
@@ -2962,6 +3025,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -2973,7 +3037,7 @@
   {
    "id": "fly-io-sprites",
    "name": "Fly.io Sprites",
-   "website": "https://fly.io/sprites/",
+   "website": "https://sprites.dev",
    "pricingUrl": "https://fly.io/sprites/",
    "docsUrl": "https://docs.fly.io/",
    "githubUrl": "https://github.com/superfly",
@@ -3001,8 +3065,9 @@
     "hourly2x4": 0.1645,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "usage measured by cpu.stat $0.0385 /CPU-hour Memory Time Actual"
+    "sourceQuote": "CPU at $0.0385/CPU-hour"
    },
+   "priceSource": "product_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3012,7 +3077,6 @@
     "gibHour": 0.021875
    },
    "watch": [
-    "$0.0385",
     "$0.021875"
    ],
    "recordedAt": "2026-12-29",
@@ -3021,7 +3085,7 @@
   {
    "id": "freestyle",
    "name": "Freestyle",
-   "website": "https://www.freestyle.sh/pricing",
+   "website": "https://www.freestyle.sh",
    "pricingUrl": "https://www.freestyle.sh/pricing",
    "docsUrl": "https://www.freestyle.sh/docs",
    "githubUrl": "https://github.com/freestyle-sh/adorable",
@@ -3049,8 +3113,9 @@
     "hourly2x4": 0.1322,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "Included Hour of vCPU $0.04032 200 per month Hour"
+    "sourceQuote": "vCPU $0.04032"
    },
+   "priceSource": "pricing_page",
    "notes": "Usage rate; paid plans have a monthly fee.",
    "comparable": true,
    "checkMode": "http",
@@ -3060,7 +3125,6 @@
     "gibHour": 0.0129
    },
    "watch": [
-    "$0.04032",
     "$0.0129"
    ],
    "recordedAt": "2026-12-29",
@@ -3069,7 +3133,7 @@
   {
    "id": "gbox",
    "name": "GBOX",
-   "website": "https://docs.gbox.ai/pricing",
+   "website": "https://gbox.ai",
    "pricingUrl": "https://docs.gbox.ai/pricing",
    "docsUrl": "https://docs.gbox.ai/pricing",
    "githubUrl": null,
@@ -3090,33 +3154,28 @@
    "mcpServer": null,
    "mcpServerUrl": null,
    "freeTier": null,
-   "billing": "while running",
+   "billing": null,
    "pricing": {
-    "perVcpuHour": 0.054,
-    "perGbRamHour": 0.0144,
-    "hourly2x4": 0.1656,
-    "currency": "USD",
-    "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "vCPU $0.054"
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": null,
+    "unit": null,
+    "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
-   "rate": {
-    "type": "resources",
-    "vcpuHour": 0.054,
-    "gibHour": 0.0144
-   },
-   "watch": [
-    "$0.0144 / GiB"
-   ],
+   "rate": null,
+   "watch": [],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
   {
    "id": "genspark-sb-box",
    "name": "Genspark SB-Box",
-   "website": "https://www.genspark.ai/sb-box/docs",
+   "website": "https://www.genspark.ai",
    "pricingUrl": "https://login.genspark.ai/gensparkad.onmicrosoft.com/b2c_1_new_login/oauth2/v2.0/authorize?client_id=536a4e98-fd24-4cbc-a67b-417e209e0080&response_type=code&redirect_uri=https%3A%2F%2Fwww.genspark.ai%2Fapi%2Fauth&scope=email+offline_access+openid+profile&state=8ENmldAjfaEvpDCVMZc34Q&code_challenge=RXDr9vXW5c8OtxokPmAneXNJ8G7skDVt1LeODC7A9xI&code_challenge_method=S256&nonce=b5771d5abc37c63fdc8cacfa49e7d6d0052e08b8c823c079e4e7b4c4c6ee571d&client_info=1&prompt=login",
    "docsUrl": "https://www.genspark.ai/sb-box/docs",
    "githubUrl": null,
@@ -3150,6 +3209,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3191,6 +3251,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3232,6 +3293,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3243,7 +3305,7 @@
   {
    "id": "gke-agent-sandbox",
    "name": "GKE Agent Sandbox",
-   "website": "https://docs.cloud.google.com/kubernetes-engine",
+   "website": "https://cloud.google.com/kubernetes-engine",
    "pricingUrl": "https://cloud.google.com/kubernetes-engine/pricing",
    "docsUrl": "https://docs.cloud.google.com/kubernetes-engine",
    "githubUrl": null,
@@ -3273,6 +3335,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3284,7 +3347,7 @@
   {
    "id": "gmi-cloud-agentbox",
    "name": "GMI Cloud Agentbox",
-   "website": "https://docs.gmicloud.ai/agentbox-marketplace/overview",
+   "website": "https://www.gmicloud.ai",
    "pricingUrl": null,
    "docsUrl": "https://docs.gmicloud.ai/agentbox-marketplace/overview",
    "githubUrl": "https://github.com/GMISWE",
@@ -3317,6 +3380,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3328,7 +3392,7 @@
   {
    "id": "google-agent-platform-sandbox",
    "name": "Google Agent Platform Sandbox",
-   "website": "https://docs.cloud.google.com",
+   "website": "https://cloud.google.com/products/gemini-enterprise-agent-platform",
    "pricingUrl": "https://cloud.google.com/pricing",
    "docsUrl": "https://docs.cloud.google.com",
    "githubUrl": "https://github.com/googlecloudPlatform",
@@ -3358,6 +3422,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3369,7 +3434,7 @@
   {
    "id": "google-agent-runtime",
    "name": "Google Agent Runtime",
-   "website": "https://docs.cloud.google.com",
+   "website": "https://cloud.google.com/products/gemini-enterprise-agent-platform",
    "pricingUrl": "https://cloud.google.com/pricing",
    "docsUrl": "https://docs.cloud.google.com",
    "githubUrl": "https://github.com/googlecloudPlatform",
@@ -3399,6 +3464,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "browser",
@@ -3410,7 +3476,7 @@
   {
    "id": "google-cloud-workstations",
    "name": "Google Cloud Workstations",
-   "website": "https://cloud.google.com/workstations/pricing",
+   "website": "https://cloud.google.com/workstations",
    "pricingUrl": "https://cloud.google.com/workstations/pricing",
    "docsUrl": "https://cloud.google.com/docs",
    "githubUrl": null,
@@ -3440,6 +3506,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3451,7 +3518,7 @@
   {
    "id": "gravix-layer",
    "name": "Gravix Layer",
-   "website": "https://gravixlayer.com/pricing",
+   "website": "https://gravixlayer.com",
    "pricingUrl": "https://gravixlayer.com/pricing",
    "docsUrl": null,
    "githubUrl": "https://github.com/gravixlayer/gravixlayer-python",
@@ -3482,8 +3549,9 @@
     "hourly2x4": 0.1256,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.0436 per vCPU / hou"
+    "sourceQuote": "$0.0436 per vCPU / hour"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3533,6 +3601,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3574,6 +3643,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3585,7 +3655,7 @@
   {
    "id": "hyperbrowser-sandboxes",
    "name": "Hyperbrowser Sandboxes",
-   "website": "https://www.hyperbrowser.ai/sandboxes",
+   "website": "https://www.hyperbrowser.ai",
    "pricingUrl": "https://www.hyperbrowser.ai/sandboxes",
    "docsUrl": "https://www.hyperbrowser.ai/docs",
    "githubUrl": "https://github.com/hyperbrowserai",
@@ -3613,8 +3683,9 @@
     "hourly2x4": 0.15,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "45 credits / vCPU-hour $0.045 / vCPU-hour Memory 15 credits /"
+    "sourceQuote": "$0.045 / vCPU-hour"
    },
+   "priceSource": "product_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3624,7 +3695,6 @@
     "gibHour": 0.015
    },
    "watch": [
-    "$0.045/vCPU-hour",
     "$0.015/GiB-hour"
    ],
    "recordedAt": "2026-12-29",
@@ -3663,6 +3733,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3674,7 +3745,7 @@
   {
    "id": "inngest-sandboxes",
    "name": "Inngest Sandboxes",
-   "website": "https://www.inngest.com/pricing",
+   "website": "https://www.inngest.com",
    "pricingUrl": "https://www.inngest.com/pricing",
    "docsUrl": "https://www.inngest.com/docs",
    "githubUrl": "https://github.com/inngest/inngest",
@@ -3702,8 +3773,9 @@
     "hourly2x4": 0.1224,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "1 vCPU Compute $0.000011 $0.0396 1 GB Memory $0.000003"
+    "sourceQuote": "1 vCPU Compute $0.000011"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3753,8 +3825,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "Free $0, Pro $20/month"
+    "sourceQuote": "Pro $20/month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3797,8 +3870,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "Most Popular Pro $100 /mo"
+    "sourceQuote": "Pro $100 /mo"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3838,8 +3912,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "day free trial $200 / month"
+    "sourceQuote": "$200 / month after trial"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3881,6 +3956,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3924,6 +4000,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -3967,6 +4044,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4008,6 +4086,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4019,7 +4098,7 @@
   {
    "id": "keln-sandboxes",
    "name": "Keln Sandboxes",
-   "website": "https://keln.ai/sandboxes",
+   "website": "https://keln.ai",
    "pricingUrl": "https://keln.ai/sandboxes",
    "docsUrl": "https://docs.keln.ai/",
    "githubUrl": null,
@@ -4049,8 +4128,9 @@
     "hourly2x4": 0.11,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.0226 per vCPU-hour $0.0162 per GiB-hour"
+    "sourceQuote": "$0.0226 per vCPU-hour"
    },
+   "priceSource": "product_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4059,7 +4139,9 @@
     "vcpuHour": 0.0226,
     "gibHour": 0.0162
    },
-   "watch": [],
+   "watch": [
+    "$0.0162 per GiB-hour"
+   ],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
@@ -4094,8 +4176,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "and capacity. Pro $ 29 /mo"
+    "sourceQuote": "Pro $ 29 /mo"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4107,7 +4190,7 @@
   {
    "id": "langsmith-sandboxes",
    "name": "LangSmith Sandboxes",
-   "website": "https://docs.langchain.com",
+   "website": "https://www.langchain.com",
    "pricingUrl": null,
    "docsUrl": "https://docs.langchain.com",
    "githubUrl": "https://github.com/langchain-ai",
@@ -4140,6 +4223,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4183,6 +4267,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4224,6 +4309,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4235,7 +4321,7 @@
   {
    "id": "linear-code",
    "name": "Linear Code",
-   "website": "https://linear.app/docs/ai-credits",
+   "website": "https://linear.app",
    "pricingUrl": "https://linear.app/pricing",
    "docsUrl": "https://linear.app/docs/ai-credits",
    "githubUrl": null,
@@ -4265,6 +4351,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "browser",
@@ -4307,8 +4394,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "x 25 x $19 /month"
+    "sourceQuote": "Pro costs $19 a month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4350,6 +4438,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4361,7 +4450,7 @@
   {
    "id": "mandala-computer",
    "name": "Mandala Computer",
-   "website": "https://mandala.computer/pricing",
+   "website": "https://mandala.computer",
    "pricingUrl": "https://mandala.computer/pricing",
    "docsUrl": "https://app.mandala.computer/docs",
    "githubUrl": "https://github.com/mandalacomputer",
@@ -4389,8 +4478,9 @@
     "hourly2x4": 0.12,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.03 per vCPU-hour + $0.015 per GB-hour"
+    "sourceQuote": "$0.03 per vCPU-hour"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4399,14 +4489,16 @@
     "vcpuHour": 0.03,
     "gibHour": 0.015
    },
-   "watch": [],
+   "watch": [
+    "$0.015 per GB-hour"
+   ],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
   {
    "id": "manus-cloud-computer",
    "name": "Manus Cloud Computer",
-   "website": "https://help.manus.im",
+   "website": "https://manus.im",
    "pricingUrl": null,
    "docsUrl": null,
    "githubUrl": null,
@@ -4436,6 +4528,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4447,7 +4540,7 @@
   {
    "id": "mastra-platform",
    "name": "Mastra Platform",
-   "website": "https://mastra.ai/pricing",
+   "website": "https://mastra.ai",
    "pricingUrl": "https://mastra.ai/pricing",
    "docsUrl": "https://mastra.ai/docs",
    "githubUrl": "https://github.com/mastra-ai/mastra",
@@ -4475,8 +4568,9 @@
     "hourly2x4": 1.5,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "Memory 360 GB-hours then $0.25 / GB-hour 720 GB-hours then $0.25"
+    "sourceQuote": "360 GB-hours then $0.25 / GB-hour"
    },
+   "priceSource": "pricing_page",
    "notes": "Price beyond the plan's included usage.",
    "comparable": false,
    "checkMode": "http",
@@ -4486,7 +4580,6 @@
     "gibHour": 0.25
    },
    "watch": [
-    "$0.25/GB-hour",
     "$0.25/vCPU-hour"
    ],
    "recordedAt": "2026-12-29",
@@ -4523,8 +4616,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "plans start at $20/month"
+    "sourceQuote": "$20/month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4536,7 +4630,7 @@
   {
    "id": "microsoft-foundry-hosted-agents",
    "name": "Microsoft Foundry hosted agents",
-   "website": "https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/",
+   "website": "https://azure.microsoft.com/en-us/products/ai-foundry",
    "pricingUrl": "https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/",
    "docsUrl": "https://docs.microsoft.com/en-us/lifecycle/faq/internet-explorer-microsoft-edge",
    "githubUrl": null,
@@ -4566,6 +4660,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "browser",
@@ -4607,8 +4702,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "Free Developer Popular $20 / mo"
+    "sourceQuote": "$20 a month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4620,7 +4716,7 @@
   {
    "id": "modal-sandboxes",
    "name": "Modal Sandboxes",
-   "website": "https://modal.com/pricing",
+   "website": "https://modal.com",
    "pricingUrl": "https://modal.com/pricing",
    "docsUrl": "https://modal.com/docs/guide",
    "githubUrl": "https://github.com/modal-labs",
@@ -4648,8 +4744,9 @@
     "hourly2x4": 0.2379,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "0.125 cores per sandbox $ 0.00003942 0 . 0 0"
+    "sourceQuote": "$ 0.00003942"
    },
+   "priceSource": "pricing_page",
    "notes": "Modal prices a physical core (2 vCPUs).",
    "comparable": true,
    "checkMode": "http",
@@ -4659,7 +4756,6 @@
     "gibHour": 0.024
    },
    "watch": [
-    "$0.00003942",
     "$0.00000667"
    ],
    "recordedAt": "2026-12-29",
@@ -4668,7 +4764,7 @@
   {
    "id": "modal-vm-sandboxes",
    "name": "Modal VM Sandboxes",
-   "website": "https://modal.com/docs/guide/vm-sandboxes",
+   "website": "https://modal.com",
    "pricingUrl": "https://modal.com/pricing",
    "docsUrl": "https://modal.com/docs/guide/vm-sandboxes",
    "githubUrl": "https://github.com/modal-labs",
@@ -4698,6 +4794,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4737,8 +4834,9 @@
     "hourly2x4": 0.1,
     "currency": "USD",
     "unit": "per compute unit hour",
-    "sourceQuote": "standard MCU rate of $0.05 Tier Free Developer Popular"
+    "sourceQuote": "standard MCU rate of $0.05"
    },
+   "priceSource": "pricing_page",
    "notes": "Billed in MCUs: the larger of vCPUs and RAM / 4 GB.",
    "comparable": true,
    "checkMode": "http",
@@ -4749,7 +4847,6 @@
     "gib": 4
    },
    "watch": [
-    "$0.05",
     "1vCPU-hour+4GBRAM-hours"
    ],
    "recordedAt": "2026-12-29",
@@ -4786,8 +4883,9 @@
     "hourly2x4": 0.05,
     "currency": "USD",
     "unit": "per 2 vCPU / 4 GB sandbox hour",
-    "sourceQuote": "2vCPU / 4GB RAM $0.05 per active hour"
+    "sourceQuote": "Sandbox 2vCPU / 4GB RAM $ 0.05 per active hour"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4804,7 +4902,7 @@
   {
    "id": "naive",
    "name": "Naive",
-   "website": "https://usenaive.ai/docs/pricing",
+   "website": "https://usenaive.ai",
    "pricingUrl": "https://usenaive.ai/docs/pricing",
    "docsUrl": "https://usenaive.ai/docs/pricing",
    "githubUrl": null,
@@ -4832,8 +4930,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "paid plan: Standard $20/mo"
+    "sourceQuote": "Standard $20 a month"
    },
+   "priceSource": "docs",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4875,8 +4974,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "card required Team $ 100 per month"
+    "sourceQuote": "Team $100 per month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4918,6 +5018,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4929,7 +5030,7 @@
   {
    "id": "northflank-sandboxes",
    "name": "Northflank Sandboxes",
-   "website": "https://northflank.com/pricing",
+   "website": "https://northflank.com",
    "pricingUrl": "https://northflank.com/pricing",
    "docsUrl": "https://northflank.com/docs",
    "githubUrl": null,
@@ -4957,8 +5058,9 @@
     "hourly2x4": 0.0667,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "you go Usage-based From $0.01667 per vCPU hour Deploy"
+    "sourceQuote": "$0.01667 / vCPU / hour"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -4968,7 +5070,6 @@
     "gibHour": 0.00833
    },
    "watch": [
-    "$0.01667",
     "$0.00833"
    ],
    "recordedAt": "2026-12-29",
@@ -5005,8 +5106,9 @@
     "hourly2x4": 0.1166,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "Configuration CPU Virtual CPU $0.03528 / vCPU / hour"
+    "sourceQuote": "$0.03528 / vCPU / hour"
    },
+   "priceSource": "docs",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5016,7 +5118,6 @@
     "gibHour": 0.01152
    },
    "watch": [
-    "$0.03528",
     "$0.01152"
    ],
    "recordedAt": "2026-12-29",
@@ -5055,6 +5156,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5066,7 +5168,7 @@
   {
    "id": "oblien",
    "name": "Oblien",
-   "website": "https://oblien.com/pricing",
+   "website": "https://oblien.com",
    "pricingUrl": "https://oblien.com/pricing",
    "docsUrl": "https://oblien.com/docs",
    "githubUrl": "https://github.com/oblien",
@@ -5096,8 +5198,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "use one slot. $5 / month"
+    "sourceQuote": "$5 / month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5139,6 +5242,7 @@
     "unit": "per session hour",
     "sourceQuote": "Sandboxes and tasks cost $1.10 an hour"
    },
+   "priceSource": "docs",
    "notes": "A whole Mac Studio, so size does not change the price.",
    "comparable": false,
    "checkMode": "http",
@@ -5187,6 +5291,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5230,6 +5335,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5271,6 +5377,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5312,6 +5419,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5351,8 +5459,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "first month then $200/month"
+    "sourceQuote": "$200/month"
    },
+   "priceSource": "product_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5396,6 +5505,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5407,7 +5517,7 @@
   {
    "id": "openreward",
    "name": "OpenReward",
-   "website": "https://docs.openreward.ai",
+   "website": "https://openreward.ai",
    "pricingUrl": null,
    "docsUrl": "https://docs.openreward.ai",
    "githubUrl": "https://github.com/OpenReward",
@@ -5437,6 +5547,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5481,6 +5592,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5523,8 +5635,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "Starter plan | $29/mo"
+    "sourceQuote": "$29/mo"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5566,6 +5679,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5607,6 +5721,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5648,8 +5763,9 @@
     "hourly2x4": 0.1728,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "included · each vCPU $0.054 an hour · memory"
+    "sourceQuote": "each vCPU $0.054 an hour"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5659,7 +5775,6 @@
     "gibHour": 0.0162
    },
    "watch": [
-    "$0.054",
     "$0.0162"
    ],
    "recordedAt": "2026-12-29",
@@ -5696,8 +5811,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "scientists, and researchers $ 8 per month"
+    "sourceQuote": "$ 8 per month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5709,7 +5825,7 @@
   {
    "id": "pilldrops",
    "name": "PillDrops",
-   "website": "https://pilldrops.com/pricing",
+   "website": "https://pilldrops.com",
    "pricingUrl": "https://pilldrops.com/pricing",
    "docsUrl": "https://pilldrops.com/docs",
    "githubUrl": "https://github.com/pilldrops-oss/pilldrops",
@@ -5737,8 +5853,9 @@
     "hourly2x4": 0.1656,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "vCPU $0.0000140 $0.0504"
+    "sourceQuote": "vCPU $0.0000140"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5748,6 +5865,7 @@
     "gibHour": 0.0162
    },
    "watch": [
+    "$0.0504",
     "$0.0162"
    ],
    "recordedAt": "2026-12-29",
@@ -5756,7 +5874,7 @@
   {
    "id": "platinum",
    "name": "Platinum",
-   "website": "https://www.platinum.dev/pricing",
+   "website": "https://www.platinum.dev",
    "pricingUrl": "https://www.platinum.dev/pricing",
    "docsUrl": "https://www.platinum.dev/docs",
    "githubUrl": null,
@@ -5784,8 +5902,9 @@
     "hourly2x4": 0.108,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.0324 / vCPU·hr · $0.0108 / GiB RAM·hr"
+    "sourceQuote": "$0.0324 per vCPU-hour"
    },
+   "priceSource": "pricing_page",
    "notes": "Disk is extra.",
    "comparable": true,
    "checkMode": "http",
@@ -5794,7 +5913,9 @@
     "vcpuHour": 0.0324,
     "gibHour": 0.0108
    },
-   "watch": [],
+   "watch": [
+    "$0.0108"
+   ],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
@@ -5831,6 +5952,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5842,7 +5964,7 @@
   {
    "id": "prime-intellect-sandboxes",
    "name": "Prime Intellect Sandboxes",
-   "website": "https://docs.primeintellect.ai",
+   "website": "https://www.primeintellect.ai",
    "pricingUrl": "https://docs.primeintellect.ai/traces/pricing-and-settings",
    "docsUrl": "https://docs.primeintellect.ai",
    "githubUrl": "https://github.com/PrimeIntellect-ai",
@@ -5874,6 +5996,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5915,6 +6038,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -5926,7 +6050,7 @@
   {
    "id": "promigence",
    "name": "Promigence",
-   "website": "https://www.promigence.ai/pricing",
+   "website": "https://www.promigence.ai",
    "pricingUrl": "https://www.promigence.ai/pricing",
    "docsUrl": "https://www.promigence.ai/docs",
    "githubUrl": null,
@@ -5958,6 +6082,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "browser",
@@ -5969,7 +6094,7 @@
   {
    "id": "quave-one",
    "name": "Quave ONE",
-   "website": "https://quave.one/pricing",
+   "website": "https://quave.one",
    "pricingUrl": "https://quave.one/pricing",
    "docsUrl": "https://docs.quave.one/",
    "githubUrl": null,
@@ -5997,8 +6122,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "credits. Starts at $399 /month"
+    "sourceQuote": "Starts at $399 /month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6010,7 +6136,7 @@
   {
    "id": "quiet-robot",
    "name": "Quiet Robot",
-   "website": "https://www.quietrobot.ai/pricing",
+   "website": "https://www.quietrobot.ai",
    "pricingUrl": "https://www.quietrobot.ai/pricing",
    "docsUrl": "https://www.quietrobot.ai/docs",
    "githubUrl": "https://github.com/Quiet-Robot/kip",
@@ -6040,6 +6166,7 @@
     "unit": "per 2 vCPU / 4 GB sandbox hour",
     "sourceQuote": "Eco, 2 vCPU, 4 GB $0.09"
    },
+   "priceSource": "pricing_page",
    "notes": "Eco machines share their CPU. Pay-as-you-go rate.",
    "comparable": false,
    "checkMode": "http",
@@ -6084,8 +6211,9 @@
     "hourly2x4": 0.2222,
     "currency": "USD",
     "unit": "per vCPU-minute and GB-minute while awake",
-    "sourceQuote": "$0.000926 per vCPU"
+    "sourceQuote": "$0.000926 per vCPU-minute"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6103,7 +6231,7 @@
   {
    "id": "render-sandboxes",
    "name": "Render Sandboxes",
-   "website": "https://render.com/docs/sandboxes-limits",
+   "website": "https://render.com",
    "pricingUrl": "https://render.com/pricing",
    "docsUrl": "https://render.com/docs/sandboxes-limits",
    "githubUrl": "https://github.com/render-examples/render-workflows-examples-ts",
@@ -6134,8 +6262,9 @@
     "hourly2x4": 0.316,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "2 CPU 4 GB $0.076/hour for provisioned memory $0.12 / active CPU hour"
+    "sourceQuote": "$0.12 / active CPU hour"
    },
+   "priceSource": "pricing_page",
    "notes": "CPU billed on active time, memory as provisioned.",
    "comparable": true,
    "checkMode": "http",
@@ -6144,7 +6273,9 @@
     "vcpuHour": 0.12,
     "gibHour": 0.019
    },
-   "watch": [],
+   "watch": [
+    "$0.076/hour"
+   ],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
@@ -6179,8 +6310,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "/min after Developer $50/mo"
+    "sourceQuote": "Developer $50/mo"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6222,6 +6354,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6263,8 +6396,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "Get Started Hobby $18 /mo"
+    "sourceQuote": "Hobby $18 /mo"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6276,7 +6410,7 @@
   {
    "id": "runpod",
    "name": "RunPod",
-   "website": "https://www.runpod.io/pricing",
+   "website": "https://www.runpod.io",
    "pricingUrl": "https://www.runpod.io/pricing",
    "docsUrl": "https://docs.runpod.io/overview",
    "githubUrl": "https://github.com/runpod",
@@ -6306,6 +6440,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6347,8 +6482,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "own cloud home $30 /month"
+    "sourceQuote": "$30 /month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6388,8 +6524,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "building and launching. $25 / month"
+    "sourceQuote": "$25 / month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6422,15 +6559,16 @@
    "mcpServer": null,
    "mcpServerUrl": null,
    "freeTier": null,
-   "billing": "flat",
+   "billing": null,
    "pricing": {
     "perVcpuHour": null,
     "perGbRamHour": null,
     "hourly2x4": null,
-    "currency": "USD",
-    "unit": "monthly plan",
-    "sourceQuote": "teams getting started $5 / month"
+    "currency": null,
+    "unit": null,
+    "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6472,6 +6610,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6483,7 +6622,7 @@
   {
    "id": "sandbox-router",
    "name": "Sandbox Router",
-   "website": "https://www.sandboxrouter.com/pricing",
+   "website": "https://www.sandboxrouter.com",
    "pricingUrl": "https://www.sandboxrouter.com/pricing",
    "docsUrl": null,
    "githubUrl": null,
@@ -6513,6 +6652,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6554,8 +6694,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "Hobby $0; Pro $150/month"
+    "sourceQuote": "Pro $150/month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6597,6 +6738,7 @@
     "unit": "monthly plan",
     "sourceQuote": "New user price $7 / month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6608,7 +6750,7 @@
   {
    "id": "sendblue-sandboxes",
    "name": "Sendblue Sandboxes",
-   "website": "https://docs.sendblue.com/sandboxes/",
+   "website": "https://sendblue.com",
    "pricingUrl": "https://docs.sendblue.com/sandboxes/",
    "docsUrl": "https://docs.sendblue.com/sandboxes/",
    "githubUrl": null,
@@ -6638,6 +6780,7 @@
     "unit": "per 2 vCPU / 8 GB sandbox hour",
     "sourceQuote": "$0.33 per awake-hour"
    },
+   "priceSource": "docs",
    "notes": "One machine size, 2 vCPU / 8 GB; sleeping is free.",
    "comparable": true,
    "checkMode": "http",
@@ -6684,6 +6827,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6727,6 +6871,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6768,6 +6913,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6779,7 +6925,7 @@
   {
    "id": "shelter41",
    "name": "Shelter41",
-   "website": "https://shelter41.com/pricing",
+   "website": "https://shelter41.com",
    "pricingUrl": "https://shelter41.com/pricing",
    "docsUrl": "https://docs.shelter41.com/",
    "githubUrl": null,
@@ -6809,6 +6955,7 @@
     "unit": "per 2 vCPU / 4 GB sandbox hour",
     "sourceQuote": "Small 2 / 4 GiB $0.25"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6855,6 +7002,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6894,8 +7042,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "started free Starter $20 / month"
+    "sourceQuote": "Starter $20 / month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6928,15 +7077,16 @@
    "mcpServer": null,
    "mcpServerUrl": null,
    "freeTier": null,
-   "billing": "flat",
+   "billing": null,
    "pricing": {
     "perVcpuHour": null,
     "perGbRamHour": null,
     "hourly2x4": null,
-    "currency": "USD",
-    "unit": "monthly plan",
-    "sourceQuote": "billed min Save $124.00 per month"
+    "currency": null,
+    "unit": null,
+    "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -6978,8 +7128,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "Pro Most Popular $49 /month"
+    "sourceQuote": "Pro · $49 /month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7019,8 +7170,9 @@
     "hourly2x4": 0.3168,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.072 per vCPU hour"
+    "sourceQuote": "CPU $0.072 per vCPU hour"
    },
+   "priceSource": "product_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7068,8 +7220,9 @@
     "hourly2x4": 0.1656,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "while sandboxes are running. $0.0504 / hour Memory ["
+    "sourceQuote": "$ 0.0504 /vCPU-hour"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7079,7 +7232,6 @@
     "gibHour": 0.0162
    },
    "watch": [
-    "$0.0504",
     "$0.0162"
    ],
    "recordedAt": "2026-12-29",
@@ -7118,6 +7270,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7159,6 +7312,7 @@
     "unit": "per vCPU-hour and GiB-hour",
     "sourceQuote": "Dedicated cores $0.0313 per vCPU-hour"
    },
+   "priceSource": "pricing_page",
    "notes": "Dedicated-core rate (two threads a core); shared cores cost less. $0.04 an hour minimum.",
    "comparable": true,
    "checkMode": "http",
@@ -7206,6 +7360,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7247,6 +7402,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7288,6 +7444,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": "Now branded Luxor.",
    "comparable": true,
    "checkMode": "http",
@@ -7332,6 +7489,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7343,7 +7501,7 @@
   {
    "id": "testmu-embody",
    "name": "TestMu Embody",
-   "website": "https://www.testmuai.com/support/docs/embody-credits-plans/",
+   "website": "https://www.testmuai.com",
    "pricingUrl": "https://www.testmuai.com/pricing/",
    "docsUrl": "https://www.testmuai.com/support/docs/embody-credits-plans/",
    "githubUrl": null,
@@ -7364,15 +7522,16 @@
    "mcpServer": null,
    "mcpServerUrl": null,
    "freeTier": "500 credits once",
-   "billing": "flat",
+   "billing": null,
    "pricing": {
     "perVcpuHour": null,
     "perGbRamHour": null,
     "hourly2x4": null,
-    "currency": "USD",
-    "unit": "monthly plan",
-    "sourceQuote": "CLI KaneAI Starter $19 /month"
+    "currency": null,
+    "unit": null,
+    "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7384,7 +7543,7 @@
   {
    "id": "thunder-compute",
    "name": "Thunder Compute",
-   "website": "https://www.thundercompute.com/pricing",
+   "website": "https://www.thundercompute.com",
    "pricingUrl": "https://www.thundercompute.com/pricing?tab=sandboxes",
    "docsUrl": "https://www.thundercompute.com/docs",
    "githubUrl": "https://github.com/Thunder-Compute",
@@ -7414,6 +7573,7 @@
     "unit": "per vCPU-hour and GiB-hour",
     "sourceQuote": "vCPU $0.051 /vCPU-hr"
    },
+   "priceSource": "pricing_page",
    "notes": "CPU sandbox rate; GPUs are extra.",
    "comparable": true,
    "checkMode": "http",
@@ -7459,8 +7619,9 @@
     "hourly2x4": 0.1488,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "costs Price/Hour Per vCPU $0.0446 Per GiB RAM $0.0149"
+    "sourceQuote": "Per vCPU $0.0446"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7470,7 +7631,6 @@
     "gibHour": 0.0149
    },
    "watch": [
-    "$0.0446",
     "$0.0149"
    ],
    "recordedAt": "2026-12-29",
@@ -7509,6 +7669,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7548,8 +7709,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "a full team. $ 39 / month"
+    "sourceQuote": "Team $39/mo"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7561,7 +7723,7 @@
   {
    "id": "unsandbox",
    "name": "Unsandbox",
-   "website": "https://unsandbox.com/pricing",
+   "website": "https://unsandbox.com",
    "pricingUrl": "https://unsandbox.com/pricing",
    "docsUrl": "https://unsandbox.com/docs",
    "githubUrl": null,
@@ -7589,8 +7751,9 @@
     "hourly2x4": 0.18,
     "currency": "USD",
     "unit": "per 2 vCPU / 4 GB sandbox hour",
-    "sourceQuote": "2 vCPU 4 GiB $0.18"
+    "sourceQuote": "$0.18"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7600,14 +7763,16 @@
     "vcpu": 2,
     "gib": 4
    },
-   "watch": [],
+   "watch": [
+    "2 vCPU 4 GiB"
+   ],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
   {
    "id": "upstash-box",
    "name": "Upstash Box",
-   "website": "https://upstash.com/docs/box",
+   "website": "https://upstash.com",
    "pricingUrl": "https://upstash.com/pricing/box",
    "docsUrl": "https://upstash.com/docs/box",
    "githubUrl": "https://github.com/upstash",
@@ -7638,8 +7803,9 @@
     "hourly2x4": 0.2,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "PAYG Medium PAYG Large $ 0.10 per active CPU hour Pay for active time"
+    "sourceQuote": "$ 0.10 per active CPU hour"
    },
+   "priceSource": "pricing_page",
    "notes": "Billed per active CPU-hour; RAM is free.",
    "comparable": true,
    "checkMode": "http",
@@ -7648,16 +7814,14 @@
     "vcpuHour": 0.1,
     "gibHour": 0
    },
-   "watch": [
-    "$0.10peractiveCPUhour"
-   ],
+   "watch": [],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
   {
    "id": "vercel-sandbox",
    "name": "Vercel Sandbox",
-   "website": "https://vercel.com/docs/vercel-sandbox/pricing",
+   "website": "https://vercel.com/sandbox",
    "pricingUrl": "https://vercel.com/docs/vercel-sandbox/pricing",
    "docsUrl": "https://vercel.com/docs/vercel-sandbox/pricing",
    "githubUrl": "https://github.com/vercel",
@@ -7687,8 +7851,9 @@
     "hourly2x4": 0.3408,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "Active CPU 5 hours/month $0.128/hour $0.128/hour Sandbox Provisioned Memory"
+    "sourceQuote": "Active CPU $0.128 per hour"
    },
+   "priceSource": "docs",
    "notes": "CPU is billed on active time; estimates leave out memory billed while idle.",
    "comparable": true,
    "checkMode": "http",
@@ -7698,8 +7863,7 @@
     "gibHour": 0.0212
    },
    "watch": [
-    "$0.128/hour",
-    "$0.0212/GB-hour"
+    "$0.0212"
    ],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
@@ -7737,6 +7901,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7748,7 +7913,7 @@
   {
    "id": "vers",
    "name": "Vers",
-   "website": "https://vers.sh/pricing",
+   "website": "https://vers.sh",
    "pricingUrl": "https://vers.sh/pricing",
    "docsUrl": "https://docs.vers.sh/overview",
    "githubUrl": null,
@@ -7776,8 +7941,9 @@
     "hourly2x4": 0.12,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.04/vCPU-hr + $0.01/GiB-hr"
+    "sourceQuote": "$0.04/vCPU-hr"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7786,14 +7952,16 @@
     "vcpuHour": 0.04,
     "gibHour": 0.01
    },
-   "watch": [],
+   "watch": [
+    "$0.01/GiB-hr"
+   ],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
   {
    "id": "voidrun",
    "name": "VoidRun",
-   "website": "https://void-run.com/pricing",
+   "website": "https://void-run.com",
    "pricingUrl": "https://void-run.com/pricing",
    "docsUrl": "https://void-run.com/docs",
    "githubUrl": "https://github.com/voidrun-ai",
@@ -7823,6 +7991,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7864,6 +8033,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7875,7 +8045,7 @@
   {
    "id": "watasu-sandboxes",
    "name": "Watasu Sandboxes",
-   "website": "https://docs.watasu.io/sandboxes/billing/",
+   "website": "https://watasu.io",
    "pricingUrl": "https://docs.watasu.io/sandboxes/billing/",
    "docsUrl": "https://docs.watasu.io/sandboxes/billing/",
    "githubUrl": "https://github.com/watasuio",
@@ -7903,8 +8073,9 @@
     "hourly2x4": 0.2016,
     "currency": "EUR",
     "unit": "per second",
-    "sourceQuote": "€0.000020 per vCPU-second"
+    "sourceQuote": "vCPU €0.000020 per vCPU-second"
    },
+   "priceSource": "docs",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -7922,7 +8093,7 @@
   {
    "id": "wbx-sandbox",
    "name": "WBX Sandbox",
-   "website": "https://sandbox.wbx.cz/pricing",
+   "website": "https://sandbox.wbx.cz",
    "pricingUrl": "https://sandbox.wbx.cz/pricing",
    "docsUrl": "https://sandbox.wbx.cz/docs",
    "githubUrl": null,
@@ -7952,8 +8123,9 @@
     "hourly2x4": 0.128,
     "currency": "USD",
     "unit": "per 2 vCPU / 4 GB sandbox hour",
-    "sourceQuote": "$0.038 $0.013 $0.128"
+    "sourceQuote": "$0.128"
    },
+   "priceSource": "pricing_page",
    "notes": "Pay-as-you-go rate, excluding VAT.",
    "comparable": true,
    "checkMode": "http",
@@ -7963,7 +8135,9 @@
     "vcpu": 2,
     "gib": 4
    },
-   "watch": [],
+   "watch": [
+    "2 vCPU, 4 GB, 1 hour"
+   ],
    "recordedAt": "2026-12-29",
    "lastCheckedAt": null
   },
@@ -8000,6 +8174,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -8039,8 +8214,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "seat Enterprise from $ 120 /mo"
+    "sourceQuote": "Enterprise from $ 120 /mo"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -8082,6 +8258,7 @@
     "unit": null,
     "sourceQuote": null
    },
+   "priceSource": null,
    "notes": null,
    "comparable": true,
    "checkMode": "http",
@@ -8123,8 +8300,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "and small teams. $30 / month"
+    "sourceQuote": "Pro $30 / month"
    },
+   "priceSource": "pricing_page",
    "notes": null,
    "comparable": true,
    "checkMode": "http",

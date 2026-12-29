@@ -1,7 +1,7 @@
 {
   "id": "anona-compute",
   "name": "Anona Compute",
-  "website": "https://blogs.anonalabs.com/ai-agent-sandbox-pricing",
+  "website": "https://anonalabs.com",
   "pricingUrl": "https://blogs.anonalabs.com/ai-agent-sandbox-pricing",
   "docsUrl": "https://compute.anonalabs.com/docs/pricing",
   "githubUrl": "https://github.com/anonalabs",
@@ -29,17 +29,20 @@
     "hourly2x4": 0.12,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.04 per vCPU-hour plus $0.01 per GiB-hour"
+    "sourceQuote": "$0.04 per vCPU-hour"
   },
-  "notes": null,
-  "comparable": true,
+  "priceSource": "blog",
+  "notes": "Rate taken from the provider's blog post, not a pricing page.",
+  "comparable": false,
   "checkMode": "http",
   "rate": {
     "type": "resources",
     "vcpuHour": 0.04,
     "gibHour": 0.01
   },
-  "watch": [],
+  "watch": [
+    "$0.01 per GiB-hour"
+  ],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null
 }

@@ -1,7 +1,7 @@
 {
   "id": "thunder-compute",
   "name": "Thunder Compute",
-  "website": "https://www.thundercompute.com/pricing",
+  "website": "https://www.thundercompute.com",
   "pricingUrl": "https://www.thundercompute.com/pricing?tab=sandboxes",
   "docsUrl": "https://www.thundercompute.com/docs",
   "githubUrl": "https://github.com/Thunder-Compute",
@@ -31,6 +31,7 @@
     "unit": "per vCPU-hour and GiB-hour",
     "sourceQuote": "vCPU $0.051 /vCPU-hr"
   },
+  "priceSource": "pricing_page",
   "notes": "CPU sandbox rate; GPUs are extra.",
   "comparable": true,
   "checkMode": "http",

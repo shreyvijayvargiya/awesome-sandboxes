@@ -22,7 +22,7 @@ export const markdown = (origin) =>
 		...[...priced].sort((a, b) => SORTS.price(a) - SORTS.price(b)).map((p) => `| ${p.name} | ${p.id} | ${p.hourly2vcpu4gb} | ${p.billing} | ${p.notes || ""} | ${p.pricingUrl} |`),
 		"",
 		"## API",
-		`- ${origin}/v1/providers (JSON, 25 a page: limit, cursor, q, category, billing, gpu, openSource, selfHostable, freeTier, mcpServer, maxHourly, region, comparableOnly, sort)`,
+		`- ${origin}/v1/providers (JSON, 25 a page: limit, cursor, q, category, billing, gpu, openSource, selfHostable, freeTier, mcpServer, maxHourly, region, priced, priceSource, comparableOnly, sort)`,
 		`- ${origin}/v1/providers/{id}`,
 		`- ${origin}/v1/estimate?agents=10&hours=4&days=30&vcpu=2&ram=4&providers=e2b,daytona`,
 		`- ${origin}/v1/status (results of the daily price check)`,

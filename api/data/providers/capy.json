@@ -29,8 +29,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "first week, then $20/mo"
+    "sourceQuote": "Lite $20/mo"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

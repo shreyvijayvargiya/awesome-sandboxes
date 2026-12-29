@@ -1,7 +1,7 @@
 {
   "id": "voidrun",
   "name": "VoidRun",
-  "website": "https://void-run.com/pricing",
+  "website": "https://void-run.com",
   "pricingUrl": "https://void-run.com/pricing",
   "docsUrl": "https://void-run.com/docs",
   "githubUrl": "https://github.com/voidrun-ai",
@@ -31,6 +31,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "http",

@@ -1,7 +1,7 @@
 {
   "id": "azure-container-apps-sandboxes",
   "name": "Azure Container Apps Sandboxes",
-  "website": "https://learn.microsoft.com/azure/container-apps/",
+  "website": "https://azure.microsoft.com/en-us/products/container-apps",
   "pricingUrl": null,
   "docsUrl": null,
   "githubUrl": null,
@@ -31,6 +31,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "http",

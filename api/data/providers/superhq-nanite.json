@@ -29,8 +29,9 @@
     "hourly2x4": 0.3168,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.072 per vCPU hour"
+    "sourceQuote": "CPU $0.072 per vCPU hour"
   },
+  "priceSource": "product_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

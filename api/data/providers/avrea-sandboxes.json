@@ -1,7 +1,7 @@
 {
   "id": "avrea-sandboxes",
   "name": "Avrea Sandboxes",
-  "website": "https://avrea.com/pricing",
+  "website": "https://avrea.com",
   "pricingUrl": "https://avrea.com/pricing",
   "docsUrl": "https://docs.avrea.com/",
   "githubUrl": null,
@@ -31,6 +31,7 @@
     "unit": "per minute",
     "sourceQuote": "2 8 $0.004"
   },
+  "priceSource": "pricing_page",
   "notes": "Smallest 2 vCPU size has 8 GB.",
   "comparable": true,
   "checkMode": "http",
@@ -40,7 +41,9 @@
     "vcpu": 2,
     "gib": 8
   },
-  "watch": [],
+  "watch": [
+    "Price/min"
+  ],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null
 }

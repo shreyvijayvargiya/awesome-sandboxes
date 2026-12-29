@@ -1,7 +1,7 @@
 {
   "id": "amazon-workspaces-for-ai-agents",
   "name": "Amazon WorkSpaces for AI agents",
-  "website": "https://aws.amazon.com/workspaces/applications/pricing/",
+  "website": "https://aws.amazon.com/workspaces/applications/",
   "pricingUrl": "https://aws.amazon.com/workspaces/applications/pricing/",
   "docsUrl": "https://docs.aws.amazon.com/?nc2=h_rsc_lrn_docs",
   "githubUrl": null,
@@ -31,6 +31,7 @@
     "unit": "per 2 vCPU / 4 GB sandbox hour",
     "sourceQuote": "Windows stream.standard.medium is $0.10 per hour"
   },
+  "priceSource": "pricing_page",
   "notes": "Windows desktop; a $6.42 per user monthly fee is extra.",
   "comparable": false,
   "checkMode": "http",

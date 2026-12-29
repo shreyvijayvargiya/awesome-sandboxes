@@ -29,8 +29,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "and new products $100 / mo"
+    "sourceQuote": "$100 / mo"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

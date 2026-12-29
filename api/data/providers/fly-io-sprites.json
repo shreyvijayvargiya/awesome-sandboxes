@@ -1,7 +1,7 @@
 {
   "id": "fly-io-sprites",
   "name": "Fly.io Sprites",
-  "website": "https://fly.io/sprites/",
+  "website": "https://sprites.dev",
   "pricingUrl": "https://fly.io/sprites/",
   "docsUrl": "https://docs.fly.io/",
   "githubUrl": "https://github.com/superfly",
@@ -29,8 +29,9 @@
     "hourly2x4": 0.1645,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "usage measured by cpu.stat $0.0385 /CPU-hour Memory Time Actual"
+    "sourceQuote": "CPU at $0.0385/CPU-hour"
   },
+  "priceSource": "product_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",
@@ -40,7 +41,6 @@
     "gibHour": 0.021875
   },
   "watch": [
-    "$0.0385",
     "$0.021875"
   ],
   "recordedAt": "2026-12-29",

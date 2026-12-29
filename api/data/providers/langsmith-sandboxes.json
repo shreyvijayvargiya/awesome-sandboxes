@@ -1,7 +1,7 @@
 {
   "id": "langsmith-sandboxes",
   "name": "LangSmith Sandboxes",
-  "website": "https://docs.langchain.com",
+  "website": "https://www.langchain.com",
   "pricingUrl": null,
   "docsUrl": "https://docs.langchain.com",
   "githubUrl": "https://github.com/langchain-ai",
@@ -34,6 +34,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "http",

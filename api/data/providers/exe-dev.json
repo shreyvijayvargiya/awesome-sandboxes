@@ -29,8 +29,9 @@
     "hourly2x4": 0.105,
     "currency": "USD",
     "unit": "per 2 vCPU / 4 GB sandbox hour",
-    "sourceQuote": "64 128 256 512 +$0.105 / hour / pool Hourly Monthly"
+    "sourceQuote": "$0.105 / hour / pool"
   },
+  "priceSource": "pricing_page",
   "notes": "Hourly price of a 2 vCPU / 4 GB pool.",
   "comparable": true,
   "checkMode": "http",
@@ -40,9 +41,7 @@
     "vcpu": 2,
     "gib": 4
   },
-  "watch": [
-    "$0.105/hour"
-  ],
+  "watch": [],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null
 }

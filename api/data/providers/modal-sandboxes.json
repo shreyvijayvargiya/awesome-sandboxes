@@ -1,7 +1,7 @@
 {
   "id": "modal-sandboxes",
   "name": "Modal Sandboxes",
-  "website": "https://modal.com/pricing",
+  "website": "https://modal.com",
   "pricingUrl": "https://modal.com/pricing",
   "docsUrl": "https://modal.com/docs/guide",
   "githubUrl": "https://github.com/modal-labs",
@@ -29,8 +29,9 @@
     "hourly2x4": 0.2379,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "0.125 cores per sandbox $ 0.00003942 0 . 0 0"
+    "sourceQuote": "$ 0.00003942"
   },
+  "priceSource": "pricing_page",
   "notes": "Modal prices a physical core (2 vCPUs).",
   "comparable": true,
   "checkMode": "http",
@@ -40,7 +41,6 @@
     "gibHour": 0.024
   },
   "watch": [
-    "$0.00003942",
     "$0.00000667"
   ],
   "recordedAt": "2026-12-29",

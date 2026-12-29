@@ -29,8 +29,9 @@
     "hourly2x4": 0.1166,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "Configuration CPU Virtual CPU $0.03528 / vCPU / hour"
+    "sourceQuote": "$0.03528 / vCPU / hour"
   },
+  "priceSource": "docs",
   "notes": null,
   "comparable": true,
   "checkMode": "http",
@@ -40,7 +41,6 @@
     "gibHour": 0.01152
   },
   "watch": [
-    "$0.03528",
     "$0.01152"
   ],
   "recordedAt": "2026-12-29",

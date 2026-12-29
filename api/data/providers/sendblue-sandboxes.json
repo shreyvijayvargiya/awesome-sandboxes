@@ -1,7 +1,7 @@
 {
   "id": "sendblue-sandboxes",
   "name": "Sendblue Sandboxes",
-  "website": "https://docs.sendblue.com/sandboxes/",
+  "website": "https://sendblue.com",
   "pricingUrl": "https://docs.sendblue.com/sandboxes/",
   "docsUrl": "https://docs.sendblue.com/sandboxes/",
   "githubUrl": null,
@@ -31,6 +31,7 @@
     "unit": "per 2 vCPU / 8 GB sandbox hour",
     "sourceQuote": "$0.33 per awake-hour"
   },
+  "priceSource": "docs",
   "notes": "One machine size, 2 vCPU / 8 GB; sleeping is free.",
   "comparable": true,
   "checkMode": "http",

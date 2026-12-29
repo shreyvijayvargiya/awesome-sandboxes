@@ -1,7 +1,7 @@
 {
   "id": "chalk-compute",
   "name": "Chalk Compute",
-  "website": "https://chalk.ai/pricing",
+  "website": "https://chalk.ai",
   "pricingUrl": "https://chalk.ai/pricing",
   "docsUrl": "https://docs.chalk.ai/docs/billing",
   "githubUrl": "https://github.com/chalk-ai",
@@ -29,8 +29,9 @@
     "hourly2x4": 0.0818,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "memory Preemptible Non-preemptible CPU $0.0249 / vCPU / hr"
+    "sourceQuote": "CPU $0.0249 / vCPU / hr"
   },
+  "priceSource": "pricing_page",
   "notes": "Preemptible rate. Non-preemptible is three times higher.",
   "comparable": false,
   "checkMode": "http",
@@ -40,7 +41,6 @@
     "gibHour": 0.008
   },
   "watch": [
-    "$0.0249",
     "$0.0080"
   ],
   "recordedAt": "2026-12-29",

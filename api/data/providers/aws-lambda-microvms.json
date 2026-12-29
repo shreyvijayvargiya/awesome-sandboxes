@@ -1,7 +1,7 @@
 {
   "id": "aws-lambda-microvms",
   "name": "AWS Lambda MicroVMs",
-  "website": "https://docs.aws.amazon.com/lambda/",
+  "website": "https://aws.amazon.com/lambda/",
   "pricingUrl": null,
   "docsUrl": "https://docs.aws.amazon.com/lambda/",
   "githubUrl": null,
@@ -31,6 +31,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "http",

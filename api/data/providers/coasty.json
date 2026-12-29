@@ -29,8 +29,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "on the API. $19 per month"
+    "sourceQuote": "$19 per month"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

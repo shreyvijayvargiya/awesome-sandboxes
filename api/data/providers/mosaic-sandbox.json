@@ -29,8 +29,9 @@
     "hourly2x4": 0.05,
     "currency": "USD",
     "unit": "per 2 vCPU / 4 GB sandbox hour",
-    "sourceQuote": "2vCPU / 4GB RAM $0.05 per active hour"
+    "sourceQuote": "Sandbox 2vCPU / 4GB RAM $ 0.05 per active hour"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

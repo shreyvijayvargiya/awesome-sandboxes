@@ -1,7 +1,7 @@
 {
   "id": "floo",
   "name": "floo",
-  "website": "https://getfloo.com/pricing",
+  "website": "https://getfloo.com",
   "pricingUrl": "https://getfloo.com/pricing",
   "docsUrl": "https://getfloo.com/docs",
   "githubUrl": null,
@@ -31,6 +31,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "http",

@@ -29,8 +29,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "first month then $200/month"
+    "sourceQuote": "$200/month"
   },
+  "priceSource": "product_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

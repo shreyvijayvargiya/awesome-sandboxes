@@ -1,7 +1,7 @@
 {
   "id": "blaxel",
   "name": "Blaxel",
-  "website": "https://blaxel.ai/pricing",
+  "website": "https://blaxel.ai",
   "pricingUrl": "https://blaxel.ai/pricing",
   "docsUrl": "https://docs.blaxel.ai/Get-started",
   "githubUrl": "https://github.com/blaxel-ai",
@@ -29,8 +29,9 @@
     "hourly2x4": 0.1656,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "count towards active CPU. $0.0000115 / GB RAM · second Snapshots storage"
+    "sourceQuote": "$0.0000115 / GB RAM · second"
   },
+  "priceSource": "pricing_page",
   "notes": "Billed by allocated memory while active; CPU scales with it.",
   "comparable": true,
   "checkMode": "http",
@@ -39,9 +40,7 @@
     "vcpuHour": 0,
     "gibHour": 0.0414
   },
-  "watch": [
-    "$0.0000115/GBRAM"
-  ],
+  "watch": [],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null
 }

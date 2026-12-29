@@ -1,7 +1,7 @@
 {
   "id": "pilldrops",
   "name": "PillDrops",
-  "website": "https://pilldrops.com/pricing",
+  "website": "https://pilldrops.com",
   "pricingUrl": "https://pilldrops.com/pricing",
   "docsUrl": "https://pilldrops.com/docs",
   "githubUrl": "https://github.com/pilldrops-oss/pilldrops",
@@ -29,8 +29,9 @@
     "hourly2x4": 0.1656,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "vCPU $0.0000140 $0.0504"
+    "sourceQuote": "vCPU $0.0000140"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",
@@ -40,6 +41,7 @@
     "gibHour": 0.0162
   },
   "watch": [
+    "$0.0504",
     "$0.0162"
   ],
   "recordedAt": "2026-12-29",

@@ -1,7 +1,7 @@
 {
   "id": "genspark-sb-box",
   "name": "Genspark SB-Box",
-  "website": "https://www.genspark.ai/sb-box/docs",
+  "website": "https://www.genspark.ai",
   "pricingUrl": "https://login.genspark.ai/gensparkad.onmicrosoft.com/b2c_1_new_login/oauth2/v2.0/authorize?client_id=536a4e98-fd24-4cbc-a67b-417e209e0080&response_type=code&redirect_uri=https%3A%2F%2Fwww.genspark.ai%2Fapi%2Fauth&scope=email+offline_access+openid+profile&state=8ENmldAjfaEvpDCVMZc34Q&code_challenge=RXDr9vXW5c8OtxokPmAneXNJ8G7skDVt1LeODC7A9xI&code_challenge_method=S256&nonce=b5771d5abc37c63fdc8cacfa49e7d6d0052e08b8c823c079e4e7b4c4c6ee571d&client_info=1&prompt=login",
   "docsUrl": "https://www.genspark.ai/sb-box/docs",
   "githubUrl": null,
@@ -35,6 +35,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "http",

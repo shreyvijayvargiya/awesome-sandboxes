@@ -31,6 +31,7 @@
     "unit": "per vCPU-hour and GiB-hour",
     "sourceQuote": "Dedicated cores $0.0313 per vCPU-hour"
   },
+  "priceSource": "pricing_page",
   "notes": "Dedicated-core rate (two threads a core); shared cores cost less. $0.04 an hour minimum.",
   "comparable": true,
   "checkMode": "http",

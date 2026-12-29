@@ -6,6 +6,7 @@ import { checkProvider, found, newChanges, normalize, runChecks } from "./lib/ch
 import { startRun } from "./lib/refresh.js";
 import { statusReport } from "./lib/status.js";
 import { paginate } from "./lib/query.js";
+import { lintQuote } from "./lib/lint.js";
 
 const json = async (path) => (await app.request(path)).json();
 const everyPage = async (path) => {
@@ -39,7 +40,8 @@ test("checker statuses, and a changed price is reported without being rewritten"
 	assert.match(changed.snippet, /\$0\.09/);
 	assert.equal((await run(page("<div id=app></div>"))).status, "needs_browser");
 	assert.equal((await run(page("", 404))).status, "unreachable");
-	assert.equal((await run(page(""), { ...sample, pricingUrl: null })).status, "unchecked");
+	assert.equal((await run(page(""), { ...sample, pricingUrl: null })).status, "not_fetched");
+	assert.equal((await run(page(long("$1")), { ...sample, pricing: { sourceQuote: null } })).status, "no_quote");
 	assert.equal((await run(page("", 304), sample, ok)).status, "confirmed");
 	const found_ = newChanges([sample], { x: ok }, { x: changed });
 	assert.deepEqual([found_.length, found_[0].recordedQuote], [1, "$0.05 per hour"]);
@@ -194,4 +196,29 @@ test("ETag lets a client skip an unchanged page", async () => {
 	assert.match(first.headers.get("cache-control"), /max-age/);
 	const again = await app.request("/v1/providers", { headers: { "if-none-match": first.headers.get("etag") } });
 	assert.equal(again.status, 304);
+});
+
+test("quotes are clean, sources are stated and websites are homepages", async () => {
+	assert.deepEqual(lintQuote("$0.01667 / vCPU / hour"), []);
+	for (const bad of ["4 GB 4 GB $0.0065 4 8 GB 6", "you go Usage-based From $0.01667 per vCPU hour Deploy", "standard MCU rate of $0.05 Tier Free Developer Popular", "64 128 +$0.105 / hour / pool Hourly Monthly", "vCPU / hour $0.01 $0.005 RAM"]) assert.ok(lintQuote(bad).length, bad);
+	const all = await everyPage("/v1/providers?limit=100");
+	for (const p of all) {
+		if (p.pricing.sourceQuote) assert.deepEqual(lintQuote(p.pricing.sourceQuote), [], p.id);
+		assert.equal(p.priceSource === null, p.pricing.sourceQuote === null, p.id);
+		assert.ok(!/\/(pricing|billing)/i.test(p.website), `${p.id} website ${p.website}`);
+		assert.equal(p.priced, p.hourly2vcpu4gb !== null, p.id);
+	}
+	assert.equal(all.find((p) => p.id === "e2b").website, "https://e2b.dev");
+	const anona = all.find((p) => p.id === "anona-compute");
+	assert.deepEqual([anona.priceSource, anona.comparable], ["blog", false]);
+	assert.deepEqual((await everyPage("/v1/providers?priceSource=blog")).map((p) => p.id), ["anona-compute"]);
+});
+
+test("status separates no quote from not fetched", async () => {
+	for (const status of ["no_quote", "not_fetched"]) assert.equal((await app.request(`/v1/status?status=${status}`)).status, 200, status);
+	assert.equal((await app.request("/v1/status?status=unchecked")).status, 400);
+	const priced = await json("/v1/status?priced=true&limit=100");
+	assert.ok(priced.items.every((i) => i.priced));
+	const s = priced.summary;
+	assert.equal(s.confirmed + s.changed + s.unreachable + s.needs_browser + s.no_quote + s.not_fetched, s.total);
 });

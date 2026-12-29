@@ -31,6 +31,7 @@
     "unit": "monthly plan",
     "sourceQuote": "New user price $7 / month"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

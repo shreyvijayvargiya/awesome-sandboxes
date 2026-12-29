@@ -1,7 +1,7 @@
 {
   "id": "buildfunctions",
   "name": "Buildfunctions",
-  "website": "https://www.buildfunctions.com/pricing",
+  "website": "https://www.buildfunctions.com",
   "pricingUrl": "https://www.buildfunctions.com/pricing",
   "docsUrl": "https://www.buildfunctions.com/docs/introduction",
   "githubUrl": null,
@@ -29,8 +29,9 @@
     "hourly2x4": 0.24,
     "currency": "USD",
     "unit": "per GB-second",
-    "sourceQuote": "$ 0.00001667 /GB-s"
+    "sourceQuote": "Memory $ 0.00001667 /GB-s"
   },
+  "priceSource": "pricing_page",
   "notes": "CPU sandboxes are billed by memory only.",
   "comparable": true,
   "checkMode": "http",

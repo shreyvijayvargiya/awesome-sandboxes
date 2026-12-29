@@ -1,7 +1,7 @@
 {
   "id": "linear-code",
   "name": "Linear Code",
-  "website": "https://linear.app/docs/ai-credits",
+  "website": "https://linear.app",
   "pricingUrl": "https://linear.app/pricing",
   "docsUrl": "https://linear.app/docs/ai-credits",
   "githubUrl": null,
@@ -31,6 +31,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "browser",

@@ -1,7 +1,7 @@
 {
   "id": "watasu-sandboxes",
   "name": "Watasu Sandboxes",
-  "website": "https://docs.watasu.io/sandboxes/billing/",
+  "website": "https://watasu.io",
   "pricingUrl": "https://docs.watasu.io/sandboxes/billing/",
   "docsUrl": "https://docs.watasu.io/sandboxes/billing/",
   "githubUrl": "https://github.com/watasuio",
@@ -29,8 +29,9 @@
     "hourly2x4": 0.2016,
     "currency": "EUR",
     "unit": "per second",
-    "sourceQuote": "€0.000020 per vCPU-second"
+    "sourceQuote": "vCPU €0.000020 per vCPU-second"
   },
+  "priceSource": "docs",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

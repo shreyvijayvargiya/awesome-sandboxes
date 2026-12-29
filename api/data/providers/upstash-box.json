@@ -1,7 +1,7 @@
 {
   "id": "upstash-box",
   "name": "Upstash Box",
-  "website": "https://upstash.com/docs/box",
+  "website": "https://upstash.com",
   "pricingUrl": "https://upstash.com/pricing/box",
   "docsUrl": "https://upstash.com/docs/box",
   "githubUrl": "https://github.com/upstash",
@@ -32,8 +32,9 @@
     "hourly2x4": 0.2,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "PAYG Medium PAYG Large $ 0.10 per active CPU hour Pay for active time"
+    "sourceQuote": "$ 0.10 per active CPU hour"
   },
+  "priceSource": "pricing_page",
   "notes": "Billed per active CPU-hour; RAM is free.",
   "comparable": true,
   "checkMode": "http",
@@ -42,9 +43,7 @@
     "vcpuHour": 0.1,
     "gibHour": 0
   },
-  "watch": [
-    "$0.10peractiveCPUhour"
-  ],
+  "watch": [],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null
 }

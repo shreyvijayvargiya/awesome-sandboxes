@@ -1,7 +1,7 @@
 {
   "id": "capsulate",
   "name": "Capsulate",
-  "website": "https://capsulate.dev/pricing",
+  "website": "https://capsulate.dev",
   "pricingUrl": "https://capsulate.dev/pricing",
   "docsUrl": "https://docs.capsulate.dev/",
   "githubUrl": "https://github.com/capsulatedev/capsulate",
@@ -31,6 +31,7 @@
     "unit": "per 2 vCPU / 4 GB sandbox hour",
     "sourceQuote": "Standard 2c4g 2 4 GB $0.16"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

@@ -1,7 +1,7 @@
 {
   "id": "coreweave-sandboxes",
   "name": "CoreWeave Sandboxes",
-  "website": "https://www.coreweave.com/forge-pricing/inference-agents",
+  "website": "https://www.coreweave.com",
   "pricingUrl": "https://www.coreweave.com/forge-pricing/inference-agents",
   "docsUrl": "https://docs.coreweave.com/",
   "githubUrl": "https://github.com/coreweave/reference-architecture",
@@ -29,8 +29,9 @@
     "hourly2x4": 0.3408,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "per CPU-core / hour Price $0.128"
+    "sourceQuote": "CPU-core / hour Price $0.128"
   },
+  "priceSource": "pricing_page",
   "notes": "Priced per CPU core.",
   "comparable": true,
   "checkMode": "http",

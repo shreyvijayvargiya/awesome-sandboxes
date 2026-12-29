@@ -31,6 +31,7 @@
     "unit": "per 2 vCPU / 8 GB sandbox hour",
     "sourceQuote": "1 GB of RAM/hour $0.2 / CU"
   },
+  "priceSource": "pricing_page",
   "notes": "Two CPU cores need 8 GB, billed by memory.",
   "comparable": true,
   "checkMode": "http",

@@ -1,7 +1,7 @@
 {
   "id": "mandala-computer",
   "name": "Mandala Computer",
-  "website": "https://mandala.computer/pricing",
+  "website": "https://mandala.computer",
   "pricingUrl": "https://mandala.computer/pricing",
   "docsUrl": "https://app.mandala.computer/docs",
   "githubUrl": "https://github.com/mandalacomputer",
@@ -29,8 +29,9 @@
     "hourly2x4": 0.12,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.03 per vCPU-hour + $0.015 per GB-hour"
+    "sourceQuote": "$0.03 per vCPU-hour"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",
@@ -39,7 +40,9 @@
     "vcpuHour": 0.03,
     "gibHour": 0.015
   },
-  "watch": [],
+  "watch": [
+    "$0.015 per GB-hour"
+  ],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null
 }

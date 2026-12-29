@@ -1,7 +1,7 @@
 {
   "id": "boxcompute",
   "name": "BoxCompute",
-  "website": "https://boxcompute.ai/pricing/",
+  "website": "https://boxcompute.ai",
   "pricingUrl": "https://boxcompute.ai/pricing/",
   "docsUrl": "https://boxcompute.ai/docs/",
   "githubUrl": "https://github.com/boxcompute",
@@ -29,8 +29,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "hour Starter includes $40 per month"
+    "sourceQuote": "$16.99 USD / month"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

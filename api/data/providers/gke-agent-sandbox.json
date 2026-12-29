@@ -1,7 +1,7 @@
 {
   "id": "gke-agent-sandbox",
   "name": "GKE Agent Sandbox",
-  "website": "https://docs.cloud.google.com/kubernetes-engine",
+  "website": "https://cloud.google.com/kubernetes-engine",
   "pricingUrl": "https://cloud.google.com/kubernetes-engine/pricing",
   "docsUrl": "https://docs.cloud.google.com/kubernetes-engine",
   "githubUrl": null,
@@ -31,6 +31,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "http",

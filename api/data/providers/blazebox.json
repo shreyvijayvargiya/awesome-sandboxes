@@ -1,7 +1,7 @@
 {
   "id": "blazebox",
   "name": "BlazeBox",
-  "website": "https://blazebox.ai/pricing",
+  "website": "https://blazebox.ai",
   "pricingUrl": "https://blazebox.ai/pricing",
   "docsUrl": "https://blazebox.ai/docs",
   "githubUrl": null,
@@ -29,8 +29,9 @@
     "hourly2x4": 0.1492,
     "currency": "USD",
     "unit": "per 2 vCPU / 4 GB sandbox hour",
-    "sourceQuote": "Medium 2 vCPU 4 GiB 2 GiB $0.1492 / hour"
+    "sourceQuote": "$0.1492 / hour"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",
@@ -40,7 +41,9 @@
     "vcpu": 2,
     "gib": 4
   },
-  "watch": [],
+  "watch": [
+    "Medium 2 vCPU 4 GiB"
+  ],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null
 }

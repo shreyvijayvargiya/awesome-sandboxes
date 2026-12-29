@@ -1,7 +1,7 @@
 {
   "id": "render-sandboxes",
   "name": "Render Sandboxes",
-  "website": "https://render.com/docs/sandboxes-limits",
+  "website": "https://render.com",
   "pricingUrl": "https://render.com/pricing",
   "docsUrl": "https://render.com/docs/sandboxes-limits",
   "githubUrl": "https://github.com/render-examples/render-workflows-examples-ts",
@@ -32,8 +32,9 @@
     "hourly2x4": 0.316,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "2 CPU 4 GB $0.076/hour for provisioned memory $0.12 / active CPU hour"
+    "sourceQuote": "$0.12 / active CPU hour"
   },
+  "priceSource": "pricing_page",
   "notes": "CPU billed on active time, memory as provisioned.",
   "comparable": true,
   "checkMode": "http",
@@ -42,7 +43,9 @@
     "vcpuHour": 0.12,
     "gibHour": 0.019
   },
-  "watch": [],
+  "watch": [
+    "$0.076/hour"
+  ],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null
 }

@@ -1,7 +1,7 @@
 {
   "id": "quave-one",
   "name": "Quave ONE",
-  "website": "https://quave.one/pricing",
+  "website": "https://quave.one",
   "pricingUrl": "https://quave.one/pricing",
   "docsUrl": "https://docs.quave.one/",
   "githubUrl": null,
@@ -29,8 +29,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "credits. Starts at $399 /month"
+    "sourceQuote": "Starts at $399 /month"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

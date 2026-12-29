@@ -1,7 +1,7 @@
 {
   "id": "digitalocean-harness-runtime",
   "name": "DigitalOcean Harness Runtime",
-  "website": "https://www.digitalocean.com/pricing/harness-runtime",
+  "website": "https://www.digitalocean.com",
   "pricingUrl": "https://www.digitalocean.com/pricing/harness-runtime",
   "docsUrl": "https://docs.digitalocean.com/products",
   "githubUrl": "https://github.com/digitalocean",
@@ -29,8 +29,9 @@
     "hourly2x4": 0.126,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "Price Billing basis CPU $0.044 per vCPU-hour Actual CPU"
+    "sourceQuote": "CPU $0.044 per vCPU-hour"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",
@@ -40,7 +41,6 @@
     "gibHour": 0.0095
   },
   "watch": [
-    "$0.044",
     "$0.0095"
   ],
   "recordedAt": "2026-12-29",

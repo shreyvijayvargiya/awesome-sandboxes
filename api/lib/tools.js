@@ -28,7 +28,7 @@ export const tools = [
 	}),
 	tool("get_provider", "Get one provider", "Everything recorded about one provider: company details, pricing, the quoted source text and the latest check.", shapes.get, { id: z.string(), pricing: z.looseObject({}), check: z.looseObject({ status: z.string() }) }, async ({ id }) => {
 		const data = getProvider(id);
-		const facts = [["Website", data.website], ["Pricing page", data.pricingUrl], ["Docs", data.docsUrl], ["Code", data.githubUrl], ["Category", data.category], ["Isolation", data.isolation], ["Billing", data.billing], ["$/h 2 vCPU / 4 GB", data.hourly2vcpu4gb === null ? "no public hourly price" : `$${data.hourly2vcpu4gb}`], ["Quoted from the page", data.pricing.sourceQuote], ["Latest check", `${data.check.status}${data.check.checkedAt ? ` at ${data.check.checkedAt}` : ""}`], ["Free tier", data.freeTier], ["GPU", yes(data.gpu)], ["Open source", yes(data.openSource)], ["Licence", data.license], ["Comparable rate", yes(data.comparable)], ["Note", data.note]];
+		const facts = [["Website", data.website], ["Pricing page", data.pricingUrl], ["Docs", data.docsUrl], ["Code", data.githubUrl], ["Category", data.category], ["Isolation", data.isolation], ["Billing", data.billing], ["$/h 2 vCPU / 4 GB", data.hourly2vcpu4gb === null ? "no public hourly price" : `$${data.hourly2vcpu4gb}`], ["Quoted from the page", data.pricing.sourceQuote], ["Price read from", data.priceSource], ["Latest check", `${data.check.status}${data.check.checkedAt ? ` at ${data.check.checkedAt}` : ""}`], ["Free tier", data.freeTier], ["GPU", yes(data.gpu)], ["Open source", yes(data.openSource)], ["Licence", data.license], ["Comparable rate", yes(data.comparable)], ["Note", data.note]];
 		return { text: `## ${data.name}\n${data.description}\n\n${table(["Field", "Value"], facts)}\n\n– means not verified.`, data };
 	}),
 	tool("search_providers", "Search providers", "Find providers by words in their name, description or category.", shapes.search, { items: z.array(provider), total: z.number() }, async (args) => {
@@ -51,12 +51,12 @@ export const tools = [
 		];
 		return { text: lines.filter(Boolean).join("\n\n"), data };
 	}),
-	tool("price_status", "Stored price check results", "Results of the daily price check. confirmed means the recorded quote was found on the pricing page at checkedAt; unchecked means there is no quote to look for.", shapes.status, { lastRunAt: z.string().nullable(), stale: z.boolean(), summary: z.looseObject({}), items: z.array(z.looseObject({ id: z.string(), status: z.string() })), ...page }, async (args) => {
+	tool("price_status", "Stored price check results", "Results of the daily price check. confirmed means the recorded quote was found on the pricing page at checkedAt; no_quote means the page was fetched but nothing is recorded to look for; not_fetched means there is no pricing page to fetch.", shapes.status, { lastRunAt: z.string().nullable(), stale: z.boolean(), summary: z.looseObject({}), items: z.array(z.looseObject({ id: z.string(), status: z.string() })), ...page }, async (args) => {
 		const data = priceStatus(args);
 		const s = data.summary;
 		const shown = data.items.slice(0, TEXT_ROWS);
 		const lines = [
-			`Last run ${data.lastRunAt || "never"}${data.stale ? " (STALE: over 36 hours old)" : ""}. ${s.confirmed} confirmed, ${s.changed} changed, ${s.unreachable} unreachable, ${s.needs_browser} need a browser, ${s.unchecked} unchecked.`,
+			`Last run ${data.lastRunAt || "never"}${data.stale ? " (STALE: over 36 hours old)" : ""}. ${s.confirmed} confirmed, ${s.changed} changed, ${s.unreachable} unreachable, ${s.needs_browser} need a browser, ${s.no_quote} have no quote, ${s.not_fetched} not fetched.`,
 			table(["Provider", "Status", "HTTP", "Checked"], shown.map((r) => [r.name, r.status, r.httpStatus, r.checkedAt])),
 			more(shown.length, data.items.length, data.total, data.nextCursor),
 		];

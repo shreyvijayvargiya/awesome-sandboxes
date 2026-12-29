@@ -31,6 +31,7 @@
     "unit": "per minute",
     "sourceQuote": "4vCPU, 16GB RAM @3.1GHz Hobby $0.0044"
   },
+  "priceSource": "pricing_page",
   "notes": "Overage rate on top of a subscription.",
   "comparable": false,
   "checkMode": "http",

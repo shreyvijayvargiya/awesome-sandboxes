@@ -1,7 +1,7 @@
 {
   "id": "codesandbox-sdk",
   "name": "CodeSandbox SDK",
-  "website": "https://codesandbox.io/sdk",
+  "website": "https://codesandbox.io",
   "pricingUrl": null,
   "docsUrl": null,
   "githubUrl": null,
@@ -31,6 +31,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": "Site blocks automated requests.",
   "comparable": true,
   "checkMode": "http",

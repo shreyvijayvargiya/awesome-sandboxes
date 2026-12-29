@@ -1,7 +1,7 @@
 {
   "id": "openreward",
   "name": "OpenReward",
-  "website": "https://docs.openreward.ai",
+  "website": "https://openreward.ai",
   "pricingUrl": null,
   "docsUrl": "https://docs.openreward.ai",
   "githubUrl": "https://github.com/OpenReward",
@@ -31,6 +31,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "http",

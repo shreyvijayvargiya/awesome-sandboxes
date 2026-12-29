@@ -31,8 +31,9 @@
     "hourly2x4": 0.1728,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "included · each vCPU $0.054 an hour · memory"
+    "sourceQuote": "each vCPU $0.054 an hour"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",
@@ -42,7 +43,6 @@
     "gibHour": 0.0162
   },
   "watch": [
-    "$0.054",
     "$0.0162"
   ],
   "recordedAt": "2026-12-29",

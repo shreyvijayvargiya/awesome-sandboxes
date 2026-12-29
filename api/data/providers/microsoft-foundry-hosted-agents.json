@@ -1,7 +1,7 @@
 {
   "id": "microsoft-foundry-hosted-agents",
   "name": "Microsoft Foundry hosted agents",
-  "website": "https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/",
+  "website": "https://azure.microsoft.com/en-us/products/ai-foundry",
   "pricingUrl": "https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/",
   "docsUrl": "https://docs.microsoft.com/en-us/lifecycle/faq/internet-explorer-microsoft-edge",
   "githubUrl": null,
@@ -31,6 +31,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "browser",

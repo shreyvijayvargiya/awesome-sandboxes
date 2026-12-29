@@ -29,8 +29,9 @@
     "hourly2x4": 0.1,
     "currency": "USD",
     "unit": "per compute unit hour",
-    "sourceQuote": "standard MCU rate of $0.05 Tier Free Developer Popular"
+    "sourceQuote": "standard MCU rate of $0.05"
   },
+  "priceSource": "pricing_page",
   "notes": "Billed in MCUs: the larger of vCPUs and RAM / 4 GB.",
   "comparable": true,
   "checkMode": "http",
@@ -41,7 +42,6 @@
     "gib": 4
   },
   "watch": [
-    "$0.05",
     "1vCPU-hour+4GBRAM-hours"
   ],
   "recordedAt": "2026-12-29",

@@ -1,7 +1,7 @@
 {
   "id": "google-agent-runtime",
   "name": "Google Agent Runtime",
-  "website": "https://docs.cloud.google.com",
+  "website": "https://cloud.google.com/products/gemini-enterprise-agent-platform",
   "pricingUrl": "https://cloud.google.com/pricing",
   "docsUrl": "https://docs.cloud.google.com",
   "githubUrl": "https://github.com/googlecloudPlatform",
@@ -31,6 +31,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "browser",

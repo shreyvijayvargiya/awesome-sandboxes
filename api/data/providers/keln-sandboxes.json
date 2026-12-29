@@ -1,7 +1,7 @@
 {
   "id": "keln-sandboxes",
   "name": "Keln Sandboxes",
-  "website": "https://keln.ai/sandboxes",
+  "website": "https://keln.ai",
   "pricingUrl": "https://keln.ai/sandboxes",
   "docsUrl": "https://docs.keln.ai/",
   "githubUrl": null,
@@ -31,8 +31,9 @@
     "hourly2x4": 0.11,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.0226 per vCPU-hour $0.0162 per GiB-hour"
+    "sourceQuote": "$0.0226 per vCPU-hour"
   },
+  "priceSource": "product_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",
@@ -41,7 +42,9 @@
     "vcpuHour": 0.0226,
     "gibHour": 0.0162
   },
-  "watch": [],
+  "watch": [
+    "$0.0162 per GiB-hour"
+  ],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null
 }

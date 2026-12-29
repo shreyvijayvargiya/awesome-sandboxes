@@ -31,8 +31,9 @@
     "hourly2x4": 0.018,
     "currency": "USD",
     "unit": "per machine-hour",
-    "sourceQuote": "2 vCPU · 4 GB RAM · 51 GB disk · $0.018/h"
+    "sourceQuote": "$0.018/h"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",
@@ -42,7 +43,9 @@
     "vcpu": 2,
     "gib": 4
   },
-  "watch": [],
+  "watch": [
+    "2 vCPU · 4 GB RAM"
+  ],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null
 }

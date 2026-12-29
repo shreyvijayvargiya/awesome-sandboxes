@@ -31,6 +31,7 @@
     "unit": "per second",
     "sourceQuote": "$0.0000164 per vCPU"
   },
+  "priceSource": "product_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

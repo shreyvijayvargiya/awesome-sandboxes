@@ -22,15 +22,16 @@
   "mcpServer": null,
   "mcpServerUrl": null,
   "freeTier": null,
-  "billing": "flat",
+  "billing": null,
   "pricing": {
     "perVcpuHour": null,
     "perGbRamHour": null,
     "hourly2x4": null,
-    "currency": "USD",
-    "unit": "monthly plan",
-    "sourceQuote": "billed min Save $124.00 per month"
+    "currency": null,
+    "unit": null,
+    "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "http",

@@ -1,7 +1,7 @@
 {
   "id": "e2b",
   "name": "E2B",
-  "website": "https://e2b.dev/pricing",
+  "website": "https://e2b.dev",
   "pricingUrl": "https://e2b.dev/pricing",
   "docsUrl": "https://docs.e2b.dev/",
   "githubUrl": "https://github.com/e2b-dev/E2B",
@@ -32,8 +32,9 @@
     "hourly2x4": 0.1656,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "1 Hobby / Pro $0.000014/s 2 Hobby / Pro"
+    "sourceQuote": "$0.000014/s"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",
@@ -43,7 +44,6 @@
     "gibHour": 0.0162
   },
   "watch": [
-    "$0.000014/s",
     "$0.0000045/s"
   ],
   "recordedAt": "2026-12-29",

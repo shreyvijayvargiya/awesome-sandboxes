@@ -1,7 +1,7 @@
 {
   "id": "shelter41",
   "name": "Shelter41",
-  "website": "https://shelter41.com/pricing",
+  "website": "https://shelter41.com",
   "pricingUrl": "https://shelter41.com/pricing",
   "docsUrl": "https://docs.shelter41.com/",
   "githubUrl": null,
@@ -31,6 +31,7 @@
     "unit": "per 2 vCPU / 4 GB sandbox hour",
     "sourceQuote": "Small 2 / 4 GiB $0.25"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

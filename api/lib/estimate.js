@@ -23,6 +23,7 @@ export const estimate = (p, { agents, hours, days, vcpu, ram, alwaysOn }) => {
 		billing: p.billing,
 		comparable: p.comparable,
 		note: p.notes || null,
+		priceSource: p.priceSource ?? null,
 	};
 };
 

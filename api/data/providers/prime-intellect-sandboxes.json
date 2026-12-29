@@ -1,7 +1,7 @@
 {
   "id": "prime-intellect-sandboxes",
   "name": "Prime Intellect Sandboxes",
-  "website": "https://docs.primeintellect.ai",
+  "website": "https://www.primeintellect.ai",
   "pricingUrl": "https://docs.primeintellect.ai/traces/pricing-and-settings",
   "docsUrl": "https://docs.primeintellect.ai",
   "githubUrl": "https://github.com/PrimeIntellect-ai",
@@ -33,6 +33,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "http",

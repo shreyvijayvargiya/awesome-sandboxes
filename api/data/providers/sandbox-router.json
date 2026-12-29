@@ -1,7 +1,7 @@
 {
   "id": "sandbox-router",
   "name": "Sandbox Router",
-  "website": "https://www.sandboxrouter.com/pricing",
+  "website": "https://www.sandboxrouter.com",
   "pricingUrl": "https://www.sandboxrouter.com/pricing",
   "docsUrl": null,
   "githubUrl": null,
@@ -31,6 +31,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "http",

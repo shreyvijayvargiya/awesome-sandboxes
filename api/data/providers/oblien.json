@@ -1,7 +1,7 @@
 {
   "id": "oblien",
   "name": "Oblien",
-  "website": "https://oblien.com/pricing",
+  "website": "https://oblien.com",
   "pricingUrl": "https://oblien.com/pricing",
   "docsUrl": "https://oblien.com/docs",
   "githubUrl": "https://github.com/oblien",
@@ -31,8 +31,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "use one slot. $5 / month"
+    "sourceQuote": "$5 / month"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

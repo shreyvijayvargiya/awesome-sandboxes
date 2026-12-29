@@ -9,10 +9,10 @@ export const EUR_USD = 1.0677;
 const toUsd = (rate, fx) => Object.fromEntries(Object.entries(rate).map(([k, v]) => [k, ["vcpuHour", "gibHour", "hour", "unitHour"].includes(k) ? Math.round(v * fx * 1e6) / 1e6 : v]));
 
 const withUsd = (p) => {
-	if (!p.rate) return { ...p, hourly2vcpu4gb: null };
+	if (!p.rate) return { ...p, hourly2vcpu4gb: null, priced: false };
 	const rate = p.pricing.currency === "EUR" ? toUsd(p.rate, EUR_USD) : p.rate;
 	const note = p.pricing.currency === "EUR" ? [p.notes, `Converted from EUR at ${EUR_USD}.`].filter(Boolean).join(" ") : p.notes;
-	return { ...p, rate, notes: note, hourly2vcpu4gb: hourly(hourlyPrice(rate, 2, 4)) };
+	return { ...p, rate, priced: true, notes: note, hourly2vcpu4gb: hourly(hourlyPrice(rate, 2, 4)) };
 };
 
 export const recordedAt = data.recordedAt;

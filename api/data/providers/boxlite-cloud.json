@@ -1,7 +1,7 @@
 {
   "id": "boxlite-cloud",
   "name": "BoxLite Cloud",
-  "website": "https://boxlite.ai/pricing",
+  "website": "https://boxlite.ai",
   "pricingUrl": "https://boxlite.ai/pricing",
   "docsUrl": "https://docs.boxlite.ai/",
   "githubUrl": "https://github.com/boxlite-ai/boxlite",
@@ -31,6 +31,7 @@
     "unit": "per vCPU-hour and GiB-hour",
     "sourceQuote": "$0.0504 / vCPU / hr"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

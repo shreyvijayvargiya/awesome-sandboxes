@@ -1,7 +1,7 @@
 {
   "id": "northflank-sandboxes",
   "name": "Northflank Sandboxes",
-  "website": "https://northflank.com/pricing",
+  "website": "https://northflank.com",
   "pricingUrl": "https://northflank.com/pricing",
   "docsUrl": "https://northflank.com/docs",
   "githubUrl": null,
@@ -29,8 +29,9 @@
     "hourly2x4": 0.0667,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "you go Usage-based From $0.01667 per vCPU hour Deploy"
+    "sourceQuote": "$0.01667 / vCPU / hour"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",
@@ -40,7 +41,6 @@
     "gibHour": 0.00833
   },
   "watch": [
-    "$0.01667",
     "$0.00833"
   ],
   "recordedAt": "2026-12-29",

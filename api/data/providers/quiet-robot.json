@@ -1,7 +1,7 @@
 {
   "id": "quiet-robot",
   "name": "Quiet Robot",
-  "website": "https://www.quietrobot.ai/pricing",
+  "website": "https://www.quietrobot.ai",
   "pricingUrl": "https://www.quietrobot.ai/pricing",
   "docsUrl": "https://www.quietrobot.ai/docs",
   "githubUrl": "https://github.com/Quiet-Robot/kip",
@@ -31,6 +31,7 @@
     "unit": "per 2 vCPU / 4 GB sandbox hour",
     "sourceQuote": "Eco, 2 vCPU, 4 GB $0.09"
   },
+  "priceSource": "pricing_page",
   "notes": "Eco machines share their CPU. Pay-as-you-go rate.",
   "comparable": false,
   "checkMode": "http",

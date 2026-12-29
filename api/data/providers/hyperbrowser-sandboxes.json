@@ -1,7 +1,7 @@
 {
   "id": "hyperbrowser-sandboxes",
   "name": "Hyperbrowser Sandboxes",
-  "website": "https://www.hyperbrowser.ai/sandboxes",
+  "website": "https://www.hyperbrowser.ai",
   "pricingUrl": "https://www.hyperbrowser.ai/sandboxes",
   "docsUrl": "https://www.hyperbrowser.ai/docs",
   "githubUrl": "https://github.com/hyperbrowserai",
@@ -29,8 +29,9 @@
     "hourly2x4": 0.15,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "45 credits / vCPU-hour $0.045 / vCPU-hour Memory 15 credits /"
+    "sourceQuote": "$0.045 / vCPU-hour"
   },
+  "priceSource": "product_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",
@@ -40,7 +41,6 @@
     "gibHour": 0.015
   },
   "watch": [
-    "$0.045/vCPU-hour",
     "$0.015/GiB-hour"
   ],
   "recordedAt": "2026-12-29",

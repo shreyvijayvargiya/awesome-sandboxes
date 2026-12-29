@@ -1,7 +1,7 @@
 {
   "id": "agnt-sandbox",
   "name": "AGNT Sandbox",
-  "website": "https://agnt.gg/pricing",
+  "website": "https://agnt.gg",
   "pricingUrl": "https://agnt.gg/pricing",
   "docsUrl": "https://agnt.gg/docs/",
   "githubUrl": "https://github.com/agnt-gg/agnt",
@@ -31,6 +31,7 @@
     "unit": "monthly plan",
     "sourceQuote": "remote runs from $29/mo"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

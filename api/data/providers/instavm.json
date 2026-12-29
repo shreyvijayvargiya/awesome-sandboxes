@@ -32,8 +32,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "Most Popular Pro $100 /mo"
+    "sourceQuote": "Pro $100 /mo"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

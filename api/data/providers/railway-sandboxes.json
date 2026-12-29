@@ -29,8 +29,9 @@
     "hourly2x4": 0.2222,
     "currency": "USD",
     "unit": "per vCPU-minute and GB-minute while awake",
-    "sourceQuote": "$0.000926 per vCPU"
+    "sourceQuote": "$0.000926 per vCPU-minute"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

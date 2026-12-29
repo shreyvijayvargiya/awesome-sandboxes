@@ -31,6 +31,7 @@
     "unit": "per session hour",
     "sourceQuote": "Sandboxes and tasks cost $1.10 an hour"
   },
+  "priceSource": "docs",
   "notes": "A whole Mac Studio, so size does not change the price.",
   "comparable": false,
   "checkMode": "http",

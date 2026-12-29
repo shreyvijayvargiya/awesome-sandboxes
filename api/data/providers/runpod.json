@@ -1,7 +1,7 @@
 {
   "id": "runpod",
   "name": "RunPod",
-  "website": "https://www.runpod.io/pricing",
+  "website": "https://www.runpod.io",
   "pricingUrl": "https://www.runpod.io/pricing",
   "docsUrl": "https://docs.runpod.io/overview",
   "githubUrl": "https://github.com/runpod",
@@ -31,6 +31,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "http",

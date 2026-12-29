@@ -1,5 +1,6 @@
 /* The shape of data/providers/<id>.json. A field nobody could verify is null, never a guess. */
 import { z } from "zod";
+import { PRICE_SOURCES, lintQuote } from "./lint.js";
 
 export const CATEGORIES = ["managed sandbox", "VM/microVM", "container runtime", "browser sandbox", "code interpreter API", "agent platform", "self-hosted OSS"];
 export const ISOLATION = ["Firecracker", "gVisor", "container", "VM", "WASM", "other"];
@@ -47,8 +48,9 @@ export const providerSchema = z
 			hourly2x4: positive.nullable(),
 			currency: z.enum(["USD", "EUR"]).nullable(),
 			unit: z.string().nullable(),
-			sourceQuote: z.string().refine((q) => q.trim().split(/\s+/).length <= 15, "sourceQuote must be at most 15 words").nullable(),
+			sourceQuote: z.string().superRefine((q, ctx) => lintQuote(q).forEach((flag) => ctx.addIssue({ code: "custom", message: `sourceQuote ${flag}` }))).nullable(),
 		}),
+		priceSource: z.enum(PRICE_SOURCES).nullable(),
 		notes: z.string().nullable(),
 		comparable: z.boolean(),
 		checkMode: z.enum(["http", "browser"]),
@@ -58,4 +60,6 @@ export const providerSchema = z
 		lastCheckedAt: date.nullable(),
 	})
 	.refine((p) => (p.rate === null) === (p.pricing.hourly2x4 === null), "rate and pricing.hourly2x4 must be set together")
+	.refine((p) => Boolean(p.pricing.sourceQuote) === (p.priceSource !== null), "priceSource goes with sourceQuote")
+	.refine((p) => p.priceSource !== "blog" || !p.comparable, "a price from a blog post is not comparable")
 	.refine((p) => !p.rate || (p.pricing.sourceQuote && p.pricingUrl), "a priced provider needs pricingUrl and sourceQuote");

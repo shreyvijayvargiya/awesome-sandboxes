@@ -1,7 +1,7 @@
 {
   "id": "inngest-sandboxes",
   "name": "Inngest Sandboxes",
-  "website": "https://www.inngest.com/pricing",
+  "website": "https://www.inngest.com",
   "pricingUrl": "https://www.inngest.com/pricing",
   "docsUrl": "https://www.inngest.com/docs",
   "githubUrl": "https://github.com/inngest/inngest",
@@ -29,8 +29,9 @@
     "hourly2x4": 0.1224,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "1 vCPU Compute $0.000011 $0.0396 1 GB Memory $0.000003"
+    "sourceQuote": "1 vCPU Compute $0.000011"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

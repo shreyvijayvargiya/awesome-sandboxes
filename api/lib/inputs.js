@@ -1,6 +1,7 @@
 /* One set of input rules for REST and MCP. Bad input fails with a plain message; nothing is clamped. */
 import { z } from "zod";
 import { BILLING, CATEGORIES } from "./schema.js";
+import { PRICE_SOURCES } from "./lint.js";
 
 const number = (name, { min, max, fallback, int, description }) => {
 	const message = `${name} must be ${int ? "a whole number" : "a number"} from ${min} to ${max}.`;
@@ -37,6 +38,8 @@ export const filterShape = {
 	mcpServer: optionalFlag("mcpServer", "Offers an MCP server."),
 	maxHourly: z.number({ error: "maxHourly must be a number from 0 to 1000." }).min(0, { error: "maxHourly must be a number from 0 to 1000." }).max(1000, { error: "maxHourly must be a number from 0 to 1000." }).optional().describe("Highest USD per hour for 2 vCPU / 4 GB."),
 	region: text("region", "Region name. Few providers have verified regions yet."),
+	priced: optionalFlag("priced", "Has a public hourly price that estimates use."),
+	priceSource: oneOf("priceSource", PRICE_SOURCES, "Where the price was read."),
 	comparableOnly: flag("comparableOnly", "Leave out shared, preemptible and beyond-plan rates."),
 	sort: z.enum(["price", "name", "recordedAt"], { error: "sort must be one of: price, name, recordedAt." }).default("price").describe("price is cheapest first, unpriced last."),
 };

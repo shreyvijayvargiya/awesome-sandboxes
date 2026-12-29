@@ -31,6 +31,7 @@
     "unit": "credits (1,000 = $1)",
     "sourceQuote": "200 credits an hour"
   },
+  "priceSource": "docs",
   "notes": "Smallest box is 4 vCPU / 8 GB.",
   "comparable": true,
   "checkMode": "http",

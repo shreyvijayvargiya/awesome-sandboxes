@@ -1,7 +1,7 @@
 {
   "id": "google-cloud-workstations",
   "name": "Google Cloud Workstations",
-  "website": "https://cloud.google.com/workstations/pricing",
+  "website": "https://cloud.google.com/workstations",
   "pricingUrl": "https://cloud.google.com/workstations/pricing",
   "docsUrl": "https://cloud.google.com/docs",
   "githubUrl": null,
@@ -31,6 +31,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "http",

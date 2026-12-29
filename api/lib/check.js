@@ -44,15 +44,15 @@ export const checkProvider = async (p, previous = {}, options = {}) => {
 	const started = Date.now();
 	const done = (status, extra = {}) => ({ status, checkedAt: new Date().toISOString(), httpStatus: null, durationMs: Date.now() - started, snippet: null, ...extra });
 	const wanted = [p.pricing?.sourceQuote, ...(p.watch || [])].filter(Boolean);
-	if (!p.pricingUrl) return { ...done("unchecked"), checkedAt: null };
+	if (!p.pricingUrl) return { ...done("not_fetched"), checkedAt: null };
 	// Only trust a 304 if the stored verdict was made for the same strings.
-	const reusable = previous.wanted === wanted.join("|") && ["confirmed", "unchecked"].includes(previous.status);
+	const reusable = previous.wanted === wanted.join("|") && ["confirmed", "no_quote"].includes(previous.status);
 	const page = await fetchPage(p.pricingUrl, reusable ? previous : {}, options);
 	const meta = { httpStatus: page.status, etag: page.etag || undefined, lastModified: page.lastModified || undefined, wanted: wanted.join("|") };
 	if (page.status === 304 && reusable) return done(previous.status, { ...meta, etag: previous.etag, lastModified: previous.lastModified });
 	if (!page.body) return done("unreachable", { ...meta, snippet: page.error || `HTTP ${page.status}` });
 	if (p.checkMode === "browser") return done("needs_browser", meta);
-	if (!wanted.length) return done("unchecked", meta);
+	if (!wanted.length) return done("no_quote", meta);
 	const text = normalize(page.body);
 	if (wanted.every((v) => found(text, v))) return done("confirmed", meta);
 	// An almost empty page, or one with no prices at all, is drawn by JavaScript.
@@ -86,7 +86,7 @@ export const runChecks = async (providers, previous = {}, { concurrency = 10, ..
 	return { run: { startedAt, finishedAt, durationMs: Date.parse(finishedAt) - Date.parse(startedAt), totals: totals(Object.values(results)) }, providers: results };
 };
 
-export const STATUSES = ["confirmed", "changed", "unreachable", "needs_browser", "unchecked"];
+export const STATUSES = ["confirmed", "changed", "unreachable", "needs_browser", "no_quote", "not_fetched"];
 export const totals = (list) => ({ total: list.length, ...Object.fromEntries(STATUSES.map((s) => [s, list.filter((r) => r.status === s).length])) });
 
 /** Providers whose quote has just stopped appearing. The recorded price stays as it was. */

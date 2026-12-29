@@ -1,7 +1,7 @@
 {
   "id": "vers",
   "name": "Vers",
-  "website": "https://vers.sh/pricing",
+  "website": "https://vers.sh",
   "pricingUrl": "https://vers.sh/pricing",
   "docsUrl": "https://docs.vers.sh/overview",
   "githubUrl": null,
@@ -29,8 +29,9 @@
     "hourly2x4": 0.12,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.04/vCPU-hr + $0.01/GiB-hr"
+    "sourceQuote": "$0.04/vCPU-hr"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",
@@ -39,7 +40,9 @@
     "vcpuHour": 0.04,
     "gibHour": 0.01
   },
-  "watch": [],
+  "watch": [
+    "$0.01/GiB-hr"
+  ],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null
 }

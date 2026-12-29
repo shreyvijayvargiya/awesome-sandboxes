@@ -9,7 +9,7 @@ import { STATUSES, statusOf, statusReport } from "./status.js";
 /** Full public record of one provider. */
 export const view = ({ checkMode, watch, notes, ...p }) => ({ ...p, note: notes || null });
 /** Short row for lists. */
-export const row = (p) => ({ id: p.id, name: p.name, category: p.category, billing: p.billing, hourly2vcpu4gb: p.hourly2vcpu4gb, comparable: p.comparable, note: p.notes || null, website: p.website });
+export const row = (p) => ({ id: p.id, name: p.name, category: p.category, billing: p.billing, hourly2vcpu4gb: p.hourly2vcpu4gb, comparable: p.comparable, note: p.notes || null, website: p.website, pricingUrl: p.pricingUrl, priced: p.priced, priceSource: p.priceSource });
 
 const known = (ids) => {
 	const unknown = ids.filter((id) => !byId.has(id));
@@ -24,7 +24,7 @@ export const shapes = {
 	search: { q: z.string({ error: "q is required." }).min(1, { error: "q is required." }).max(100).describe("Words to find in the name, description or category."), limit: limit(10) },
 	compare: { ids: z.array(id, { error: "ids must be a list of 2 to 10 provider ids." }).min(2, { error: "ids must be a list of 2 to 10 provider ids." }).max(10, { error: "ids must be a list of 2 to 10 provider ids." }).describe("2 to 10 provider ids.") },
 	estimate: { ...workloadShape, providers: z.array(z.string({ error: "providers must be a list of ids." })).max(500).optional().describe("Provider ids from list_providers; all priced providers when omitted."), comparableOnly, limit: limit(10), cursor },
-	status: { limit: limit(25), cursor, status: oneOf("status", STATUSES, "Only results with this status.") },
+	status: { limit: limit(25), cursor, status: oneOf("status", STATUSES, "Only results with this status."), priced: z.boolean({ error: "priced must be true or false." }).optional().describe("Only providers with, or without, an hourly price.") },
 };
 
 export const listProviders = ({ limit: n, cursor: c, sort, ...filters }, shape = view) => {
@@ -56,9 +56,10 @@ export const estimateCost = ({ providers: ids, comparableOnly: only, limit: n, c
 	return { workload, recordedAt, results: page.items, nextCursor: page.nextCursor, total: page.total, unpriced };
 };
 
-export const priceStatus = ({ limit: n, cursor: c, status }) => {
+export const priceStatus = ({ limit: n, cursor: c, status, priced: only }) => {
 	const { providers: all, ...report } = statusReport();
-	const page = paginate(status ? all.filter((p) => p.status === status) : all, { keyOf: (p) => p.name.toLowerCase(), scope: `status:${status || "all"}`, limit: n, cursor: c });
+	const chosen = all.filter((p) => (!status || p.status === status) && (only === undefined || p.priced === only));
+	const page = paginate(chosen, { keyOf: (p) => p.name.toLowerCase(), scope: `status:${status || "all"}:${only ?? "any"}`, limit: n, cursor: c });
 	return { ...report, ...page };
 };
 

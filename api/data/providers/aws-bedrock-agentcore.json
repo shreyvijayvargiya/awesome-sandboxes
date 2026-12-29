@@ -1,7 +1,7 @@
 {
   "id": "aws-bedrock-agentcore",
   "name": "AWS Bedrock AgentCore",
-  "website": "https://docs.aws.amazon.com/bedrock-agentcore/",
+  "website": "https://aws.amazon.com/bedrock/agentcore/",
   "pricingUrl": "https://aws.amazon.com/bedrock/agentcore/pricing/",
   "docsUrl": "https://docs.aws.amazon.com/bedrock-agentcore/",
   "githubUrl": "https://github.com/aws/bedrock-agentcore-sdk-python",
@@ -31,8 +31,9 @@
     "hourly2x4": 0.3228,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "microVMs v2 CPU (arm) $0.1276 per vCPU-hour (consumption) $0.0997"
+    "sourceQuote": "Runtime microVMs v2 CPU (arm) $0.1276 per vCPU-hour"
   },
+  "priceSource": "pricing_page",
   "notes": "Runtime v2 on ARM, consumption pricing. x86 costs more.",
   "comparable": true,
   "checkMode": "http",
@@ -42,7 +43,6 @@
     "gibHour": 0.0169
   },
   "watch": [
-    "$0.1276",
     "$0.0169"
   ],
   "recordedAt": "2026-12-29",

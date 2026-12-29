@@ -1,7 +1,7 @@
 {
   "id": "wbx-sandbox",
   "name": "WBX Sandbox",
-  "website": "https://sandbox.wbx.cz/pricing",
+  "website": "https://sandbox.wbx.cz",
   "pricingUrl": "https://sandbox.wbx.cz/pricing",
   "docsUrl": "https://sandbox.wbx.cz/docs",
   "githubUrl": null,
@@ -31,8 +31,9 @@
     "hourly2x4": 0.128,
     "currency": "USD",
     "unit": "per 2 vCPU / 4 GB sandbox hour",
-    "sourceQuote": "$0.038 $0.013 $0.128"
+    "sourceQuote": "$0.128"
   },
+  "priceSource": "pricing_page",
   "notes": "Pay-as-you-go rate, excluding VAT.",
   "comparable": true,
   "checkMode": "http",
@@ -42,7 +43,9 @@
     "vcpu": 2,
     "gib": 4
   },
-  "watch": [],
+  "watch": [
+    "2 vCPU, 4 GB, 1 hour"
+  ],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null
 }

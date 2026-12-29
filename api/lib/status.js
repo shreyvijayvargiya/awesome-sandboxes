@@ -10,7 +10,7 @@ export const statusOf = (id) => stored.providers[id];
 export const statusReport = (now = Date.now()) => {
 	const items = providers.map((p) => {
 		const r = stored.providers[p.id];
-		return { id: p.id, name: p.name, status: r?.status || "unchecked", checkedAt: r?.checkedAt ?? null, httpStatus: r?.httpStatus ?? null, durationMs: r?.durationMs ?? null, snippet: r?.snippet ?? null, hasPrice: Boolean(p.rate), hasQuote: Boolean(p.pricing.sourceQuote) };
+		return { id: p.id, name: p.name, status: r?.status || "not_fetched", checkedAt: r?.checkedAt ?? null, httpStatus: r?.httpStatus ?? null, durationMs: r?.durationMs ?? null, snippet: r?.snippet ?? null, priced: Boolean(p.rate), hasQuote: Boolean(p.pricing.sourceQuote) };
 	});
 	const lastRunAt = stored.run?.finishedAt ?? null;
 	return {

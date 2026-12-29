@@ -1,7 +1,7 @@
 {
   "id": "gbox",
   "name": "GBOX",
-  "website": "https://docs.gbox.ai/pricing",
+  "website": "https://gbox.ai",
   "pricingUrl": "https://docs.gbox.ai/pricing",
   "docsUrl": "https://docs.gbox.ai/pricing",
   "githubUrl": null,
@@ -22,26 +22,21 @@
   "mcpServer": null,
   "mcpServerUrl": null,
   "freeTier": null,
-  "billing": "while running",
+  "billing": null,
   "pricing": {
-    "perVcpuHour": 0.054,
-    "perGbRamHour": 0.0144,
-    "hourly2x4": 0.1656,
-    "currency": "USD",
-    "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "vCPU $0.054"
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": null,
+    "unit": null,
+    "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "http",
-  "rate": {
-    "type": "resources",
-    "vcpuHour": 0.054,
-    "gibHour": 0.0144
-  },
-  "watch": [
-    "$0.0144 / GiB"
-  ],
+  "rate": null,
+  "watch": [],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null
 }

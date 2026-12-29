@@ -29,8 +29,9 @@
     "hourly2x4": 0.14,
     "currency": "USD",
     "unit": "per 2 vCPU / 4 GB sandbox hour",
-    "sourceQuote": "Small 2 4 GB $ 0.14 Medium 4 8 GB"
+    "sourceQuote": "Small 2 4 GB $ 0.14"
   },
+  "priceSource": "product_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",
@@ -40,9 +41,7 @@
     "vcpu": 2,
     "gib": 4
   },
-  "watch": [
-    "$0.14"
-  ],
+  "watch": [],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null
 }

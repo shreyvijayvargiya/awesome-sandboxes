@@ -1,7 +1,7 @@
 {
   "id": "eqvps-sandboxes",
   "name": "EQVPS Sandboxes",
-  "website": "https://eqvps.com/en/sandboxes",
+  "website": "https://eqvps.com",
   "pricingUrl": "https://eqvps.com/en/sandboxes",
   "docsUrl": "https://eqvps.com/en/docs",
   "githubUrl": null,
@@ -32,8 +32,9 @@
     "hourly2x4": 0.132,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.040 per vCPU-hour + $0.013 per GiB-hour"
+    "sourceQuote": "$0.040 per vCPU-hour"
   },
+  "priceSource": "product_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",
@@ -42,7 +43,9 @@
     "vcpuHour": 0.04,
     "gibHour": 0.013
   },
-  "watch": [],
+  "watch": [
+    "$0.013 per GiB-hour"
+  ],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null
 }

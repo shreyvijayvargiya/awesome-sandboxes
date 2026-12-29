@@ -1,7 +1,7 @@
 {
   "id": "promigence",
   "name": "Promigence",
-  "website": "https://www.promigence.ai/pricing",
+  "website": "https://www.promigence.ai",
   "pricingUrl": "https://www.promigence.ai/pricing",
   "docsUrl": "https://www.promigence.ai/docs",
   "githubUrl": null,
@@ -33,6 +33,7 @@
     "unit": null,
     "sourceQuote": null
   },
+  "priceSource": null,
   "notes": null,
   "comparable": true,
   "checkMode": "browser",

@@ -1,7 +1,7 @@
 {
   "id": "mastra-platform",
   "name": "Mastra Platform",
-  "website": "https://mastra.ai/pricing",
+  "website": "https://mastra.ai",
   "pricingUrl": "https://mastra.ai/pricing",
   "docsUrl": "https://mastra.ai/docs",
   "githubUrl": "https://github.com/mastra-ai/mastra",
@@ -29,8 +29,9 @@
     "hourly2x4": 1.5,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "Memory 360 GB-hours then $0.25 / GB-hour 720 GB-hours then $0.25"
+    "sourceQuote": "360 GB-hours then $0.25 / GB-hour"
   },
+  "priceSource": "pricing_page",
   "notes": "Price beyond the plan's included usage.",
   "comparable": false,
   "checkMode": "http",
@@ -40,7 +41,6 @@
     "gibHour": 0.25
   },
   "watch": [
-    "$0.25/GB-hour",
     "$0.25/vCPU-hour"
   ],
   "recordedAt": "2026-12-29",

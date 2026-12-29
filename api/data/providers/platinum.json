@@ -1,7 +1,7 @@
 {
   "id": "platinum",
   "name": "Platinum",
-  "website": "https://www.platinum.dev/pricing",
+  "website": "https://www.platinum.dev",
   "pricingUrl": "https://www.platinum.dev/pricing",
   "docsUrl": "https://www.platinum.dev/docs",
   "githubUrl": null,
@@ -29,8 +29,9 @@
     "hourly2x4": 0.108,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.0324 / vCPU·hr · $0.0108 / GiB RAM·hr"
+    "sourceQuote": "$0.0324 per vCPU-hour"
   },
+  "priceSource": "pricing_page",
   "notes": "Disk is extra.",
   "comparable": true,
   "checkMode": "http",
@@ -39,7 +40,9 @@
     "vcpuHour": 0.0324,
     "gibHour": 0.0108
   },
-  "watch": [],
+  "watch": [
+    "$0.0108"
+  ],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null
 }

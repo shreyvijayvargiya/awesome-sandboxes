@@ -1,7 +1,7 @@
 {
   "id": "beam",
   "name": "Beam",
-  "website": "https://www.beam.cloud/pricing",
+  "website": "https://www.beam.cloud",
   "pricingUrl": "https://www.beam.cloud/pricing",
   "docsUrl": "https://docs.beam.cloud/v2/getting-started/introduction",
   "githubUrl": null,
@@ -29,8 +29,9 @@
     "hourly2x4": 0.14,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "up to 5.7 GHz. $0.05 /hr $0.01 /hr $0.28 /hr"
+    "sourceQuote": "$0.05 /hr"
   },
+  "priceSource": "pricing_page",
   "notes": "Performance tier, the default for new accounts.",
   "comparable": true,
   "checkMode": "http",
@@ -40,8 +41,7 @@
     "gibHour": 0.01
   },
   "watch": [
-    "$0.05/hr",
-    "$0.01/hr"
+    "$0.01 /hr"
   ],
   "recordedAt": "2026-12-29",
   "lastCheckedAt": null

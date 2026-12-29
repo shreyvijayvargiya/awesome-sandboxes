@@ -31,8 +31,9 @@
     "hourly2x4": 0.1656,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "while sandboxes are running. $0.0504 / hour Memory ["
+    "sourceQuote": "$ 0.0504 /vCPU-hour"
   },
+  "priceSource": "pricing_page",
   "notes": null,
   "comparable": true,
   "checkMode": "http",
@@ -42,7 +43,6 @@
     "gibHour": 0.0162
   },
   "watch": [
-    "$0.0504",
     "$0.0162"
   ],
   "recordedAt": "2026-12-29",

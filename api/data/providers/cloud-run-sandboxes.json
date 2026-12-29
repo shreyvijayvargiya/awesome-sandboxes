@@ -1,7 +1,7 @@
 {
   "id": "cloud-run-sandboxes",
   "name": "Cloud Run sandboxes",
-  "website": "https://docs.cloud.google.com/run/docs/code-execution",
+  "website": "https://cloud.google.com/run",
   "pricingUrl": "https://cloud.google.com/run/pricing",
   "docsUrl": "https://docs.cloud.google.com/run/docs/code-execution",
   "githubUrl": "https://github.com/googlecloudPlatform",
@@ -31,6 +31,7 @@
     "unit": "per vCPU-hour and GiB-hour",
     "sourceQuote": "CPU (per vCPU-second) $0.000018"
   },
+  "priceSource": "pricing_page",
   "notes": "Instance-based billing rate of the Cloud Run service that hosts the sandbox.",
   "comparable": true,
   "checkMode": "http",

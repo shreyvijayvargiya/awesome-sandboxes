@@ -1,7 +1,7 @@
 {
   "id": "daytona",
   "name": "Daytona",
-  "website": "https://www.daytona.io/pricing",
+  "website": "https://www.daytona.io",
   "pricingUrl": "https://www.daytona.io/pricing",
   "docsUrl": "https://www.daytona.com/docs",
   "githubUrl": "https://github.com/daytona",
@@ -29,8 +29,9 @@
     "hourly2x4": 0.1158,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "Cortex · Apple M4 $0.0706 AMD Zen 4 ·"
+    "sourceQuote": "$0.0706 / core / hr"
   },
+  "priceSource": "pricing_page",
   "notes": "On-demand rate of the lowest CPU tier, where one core is 2 vCPUs. Faster CPU tiers cost more.",
   "comparable": true,
   "checkMode": "http",
@@ -40,7 +41,6 @@
     "gibHour": 0.0113
   },
   "watch": [
-    "$0.0706",
     "$0.0113"
   ],
   "recordedAt": "2026-12-29",

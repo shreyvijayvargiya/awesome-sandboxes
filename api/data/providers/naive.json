@@ -1,7 +1,7 @@
 {
   "id": "naive",
   "name": "Naive",
-  "website": "https://usenaive.ai/docs/pricing",
+  "website": "https://usenaive.ai",
   "pricingUrl": "https://usenaive.ai/docs/pricing",
   "docsUrl": "https://usenaive.ai/docs/pricing",
   "githubUrl": null,
@@ -29,8 +29,9 @@
     "hourly2x4": null,
     "currency": "USD",
     "unit": "monthly plan",
-    "sourceQuote": "paid plan: Standard $20/mo"
+    "sourceQuote": "Standard $20 a month"
   },
+  "priceSource": "docs",
   "notes": null,
   "comparable": true,
   "checkMode": "http",

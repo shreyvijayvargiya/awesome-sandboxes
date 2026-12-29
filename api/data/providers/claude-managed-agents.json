@@ -1,7 +1,7 @@
 {
   "id": "claude-managed-agents",
   "name": "Claude Managed Agents",
-  "website": "https://platform.claude.com",
+  "website": "https://claude.com",
   "pricingUrl": "https://claude.com/pricing",
   "docsUrl": "https://platform.claude.com/docs",
   "githubUrl": null,
@@ -31,6 +31,7 @@
     "unit": "per session hour",
     "sourceQuote": "$0.08 per session-hour"
   },
+  "priceSource": "pricing_page",
   "notes": "Per session-hour; model tokens are extra.",
   "comparable": false,
   "checkMode": "http",
