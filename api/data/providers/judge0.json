@@ -1,0 +1,43 @@
+{
+  "id": "judge0",
+  "name": "Judge0",
+  "website": "https://github.com/judge0/judge0",
+  "pricingUrl": null,
+  "docsUrl": "https://docs.github.com/en",
+  "githubUrl": "https://github.com/judge0/judge0",
+  "logoUrl": "https://github.com/fluidicon.png",
+  "description": "Sandboxed code execution engine, 60+ languages",
+  "category": "self-hosted OSS",
+  "openSource": true,
+  "license": "GPL-3.0",
+  "selfHostable": true,
+  "hq": null,
+  "founded": null,
+  "isolation": "WASM",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "Python"
+  ],
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": null,
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": null,
+    "unit": null,
+    "sourceQuote": null
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": null,
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

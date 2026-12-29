@@ -1,0 +1,48 @@
+{
+  "id": "wbx-sandbox",
+  "name": "WBX Sandbox",
+  "website": "https://sandbox.wbx.cz/pricing",
+  "pricingUrl": "https://sandbox.wbx.cz/pricing",
+  "docsUrl": "https://sandbox.wbx.cz/docs",
+  "githubUrl": null,
+  "logoUrl": null,
+  "description": "EU sandboxes and jobs for agents, with flat plans",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "Python"
+  ],
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "Welcome credit, no card",
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": 0.128,
+    "currency": "USD",
+    "unit": "per 2 vCPU / 4 GB sandbox hour",
+    "sourceQuote": "$0.038 $0.013 $0.128"
+  },
+  "notes": "Pay-as-you-go rate, excluding VAT.",
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "size",
+    "hour": 0.128,
+    "vcpu": 2,
+    "gib": 4
+  },
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

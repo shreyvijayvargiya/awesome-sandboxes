@@ -1,0 +1,48 @@
+{
+  "id": "northflank-sandboxes",
+  "name": "Northflank Sandboxes",
+  "website": "https://northflank.com/pricing",
+  "pricingUrl": "https://northflank.com/pricing",
+  "docsUrl": "https://northflank.com/docs",
+  "githubUrl": null,
+  "logoUrl": null,
+  "description": "Sandboxes inside a full Kubernetes developer platform, BYOC",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": "gVisor",
+  "regions": null,
+  "gpu": true,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "$20 / month",
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.01667,
+    "perGbRamHour": 0.00833,
+    "hourly2x4": 0.0667,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "you go Usage-based From $0.01667 per vCPU hour Deploy"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.01667,
+    "gibHour": 0.00833
+  },
+  "watch": [
+    "$0.01667",
+    "$0.00833"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

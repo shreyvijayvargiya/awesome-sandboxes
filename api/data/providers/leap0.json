@@ -1,0 +1,43 @@
+{
+  "id": "leap0",
+  "name": "Leap0",
+  "website": "https://leap0.dev",
+  "pricingUrl": null,
+  "docsUrl": "https://leap0.dev/docs",
+  "githubUrl": "https://github.com/leap0-dev",
+  "logoUrl": "https://leap0.dev/favicon.svg",
+  "description": "Sandbox cloud: a small Linux VM per code run",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": "Firecracker",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": 100,
+  "sdks": [
+    "Python"
+  ],
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "contact sales",
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": null,
+    "unit": null,
+    "sourceQuote": null
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": null,
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

@@ -1,0 +1,48 @@
+{
+  "id": "together-code-sandbox",
+  "name": "Together Code Sandbox",
+  "website": "https://www.together.ai",
+  "pricingUrl": "https://www.together.ai/pricing",
+  "docsUrl": "https://docs.together.ai/",
+  "githubUrl": null,
+  "logoUrl": "https://cdn.prod.website-files.com/69654e88dce9154b5f1206dd/69a59cff65ed0f267dd2fbe8_touchicon.png",
+  "description": "Code sandboxes on Together AI's model cloud",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": 2022,
+  "isolation": "VM",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.0446,
+    "perGbRamHour": 0.0149,
+    "hourly2x4": 0.1488,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "costs Price/Hour Per vCPU $0.0446 Per GiB RAM $0.0149"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.0446,
+    "gibHour": 0.0149
+  },
+  "watch": [
+    "$0.0446",
+    "$0.0149"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

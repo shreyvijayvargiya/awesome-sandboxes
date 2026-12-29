@@ -1,0 +1,50 @@
+{
+  "id": "superserve",
+  "name": "Superserve",
+  "website": "https://superserve.ai",
+  "pricingUrl": "https://superserve.ai/pricing",
+  "docsUrl": "https://docs.superserve.ai/",
+  "githubUrl": "https://github.com/superserve-ai/superserve",
+  "logoUrl": "https://www.superserve.ai/assets/icons/icon-512x512.png",
+  "description": "VMs for long-horizon agents that pause with memory and fork",
+  "category": "managed sandbox",
+  "openSource": false,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "Python"
+  ],
+  "mcpServer": true,
+  "mcpServerUrl": "https://docs.superserve.ai/integrations/mcp",
+  "freeTier": "Trial credit",
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.0504,
+    "perGbRamHour": 0.0162,
+    "hourly2x4": 0.1656,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "while sandboxes are running. $0.0504 / hour Memory ["
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.0504,
+    "gibHour": 0.0162
+  },
+  "watch": [
+    "$0.0504",
+    "$0.0162"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

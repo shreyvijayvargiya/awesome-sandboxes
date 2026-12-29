@@ -1,0 +1,47 @@
+{
+  "id": "tangle-sandbox",
+  "name": "Tangle Sandbox",
+  "website": "https://www.tangle.tools",
+  "pricingUrl": "https://www.tangle.tools/pricing/",
+  "docsUrl": "https://docs.tangle.tools/",
+  "githubUrl": "https://github.com/tangle-network",
+  "logoUrl": "https://www.tangle.tools/apple-touch-icon-v1.png",
+  "description": "Isolated Linux sandboxes from SDK, CLI or HTTPS",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": "Firecracker",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.0626,
+    "perGbRamHour": 0.007051,
+    "hourly2x4": 0.1534,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "Dedicated cores $0.0313 per vCPU-hour"
+  },
+  "notes": "Dedicated-core rate (two threads a core); shared cores cost less. $0.04 an hour minimum.",
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.0626,
+    "gibHour": 0.007051
+  },
+  "watch": [
+    "$0.007051"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

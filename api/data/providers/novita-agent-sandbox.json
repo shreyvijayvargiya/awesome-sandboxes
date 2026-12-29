@@ -1,0 +1,48 @@
+{
+  "id": "novita-agent-sandbox",
+  "name": "Novita Agent Sandbox",
+  "website": "https://novita.ai",
+  "pricingUrl": "https://novita.ai/docs/guides/sandbox-pricing",
+  "docsUrl": "https://docs.novita.ai/skill.md",
+  "githubUrl": null,
+  "logoUrl": "https://novita.ai/favicon.ico",
+  "description": "AI cloud with model APIs, GPUs and an agent sandbox",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": true,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.03528,
+    "perGbRamHour": 0.01152,
+    "hourly2x4": 0.1166,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "Configuration CPU Virtual CPU $0.03528 / vCPU / hour"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.03528,
+    "gibHour": 0.01152
+  },
+  "watch": [
+    "$0.03528",
+    "$0.01152"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

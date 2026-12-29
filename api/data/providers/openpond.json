@@ -1,0 +1,43 @@
+{
+  "id": "openpond",
+  "name": "OpenPond",
+  "website": "https://openpond.ai",
+  "pricingUrl": "https://openpond.ai/pricing",
+  "docsUrl": "https://openpond.ai/docs",
+  "githubUrl": "https://github.com/openpond/openpond",
+  "logoUrl": "https://openpond.ai/apple-touch-icon.png",
+  "description": "Agent workspace with cloud sandboxes",
+  "category": "managed sandbox",
+  "openSource": true,
+  "license": "MIT",
+  "selfHostable": true,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "Python"
+  ],
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "Free plan",
+  "billing": null,
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": null,
+    "unit": null,
+    "sourceQuote": null
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": null,
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

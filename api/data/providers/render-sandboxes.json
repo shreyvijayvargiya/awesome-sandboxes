@@ -1,0 +1,48 @@
+{
+  "id": "render-sandboxes",
+  "name": "Render Sandboxes",
+  "website": "https://render.com/docs/sandboxes-limits",
+  "pricingUrl": "https://render.com/pricing",
+  "docsUrl": "https://render.com/docs/sandboxes-limits",
+  "githubUrl": "https://github.com/render-examples/render-workflows-examples-ts",
+  "logoUrl": "https://render.com/icon.svg?icon.00d01gt742wgb.svg?dpl=3792e47acded",
+  "description": "Isolated environments on Render (public beta)",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": 2018,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "Python",
+    "TypeScript"
+  ],
+  "mcpServer": true,
+  "mcpServerUrl": "https://render.com/docs/mcp-server",
+  "freeTier": null,
+  "billing": "active time",
+  "pricing": {
+    "perVcpuHour": 0.12,
+    "perGbRamHour": 0.019,
+    "hourly2x4": 0.316,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "$0.12 / active CPU hour 4 GB RAM $0.076/hour"
+  },
+  "notes": "CPU billed on active time, memory as provisioned.",
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.12,
+    "gibHour": 0.019
+  },
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

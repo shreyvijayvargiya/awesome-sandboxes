@@ -1,0 +1,47 @@
+{
+  "id": "coreweave-sandboxes",
+  "name": "CoreWeave Sandboxes",
+  "website": "https://www.coreweave.com/forge-pricing/inference-agents",
+  "pricingUrl": "https://www.coreweave.com/forge-pricing/inference-agents",
+  "docsUrl": "https://docs.coreweave.com/",
+  "githubUrl": "https://github.com/coreweave/reference-architecture",
+  "logoUrl": "https://cdn.prod.website-files.com/62ba1fb86485b6d5029975c4/676dd39272d1e888a56c48ad_logo_coreweave_solo_256x256.png",
+  "description": "Sandboxes on CoreWeave; GPU in private preview",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": true,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.128,
+    "perGbRamHour": 0.0212,
+    "hourly2x4": 0.3408,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "per CPU-core / hour Price $0.128"
+  },
+  "notes": "Priced per CPU core.",
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.128,
+    "gibHour": 0.0212
+  },
+  "watch": [
+    "$0.0212"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

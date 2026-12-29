@@ -1,6 +1,6 @@
 # Sandbox prices API
 
-A small Hono app serving `rates.json`. No database and no AI model.
+A small Hono app serving `data/providers.json`, built from `data/providers/<id>.json`. No database and no AI model.
 
 | Path | Returns |
 |---|---|
@@ -20,4 +20,4 @@ npm run check   # check every pricing page from your machine
 
 ## Add a provider
 
-Add an entry to `rates.json` and open a pull request. `watch` lists the price text exactly as the pricing page prints it. The page must show it in plain HTML, not only after JavaScript runs.
+See [CONTRIBUTING.md](../CONTRIBUTING.md) for the file format.

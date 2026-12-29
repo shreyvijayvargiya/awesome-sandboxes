@@ -1,0 +1,48 @@
+{
+  "id": "mastra-platform",
+  "name": "Mastra Platform",
+  "website": "https://mastra.ai/pricing",
+  "pricingUrl": "https://mastra.ai/pricing",
+  "docsUrl": "https://mastra.ai/docs",
+  "githubUrl": "https://github.com/mastra-ai/mastra",
+  "logoUrl": "https://mastra.ai/favicon/new-brand/apple-touch-icon.png",
+  "description": "Serverless agent projects and sandboxes from Mastra",
+  "category": "agent platform",
+  "openSource": false,
+  "license": null,
+  "selfHostable": null,
+  "hq": "US",
+  "founded": 2024,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "Free plan",
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.25,
+    "perGbRamHour": 0.25,
+    "hourly2x4": 1.5,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "Memory 360 GB-hours then $0.25 / GB-hour 720 GB-hours then $0.25"
+  },
+  "notes": "Price beyond the plan's included usage.",
+  "comparable": false,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.25,
+    "gibHour": 0.25
+  },
+  "watch": [
+    "$0.25/GB-hour",
+    "$0.25/vCPU-hour"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

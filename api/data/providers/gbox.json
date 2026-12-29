@@ -1,0 +1,47 @@
+{
+  "id": "gbox",
+  "name": "GBOX",
+  "website": "https://docs.gbox.ai/pricing",
+  "pricingUrl": "https://docs.gbox.ai/pricing",
+  "docsUrl": "https://docs.gbox.ai/pricing",
+  "githubUrl": null,
+  "logoUrl": "https://docs.gbox.ai/mintlify-assets/_mintlify/favicons/gbox-551f8aad/iyr_Vuzw2zXkgJvV/_generated/favicon/apple-touch-icon.png",
+  "description": "Android, browser, desktop and Linux boxes for agents",
+  "category": "browser sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.054,
+    "perGbRamHour": 0.0144,
+    "hourly2x4": 0.1656,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "vCPU $0.054"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.054,
+    "gibHour": 0.0144
+  },
+  "watch": [
+    "$0.0144 / GiB"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

@@ -1,0 +1,50 @@
+{
+  "id": "vercel-sandbox",
+  "name": "Vercel Sandbox",
+  "website": "https://vercel.com/docs/vercel-sandbox/pricing",
+  "pricingUrl": "https://vercel.com/docs/vercel-sandbox/pricing",
+  "docsUrl": "https://vercel.com/docs/vercel-sandbox/pricing",
+  "githubUrl": "https://github.com/vercel",
+  "logoUrl": null,
+  "description": "Isolated Linux microVMs for agent-written code",
+  "category": "managed sandbox",
+  "openSource": false,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "Python"
+  ],
+  "mcpServer": true,
+  "mcpServerUrl": "https://vercel.com/docs/mcp",
+  "freeTier": "Hobby allowance",
+  "billing": "active time",
+  "pricing": {
+    "perVcpuHour": 0.128,
+    "perGbRamHour": 0.0212,
+    "hourly2x4": 0.3408,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "Active CPU 5 hours/month $0.128/hour $0.128/hour Sandbox Provisioned Memory"
+  },
+  "notes": "CPU is billed on active time; estimates leave out memory billed while idle.",
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.128,
+    "gibHour": 0.0212
+  },
+  "watch": [
+    "$0.128/hour",
+    "$0.0212/GB-hour"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

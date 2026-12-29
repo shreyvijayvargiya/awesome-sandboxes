@@ -1,0 +1,47 @@
+{
+  "id": "epho",
+  "name": "Epho",
+  "website": "https://epho.io",
+  "pricingUrl": "https://epho.io/",
+  "docsUrl": "https://epho.io/docs",
+  "githubUrl": null,
+  "logoUrl": null,
+  "description": "Short-lived sandboxes that run coding agents",
+  "category": "agent platform",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "$10 credit",
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.05904,
+    "perGbRamHour": 0.01908,
+    "hourly2x4": 0.1944,
+    "currency": "USD",
+    "unit": "per second",
+    "sourceQuote": "$0.0000164 per vCPU"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.05904,
+    "gibHour": 0.01908
+  },
+  "watch": [
+    "$0.0000053 per GiB"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

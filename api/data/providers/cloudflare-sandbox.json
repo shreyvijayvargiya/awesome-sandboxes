@@ -1,0 +1,48 @@
+{
+  "id": "cloudflare-sandbox",
+  "name": "Cloudflare Sandbox",
+  "website": "https://developers.cloudflare.com/sandbox/",
+  "pricingUrl": "https://developers.cloudflare.com/containers/pricing/",
+  "docsUrl": null,
+  "githubUrl": "https://github.com/cloudflare/cloudflare-docs",
+  "logoUrl": "https://developers.cloudflare.com/favicon.ico",
+  "description": "Sandbox SDK driven from a Worker, on Cloudflare's network",
+  "category": "managed sandbox",
+  "openSource": false,
+  "license": null,
+  "selfHostable": null,
+  "hq": "US",
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": true,
+  "mcpServerUrl": "https://github.com/cloudflare/mcp",
+  "freeTier": "Free allowance",
+  "billing": "active time",
+  "pricing": {
+    "perVcpuHour": 0.072,
+    "perGbRamHour": 0.009,
+    "hourly2x4": 0.18,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "GiB-second 375 vCPU-minutes/month + $0.000020 per additional vCPU-second 200"
+  },
+  "notes": "Needs the Workers Paid plan. Disk is extra.",
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.072,
+    "gibHour": 0.009
+  },
+  "watch": [
+    "$0.000020",
+    "$0.0000025"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "rivet",
+  "name": "Rivet",
+  "website": "https://rivet.dev",
+  "pricingUrl": "https://rivet.dev/pricing/",
+  "docsUrl": "https://rivet.dev/docs/",
+  "githubUrl": "https://github.com/rivet-dev/rivet",
+  "logoUrl": "https://assets.rivet.dev/website/public/icons/apple-touch-icon.png?20240925",
+  "description": "agentOS light sandboxes plus long-lived Actors",
+  "category": "managed sandbox",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "selfHostable": true,
+  "hq": "US",
+  "founded": 2022,
+  "isolation": "WASM",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": 99,
+  "sdks": [
+    "TypeScript"
+  ],
+  "mcpServer": true,
+  "mcpServerUrl": "https://rivet.dev/docs/mcp/",
+  "freeTier": "Free plan",
+  "billing": "flat",
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": "USD",
+    "unit": "monthly plan",
+    "sourceQuote": "Get Started Hobby $18 /mo"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": null,
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

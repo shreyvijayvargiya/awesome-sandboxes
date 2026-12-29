@@ -1,0 +1,47 @@
+{
+  "id": "railway-sandboxes",
+  "name": "Railway Sandboxes",
+  "website": "https://railway.com",
+  "pricingUrl": "https://railway.com/pricing",
+  "docsUrl": "https://docs.railway.com/maturity/compare-to-render",
+  "githubUrl": "https://github.com/railwayapp",
+  "logoUrl": "https://railway.com/apple-touch-icon.png",
+  "description": "Sandboxes and Cloud Agents on Railway's app platform",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": 2020,
+  "isolation": "VM",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "active time",
+  "pricing": {
+    "perVcpuHour": 0.05556,
+    "perGbRamHour": 0.02778,
+    "hourly2x4": 0.2222,
+    "currency": "USD",
+    "unit": "per vCPU-minute and GB-minute while awake",
+    "sourceQuote": "$0.000926 per vCPU"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.05556,
+    "gibHour": 0.02778
+  },
+  "watch": [
+    "$0.000463 per GB-minute"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

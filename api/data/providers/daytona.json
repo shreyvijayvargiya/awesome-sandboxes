@@ -1,0 +1,48 @@
+{
+  "id": "daytona",
+  "name": "Daytona",
+  "website": "https://www.daytona.io/pricing",
+  "pricingUrl": "https://www.daytona.io/pricing",
+  "docsUrl": "https://www.daytona.com/docs",
+  "githubUrl": "https://github.com/daytona",
+  "logoUrl": "https://www.daytona.com/apple-touch-icon.png",
+  "description": "Sandboxes for AI-generated code, Linux/Windows/macOS classes",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": true,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "$200; up to $50k startups",
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.0353,
+    "perGbRamHour": 0.0113,
+    "hourly2x4": 0.1158,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "Cortex · Apple M4 $0.0706 AMD Zen 4 ·"
+  },
+  "notes": "On-demand rate of the lowest CPU tier, where one core is 2 vCPUs. Faster CPU tiers cost more.",
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.0353,
+    "gibHour": 0.0113
+  },
+  "watch": [
+    "$0.0706",
+    "$0.0113"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

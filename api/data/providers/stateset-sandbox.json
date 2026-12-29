@@ -1,0 +1,43 @@
+{
+  "id": "stateset-sandbox",
+  "name": "StateSet Sandbox",
+  "website": "https://sandbox.stateset.app",
+  "pricingUrl": "https://sandbox.stateset.app/pricing",
+  "docsUrl": "https://sandbox.stateset.app/docs",
+  "githubUrl": "https://github.com/stateset/stateset-sandbox",
+  "logoUrl": "https://sandbox.stateset.app/favicon.svg",
+  "description": "An isolated Kubernetes pod per agent run",
+  "category": "container runtime",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": "gVisor",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "TypeScript"
+  ],
+  "mcpServer": true,
+  "mcpServerUrl": "https://sandbox.stateset.app/mcp",
+  "freeTier": null,
+  "billing": "flat",
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": "USD",
+    "unit": "monthly plan",
+    "sourceQuote": "Pro Most Popular $49 /month"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": null,
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

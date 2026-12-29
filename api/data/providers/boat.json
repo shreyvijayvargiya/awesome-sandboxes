@@ -1,0 +1,48 @@
+{
+  "id": "boat",
+  "name": "boat",
+  "website": "https://boat.dev",
+  "pricingUrl": "https://boat.dev/pricing",
+  "docsUrl": "https://docs.boat.dev/quickstart",
+  "githubUrl": null,
+  "logoUrl": "https://boat.dev/apple-touch-icon.png",
+  "description": "Full Ubuntu VMs with a 60fps desktop, Docker and `boat fork`",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": "VM",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "TypeScript"
+  ],
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "7-day trial, 25 h",
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": 0.018,
+    "currency": "USD",
+    "unit": "per machine-hour",
+    "sourceQuote": "2 vCPU · 4 GB RAM · 51 GB disk · $0.018/h"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "size",
+    "hour": 0.018,
+    "vcpu": 2,
+    "gib": 4
+  },
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

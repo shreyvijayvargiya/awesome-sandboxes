@@ -2,27 +2,15 @@ import { Hono } from "hono";
 import { cors } from "hono/cors";
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js";
 import { z } from "zod";
-import data from "./rates.json" with { type: "json" };
+import { byId, priced, providers, recordedAt } from "./lib/data.js";
 import { checkAll } from "./lib/check.js";
-import { hourly, hourlyPrice, rank } from "./lib/estimate.js";
+import { rank } from "./lib/estimate.js";
 import { InputError, comparableOnly, fromQuery, parse, workloadShape } from "./lib/inputs.js";
 import { createMcpServer } from "./lib/mcp.js";
 
-const { providers, recordedAt } = data;
-const byId = new Map(providers.map((p) => [p.id, p]));
-
-const view = (p) => ({
-	id: p.id,
-	name: p.name,
-	hourly2vcpu4gb: hourly(hourlyPrice(p.rate, 2, 4)),
-	billing: p.billing,
-	rate: p.rate,
-	note: p.note || null,
-	comparable: p.comparable,
-	pricingUrl: p.pricingUrl,
-	recordedAt,
-});
-const list = () => providers.map(view).sort((a, b) => a.hourly2vcpu4gb - b.hourly2vcpu4gb);
+const view = ({ checkMode, watch, notes, ...p }) => ({ ...p, note: notes || null });
+// Priced providers first, cheapest first; the rest follow by name.
+const list = () => [...priced].sort((a, b) => a.hourly2vcpu4gb - b.hourly2vcpu4gb).concat(providers.filter((p) => !p.rate).sort((a, b) => a.name.localeCompare(b.name))).map(view);
 
 const estimateShape = { ...workloadShape, providers: z.array(z.string({ error: "providers must be a list of ids." })).max(500).optional().describe("Provider ids from list_providers; all when omitted."), comparableOnly };
 const estimateInput = z.strictObject(estimateShape);
@@ -30,7 +18,7 @@ const estimateInput = z.strictObject(estimateShape);
 const estimates = ({ providers: ids, comparableOnly: only, ...workload }) => {
 	const unknown = (ids || []).filter((id) => !byId.has(id));
 	if (unknown.length) throw new InputError(`Unknown provider id: ${unknown.join(", ")}. Use list_providers to see ids.`);
-	const chosen = ids?.length ? ids.map((id) => byId.get(id)) : providers;
+	const chosen = ids?.length ? ids.map((id) => byId.get(id)).filter((p) => p.rate) : priced;
 	return { workload, recordedAt, results: rank(chosen, workload, { comparableOnly: only }) };
 };
 
@@ -38,11 +26,11 @@ export const markdown = (origin) =>
 	[
 		"# AI agent sandbox prices",
 		"",
-		`${providers.length} providers. USD per hour for 2 vCPU / 4 GB at full use. Rates recorded ${recordedAt} from each provider's pricing page; confirm there before buying.`,
+		`${providers.length} providers, ${priced.length} with a published hourly price. USD per hour for 2 vCPU / 4 GB at full use. Recorded ${recordedAt} from each provider's pricing page; confirm there before buying.`,
 		"",
 		"| Provider | id | $/h | Billing | Note | Source |",
 		"|---|---|---|---|---|---|",
-		...list().map((p) => `| ${p.name} | ${p.id} | ${p.hourly2vcpu4gb} | ${p.billing === "active" ? "active time" : "while running"} | ${p.note} | ${p.pricingUrl} |`),
+		...list().filter((p) => p.rate).map((p) => `| ${p.name} | ${p.id} | ${p.hourly2vcpu4gb} | ${p.billing} | ${p.note || ""} | ${p.pricingUrl} |`),
 		"",
 		"## API",
 		`- ${origin}/v1/providers (JSON; add /{id} for one)`,
@@ -74,7 +62,7 @@ const openapi = (origin) => {
 	};
 };
 
-const row = z.looseObject({ id: z.string(), name: z.string(), billing: z.string(), comparable: z.boolean(), note: z.string().nullable() });
+const row = z.looseObject({ id: z.string(), name: z.string(), billing: z.string().nullable(), comparable: z.boolean(), note: z.string().nullable() });
 const tools = (origin) => [
 	{
 		name: "list_providers",
@@ -103,7 +91,7 @@ const tools = (origin) => [
 		input: z.strictObject({}),
 		output: z.looseObject({ checkedAt: z.string(), summary: z.looseObject({}), providers: z.array(z.looseObject({ id: z.string(), status: z.string() })) }),
 		run: async () => {
-			const data = await checkAll(providers);
+			const data = await checkAll(priced);
 			return { text: `Checked ${data.checkedAt}: ${JSON.stringify(data.summary)}`, data };
 		},
 	},
@@ -134,7 +122,7 @@ app.onError((e, c) => {
 app.get("/v1/status", async (c) => {
 	const refresh = c.req.query("refresh") === "1";
 	c.header("cache-control", refresh ? "no-store" : "public, s-maxage=3600, stale-while-revalidate=86400");
-	return c.json(await checkAll(providers, { refresh }));
+	return c.json(await checkAll(priced, { refresh }));
 });
 app.all("/mcp", async (c) => {
 	// Stateless: a fresh server per request, which suits serverless.

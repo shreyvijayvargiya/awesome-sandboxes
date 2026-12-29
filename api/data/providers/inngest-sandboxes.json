@@ -1,0 +1,48 @@
+{
+  "id": "inngest-sandboxes",
+  "name": "Inngest Sandboxes",
+  "website": "https://www.inngest.com/pricing",
+  "pricingUrl": "https://www.inngest.com/pricing",
+  "docsUrl": "https://www.inngest.com/docs",
+  "githubUrl": "https://github.com/inngest/inngest",
+  "logoUrl": "https://www.inngest.com/favicon-june-2025-light.svg",
+  "description": "Sandboxes inside the Inngest durable workflow platform",
+  "category": "managed sandbox",
+  "openSource": false,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "Free plan",
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.0396,
+    "perGbRamHour": 0.0108,
+    "hourly2x4": 0.1224,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "1 vCPU Compute $0.000011 $0.0396 1 GB Memory $0.000003"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.0396,
+    "gibHour": 0.0108
+  },
+  "watch": [
+    "$0.0396",
+    "$0.0108"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

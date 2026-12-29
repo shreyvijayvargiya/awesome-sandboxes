@@ -1,0 +1,50 @@
+{
+  "id": "gravix-layer",
+  "name": "Gravix Layer",
+  "website": "https://gravixlayer.com/pricing",
+  "pricingUrl": "https://gravixlayer.com/pricing",
+  "docsUrl": null,
+  "githubUrl": "https://github.com/gravixlayer/gravixlayer-python",
+  "logoUrl": "https://gravixlayer.com/apple-icon?ca43cc29f031cef7",
+  "description": "Sandboxes, browsers and agent computers",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "Python",
+    "TypeScript"
+  ],
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "$250 credit, no card",
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.0436,
+    "perGbRamHour": 0.0096,
+    "hourly2x4": 0.1256,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "$0.0436 per vCPU / hou"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.0436,
+    "gibHour": 0.0096
+  },
+  "watch": [
+    "$0.0096"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

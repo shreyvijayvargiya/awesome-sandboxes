@@ -1,0 +1,50 @@
+{
+  "id": "upstash-box",
+  "name": "Upstash Box",
+  "website": "https://upstash.com/docs/box",
+  "pricingUrl": "https://upstash.com/pricing/box",
+  "docsUrl": "https://upstash.com/docs/box",
+  "githubUrl": "https://github.com/upstash",
+  "logoUrl": "https://upstash.com/docs/_favicons/apple-touch-icon.png",
+  "description": "Cloud computer for agents from Upstash, the serverless Redis people",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": "container",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "Python",
+    "TypeScript"
+  ],
+  "mcpServer": true,
+  "mcpServerUrl": "https://upstash.com/docs/agent-resources/mcp",
+  "freeTier": "5 CPU-h / month",
+  "billing": "active time",
+  "pricing": {
+    "perVcpuHour": 0.1,
+    "perGbRamHour": 0,
+    "hourly2x4": 0.2,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "PAYG Medium PAYG Large $ 0.10 per active CPU hour Pay for active time"
+  },
+  "notes": "Billed per active CPU-hour; RAM is free.",
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.1,
+    "gibHour": 0
+  },
+  "watch": [
+    "$0.10peractiveCPUhour"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

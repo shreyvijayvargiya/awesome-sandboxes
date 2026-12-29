@@ -1,0 +1,43 @@
+{
+  "id": "shardflux",
+  "name": "Shardflux",
+  "website": "https://shardflux.dev",
+  "pricingUrl": null,
+  "docsUrl": "https://docs.shardflux.dev/",
+  "githubUrl": "https://github.com/shardfluxdev/community",
+  "logoUrl": "https://shardflux.dev/apple-touch-icon.png",
+  "description": "Serverless VMs that park when idle and wake on call",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "TypeScript"
+  ],
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "7-day trial",
+  "billing": null,
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": null,
+    "unit": null,
+    "sourceQuote": null
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": null,
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

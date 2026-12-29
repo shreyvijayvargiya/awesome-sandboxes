@@ -1,0 +1,48 @@
+{
+  "id": "digitalocean-harness-runtime",
+  "name": "DigitalOcean Harness Runtime",
+  "website": "https://www.digitalocean.com/pricing/harness-runtime",
+  "pricingUrl": "https://www.digitalocean.com/pricing/harness-runtime",
+  "docsUrl": "https://docs.digitalocean.com/products",
+  "githubUrl": "https://github.com/digitalocean",
+  "logoUrl": "https://www.digitalocean.com/_do-www-marketing/78f64190/_next/static/media/apple-touch-icon.9537f22a.png",
+  "description": "Managed microVM sandboxes with Chromium; runs Claude Code, Codex",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "active time",
+  "pricing": {
+    "perVcpuHour": 0.044,
+    "perGbRamHour": 0.0095,
+    "hourly2x4": 0.126,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "Price Billing basis CPU $0.044 per vCPU-hour Actual CPU"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.044,
+    "gibHour": 0.0095
+  },
+  "watch": [
+    "$0.044",
+    "$0.0095"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

@@ -1,0 +1,48 @@
+{
+  "id": "fly-io-sprites",
+  "name": "Fly.io Sprites",
+  "website": "https://fly.io/sprites/",
+  "pricingUrl": "https://fly.io/sprites/",
+  "docsUrl": "https://docs.fly.io/",
+  "githubUrl": "https://github.com/superfly",
+  "logoUrl": "https://fly.io/phx/ui/images/favicon/apple-touch-icon-3e4c9ce127b5cd6f5516638d4bbf1dd5.png?vsn=d",
+  "description": "Persistent Linux computers that sleep and wake on request",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": "US",
+  "founded": 2017,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": true,
+  "mcpServerUrl": "https://fly.io/mcp/",
+  "freeTier": "$1 trial",
+  "billing": "active time",
+  "pricing": {
+    "perVcpuHour": 0.0385,
+    "perGbRamHour": 0.021875,
+    "hourly2x4": 0.1645,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "usage measured by cpu.stat $0.0385 /CPU-hour Memory Time Actual"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.0385,
+    "gibHour": 0.021875
+  },
+  "watch": [
+    "$0.0385",
+    "$0.021875"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

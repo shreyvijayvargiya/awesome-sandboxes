@@ -1,0 +1,43 @@
+{
+  "id": "prime-intellect-sandboxes",
+  "name": "Prime Intellect Sandboxes",
+  "website": "https://docs.primeintellect.ai",
+  "pricingUrl": "https://docs.primeintellect.ai/traces/pricing-and-settings",
+  "docsUrl": "https://docs.primeintellect.ai",
+  "githubUrl": "https://github.com/PrimeIntellect-ai",
+  "logoUrl": "https://docs.primeintellect.ai/mintlify-assets/_mintlify/favicons/primeintellect/Kk6EAHv3Qhta4r9y/_generated/favicon/apple-touch-icon.png",
+  "description": "Sandboxes in an open AI training and inference stack",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": true,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "Python"
+  ],
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": null,
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": null,
+    "unit": null,
+    "sourceQuote": null
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": null,
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

@@ -4,8 +4,9 @@
   "type": "module",
   "scripts": {
     "dev": "node dev.js",
-    "test": "node --test",
-    "check": "node cli.js"
+    "test": "node scripts/build.js --check && node --test",
+    "check": "node cli.js",
+    "build": "node scripts/build.js"
   },
   "engines": {
     "node": ">=20"

@@ -1,0 +1,48 @@
+{
+  "id": "codewire",
+  "name": "Codewire",
+  "website": "https://codewire.sh/pricing",
+  "pricingUrl": "https://codewire.sh/pricing",
+  "docsUrl": "https://codewire.sh/docs",
+  "githubUrl": "https://github.com/codewiresh/codewire",
+  "logoUrl": "https://codewire.sh/assets/codewire/apple-touch-icon-v1.png?h=ae28fe5cb310acd3",
+  "description": "Cloud and local Linux sandboxes for coding agents",
+  "category": "managed sandbox",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "selfHostable": true,
+  "hq": null,
+  "founded": null,
+  "isolation": "gVisor",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": true,
+  "mcpServerUrl": "https://codewire.sh/docs/reference/mcp",
+  "freeTier": "$3 credit with card",
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.01,
+    "perGbRamHour": 0.005,
+    "hourly2x4": 0.04,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "SEV-SNP vCPU / hour $0.01 $0.005 $0.035 $0.055 RAM"
+  },
+  "notes": "Shared VM; disk is extra.",
+  "comparable": false,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.01,
+    "gibHour": 0.005
+  },
+  "watch": [
+    "$0.01",
+    "$0.005"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

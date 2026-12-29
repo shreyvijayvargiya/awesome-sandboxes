@@ -1,0 +1,47 @@
+{
+  "id": "superhq-nanite",
+  "name": "SuperHQ (Nanite)",
+  "website": "https://superhq.ai",
+  "pricingUrl": "https://superhq.ai/",
+  "docsUrl": null,
+  "githubUrl": "https://github.com/superhq-ai/hello-app",
+  "logoUrl": "https://superhq.ai/favicon.svg",
+  "description": "microVMs on bare metal that wake on request",
+  "category": "managed sandbox",
+  "openSource": true,
+  "license": null,
+  "selfHostable": true,
+  "hq": null,
+  "founded": null,
+  "isolation": "VM",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "active time",
+  "pricing": {
+    "perVcpuHour": 0.072,
+    "perGbRamHour": 0.0432,
+    "hourly2x4": 0.3168,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "$0.072 per vCPU hour"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.072,
+    "gibHour": 0.0432
+  },
+  "watch": [
+    "$0.0432 per GB hour"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { app } from "./app.js";
-import data from "./rates.json" with { type: "json" };
+import { priced as dataset } from "./lib/data.js";
 import { checkProvider, found, normalize } from "./lib/check.js";
 
 const json = async (path) => (await app.request(path)).json();
@@ -13,17 +13,20 @@ test("price matching ignores markup but not extra digits", () => {
 });
 
 test("a missing price is reported, never rewritten", async () => {
-	const p = data.providers[0];
+	const p = dataset[0];
 	const r = await checkProvider(p, async () => new Response("<p>$9</p>"));
 	assert.equal(r.status, "changed");
-	assert.deepEqual(r.missing, p.watch);
+	assert.deepEqual(r.missing, [p.pricing.sourceQuote, ...p.watch]);
 	assert.equal((await checkProvider(p, async () => new Response("", { status: 403 }))).status, "unreachable");
 });
 
 test("providers have unique ids, https sources and positive prices", async () => {
 	const { providers } = await json("/v1/providers");
-	assert.equal(new Set(providers.map((p) => p.id)).size, data.providers.length);
-	for (const p of providers) assert.ok(p.pricingUrl.startsWith("https://") && p.hourly2vcpu4gb > 0, p.id);
+	assert.equal(new Set(providers.map((p) => p.id)).size, providers.length);
+	assert.ok(providers.length >= 180);
+	for (const p of providers.filter((x) => x.rate)) assert.ok(p.pricingUrl.startsWith("https://") && p.hourly2vcpu4gb > 0 && p.pricing.sourceQuote, p.id);
+	// Ids published with the first version of the API stay.
+	for (const id of ["e2b", "daytona", "modal-sandboxes", "fly-io-sprites", "upstash-box", "agent-37", "superserve", "morph-cloud"]) assert.ok(providers.some((p) => p.id === id), id);
 });
 
 test("estimate multiplies rates by time", async () => {
@@ -77,7 +80,7 @@ test("estimate math: alwaysOn, rounding and comparableOnly", async () => {
 	assert.equal((await one("providers=e2b&alwaysOn=1"))[0].monthly, Math.round(0.1656 * 730 * 2 * 100) / 100);
 	assert.equal((await one("providers=fly-io-sprites&alwaysOn=1"))[0].monthly, (await one("providers=fly-io-sprites"))[0].monthly);
 	const all = await one("comparableOnly=true");
-	assert.ok(all.every((r) => r.comparable) && all.length < data.providers.length);
+	assert.ok(all.every((r) => r.comparable) && all.length < dataset.length);
 	assert.ok((await one("")).some((r) => r.id === "agent-37" && !r.comparable && r.note));
 });
 

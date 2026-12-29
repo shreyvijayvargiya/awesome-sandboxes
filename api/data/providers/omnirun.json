@@ -1,0 +1,43 @@
+{
+  "id": "omnirun",
+  "name": "OmniRun",
+  "website": "https://omnirun.io",
+  "pricingUrl": "https://omnirun.io/managed",
+  "docsUrl": "https://omnirun.io/docs",
+  "githubUrl": null,
+  "logoUrl": null,
+  "description": "A Firecracker microVM per agent session (EU)",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": "Firecracker",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "TypeScript"
+  ],
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "contact sales",
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": null,
+    "unit": null,
+    "sourceQuote": null
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": null,
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

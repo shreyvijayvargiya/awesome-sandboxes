@@ -1,0 +1,48 @@
+{
+  "id": "hyperbrowser-sandboxes",
+  "name": "Hyperbrowser Sandboxes",
+  "website": "https://www.hyperbrowser.ai/sandboxes",
+  "pricingUrl": "https://www.hyperbrowser.ai/sandboxes",
+  "docsUrl": "https://www.hyperbrowser.ai/docs",
+  "githubUrl": "https://github.com/hyperbrowserai",
+  "logoUrl": "https://www.hyperbrowser.ai/favicon.ico",
+  "description": "Sandboxes next to Hyperbrowser's cloud browsers",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "5,000 credits",
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.045,
+    "perGbRamHour": 0.015,
+    "hourly2x4": 0.15,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "45 credits / vCPU-hour $0.045 / vCPU-hour Memory 15 credits /"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.045,
+    "gibHour": 0.015
+  },
+  "watch": [
+    "$0.045/vCPU-hour",
+    "$0.015/GiB-hour"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

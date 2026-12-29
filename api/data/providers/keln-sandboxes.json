@@ -1,0 +1,47 @@
+{
+  "id": "keln-sandboxes",
+  "name": "Keln Sandboxes",
+  "website": "https://keln.ai/sandboxes",
+  "pricingUrl": "https://keln.ai/sandboxes",
+  "docsUrl": "https://docs.keln.ai/",
+  "githubUrl": null,
+  "logoUrl": "https://keln.ai/favicon.ico",
+  "description": "Linux machines for agents, with desktop sandboxes",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": "US",
+  "founded": null,
+  "isolation": "VM",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "TypeScript"
+  ],
+  "mcpServer": true,
+  "mcpServerUrl": "https://docs.keln.ai/mcp/",
+  "freeTier": null,
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.0226,
+    "perGbRamHour": 0.0162,
+    "hourly2x4": 0.11,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "$0.0226 per vCPU-hour $0.0162 per GiB-hour"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.0226,
+    "gibHour": 0.0162
+  },
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

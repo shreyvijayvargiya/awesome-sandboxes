@@ -1,0 +1,48 @@
+{
+  "id": "chalk-compute",
+  "name": "Chalk Compute",
+  "website": "https://chalk.ai/pricing",
+  "pricingUrl": "https://chalk.ai/pricing",
+  "docsUrl": "https://docs.chalk.ai/docs/billing",
+  "githubUrl": "https://github.com/chalk-ai",
+  "logoUrl": "https://chalk.ai/marketing-assets/static/chalk.png?v=2",
+  "description": "Sandboxes and containers in your own cloud account",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": true,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.0249,
+    "perGbRamHour": 0.008,
+    "hourly2x4": 0.0818,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "memory Preemptible Non-preemptible CPU $0.0249 / vCPU / hr"
+  },
+  "notes": "Preemptible rate. Non-preemptible is three times higher.",
+  "comparable": false,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.0249,
+    "gibHour": 0.008
+  },
+  "watch": [
+    "$0.0249",
+    "$0.0080"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

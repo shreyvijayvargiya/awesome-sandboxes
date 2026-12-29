@@ -1,0 +1,43 @@
+{
+  "id": "baponi",
+  "name": "Baponi",
+  "website": "https://baponi.ai",
+  "pricingUrl": "https://baponi.ai/pricing/",
+  "docsUrl": "https://baponi.ai/docs",
+  "githubUrl": "https://github.com/baponi/baponi-sdk",
+  "logoUrl": "https://baponi.ai/apple-touch-icon.png",
+  "description": "Code execution API: send code, get output",
+  "category": "code interpreter API",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": "VM",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": 20,
+  "sdks": [
+    "Python"
+  ],
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "flat",
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": "USD",
+    "unit": "monthly plan",
+    "sourceQuote": "Seats | Pro $97/mo"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": null,
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

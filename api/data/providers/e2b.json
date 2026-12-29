@@ -1,0 +1,51 @@
+{
+  "id": "e2b",
+  "name": "E2B",
+  "website": "https://e2b.dev/pricing",
+  "pricingUrl": "https://e2b.dev/pricing",
+  "docsUrl": "https://docs.e2b.dev/",
+  "githubUrl": "https://github.com/e2b-dev/E2B",
+  "logoUrl": "https://e2b.dev/apple-icon.png?apple-icon.2h_70q4cu8mj-.png",
+  "description": "The AI agent cloud: an isolated machine per agent session",
+  "category": "managed sandbox",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "selfHostable": true,
+  "hq": "US",
+  "founded": 2023,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "Python",
+    "TypeScript"
+  ],
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.0504,
+    "perGbRamHour": 0.0162,
+    "hourly2x4": 0.1656,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "1 Hobby / Pro $0.000014/s 2 Hobby / Pro"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.0504,
+    "gibHour": 0.0162
+  },
+  "watch": [
+    "$0.000014/s",
+    "$0.0000045/s"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

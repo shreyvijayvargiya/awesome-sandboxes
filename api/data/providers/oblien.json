@@ -1,0 +1,43 @@
+{
+  "id": "oblien",
+  "name": "Oblien",
+  "website": "https://oblien.com/pricing",
+  "pricingUrl": "https://oblien.com/pricing",
+  "docsUrl": "https://oblien.com/docs",
+  "githubUrl": "https://github.com/oblien",
+  "logoUrl": "https://oblien.com/ico/apple-touch-icon.png",
+  "description": "Linux VMs for agents from one prepaid resource pool",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": "US",
+  "founded": null,
+  "isolation": "VM",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "TypeScript"
+  ],
+  "mcpServer": true,
+  "mcpServerUrl": "https://oblien.com/docs/mcp",
+  "freeTier": null,
+  "billing": "flat",
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": "USD",
+    "unit": "monthly plan",
+    "sourceQuote": "use one slot. $5 / month"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": null,
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

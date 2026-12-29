@@ -1,0 +1,47 @@
+{
+  "id": "cloud-run-sandboxes",
+  "name": "Cloud Run sandboxes",
+  "website": "https://docs.cloud.google.com/run/docs/code-execution",
+  "pricingUrl": "https://cloud.google.com/run/pricing",
+  "docsUrl": "https://docs.cloud.google.com/run/docs/code-execution",
+  "githubUrl": "https://github.com/googlecloudPlatform",
+  "logoUrl": "https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/clouddocs/images/favicons/onecloud/super_cloud.png",
+  "description": "Code sandboxes inside a Cloud Run service (preview)",
+  "category": "code interpreter API",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": "container",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "Cloud Run free tier",
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.0648,
+    "perGbRamHour": 0.0072,
+    "hourly2x4": 0.1584,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "CPU (per vCPU-second) $0.000018"
+  },
+  "notes": "Instance-based billing rate of the Cloud Run service that hosts the sandbox.",
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.0648,
+    "gibHour": 0.0072
+  },
+  "watch": [
+    "$0.000002"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

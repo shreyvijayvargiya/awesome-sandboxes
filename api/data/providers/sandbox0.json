@@ -1,0 +1,43 @@
+{
+  "id": "sandbox0",
+  "name": "Sandbox0",
+  "website": "https://sandbox0.ai",
+  "pricingUrl": "https://sandbox0.ai/pricing",
+  "docsUrl": "https://sandbox0.ai/docs/sandbox",
+  "githubUrl": null,
+  "logoUrl": "https://sandbox0.ai/favicon.ico",
+  "description": "Long-running sandboxes with a durable disk, wake on request",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": "gVisor",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "Python"
+  ],
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "flat",
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": "USD",
+    "unit": "monthly plan",
+    "sourceQuote": "Hobby $0; Pro $150/month"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": null,
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

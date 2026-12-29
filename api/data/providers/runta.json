@@ -1,0 +1,43 @@
+{
+  "id": "runta",
+  "name": "Runta",
+  "website": "https://runta.com",
+  "pricingUrl": "https://runta.com/pricing/",
+  "docsUrl": "https://runta.com/docs/",
+  "githubUrl": "https://github.com/runta-dev",
+  "logoUrl": null,
+  "description": "Governed execution layer of isolated \"runtimes\" for agents",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "TypeScript"
+  ],
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "$50 credit",
+  "billing": "flat",
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": "USD",
+    "unit": "monthly plan",
+    "sourceQuote": "own cloud home $30 /month"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": null,
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

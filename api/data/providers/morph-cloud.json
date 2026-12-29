@@ -1,0 +1,49 @@
+{
+  "id": "morph-cloud",
+  "name": "Morph Cloud",
+  "website": "https://cloud.morph.so",
+  "pricingUrl": "https://cloud.morph.so/web/pricing",
+  "docsUrl": "https://cloud.morph.so/docs/developers",
+  "githubUrl": null,
+  "logoUrl": "https://cloud.morph.so/web/icons/apple-touch-icon.png",
+  "description": "Full VMs you can snapshot and branch with memory (Infinibranch)",
+  "category": "VM/microVM",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": 0.1,
+    "currency": "USD",
+    "unit": "per compute unit hour",
+    "sourceQuote": "standard MCU rate of $0.05 Tier Free Developer Popular"
+  },
+  "notes": "Billed in MCUs: the larger of vCPUs and RAM / 4 GB.",
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "unit",
+    "unitHour": 0.05,
+    "vcpu": 1,
+    "gib": 4
+  },
+  "watch": [
+    "$0.05",
+    "1vCPU-hour+4GBRAM-hours"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

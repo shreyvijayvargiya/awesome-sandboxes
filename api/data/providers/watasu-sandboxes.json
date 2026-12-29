@@ -1,0 +1,47 @@
+{
+  "id": "watasu-sandboxes",
+  "name": "Watasu Sandboxes",
+  "website": "https://docs.watasu.io/sandboxes/billing/",
+  "pricingUrl": "https://docs.watasu.io/sandboxes/billing/",
+  "docsUrl": "https://docs.watasu.io/sandboxes/billing/",
+  "githubUrl": "https://github.com/watasuio",
+  "logoUrl": "https://docs.watasu.io/favicon-watasu.svg",
+  "description": "Sandboxes on a European app platform",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": true,
+  "mcpServerUrl": "https://docs.watasu.io/workflows/mcp/",
+  "freeTier": "Free Basic plan",
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.072,
+    "perGbRamHour": 0.0144,
+    "hourly2x4": 0.2016,
+    "currency": "EUR",
+    "unit": "per second",
+    "sourceQuote": "€0.000020 per vCPU-second"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.072,
+    "gibHour": 0.0144
+  },
+  "watch": [
+    "€0.000004 per GiB-second"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

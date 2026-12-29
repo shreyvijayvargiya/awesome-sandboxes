@@ -1,0 +1,47 @@
+{
+  "id": "thunder-compute",
+  "name": "Thunder Compute",
+  "website": "https://www.thundercompute.com/pricing",
+  "pricingUrl": "https://www.thundercompute.com/pricing?tab=sandboxes",
+  "docsUrl": "https://www.thundercompute.com/docs",
+  "githubUrl": "https://github.com/Thunder-Compute",
+  "logoUrl": "https://www.thundercompute.com/apple-icon.png",
+  "description": "GPU cloud for agents; non-preemptible GPU sandboxes",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": true,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.051,
+    "perGbRamHour": 0.016,
+    "hourly2x4": 0.166,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "vCPU $0.051 /vCPU-hr"
+  },
+  "notes": "CPU sandbox rate; GPUs are extra.",
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.051,
+    "gibHour": 0.016
+  },
+  "watch": [
+    "$0.016 /GiB-hr"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

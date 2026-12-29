@@ -1,0 +1,43 @@
+{
+  "id": "miosa",
+  "name": "MIOSA",
+  "website": "https://miosa.ai",
+  "pricingUrl": "https://miosa.ai/pricing",
+  "docsUrl": "https://miosa.ai/docs/",
+  "githubUrl": "https://github.com/Miosa-osa",
+  "logoUrl": "https://miosa.ai/icons/apple-touch-icon-180.png",
+  "description": "Sandboxes, cloud desktops and deployments in one platform",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": "VM",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "TypeScript"
+  ],
+  "mcpServer": true,
+  "mcpServerUrl": "https://miosa.ai/docs/mcp",
+  "freeTier": null,
+  "billing": "flat",
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": "USD",
+    "unit": "monthly plan",
+    "sourceQuote": "Free Developer Popular $20 / mo"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": null,
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "promigence",
+  "name": "Promigence",
+  "website": "https://www.promigence.ai/pricing",
+  "pricingUrl": "https://www.promigence.ai/pricing",
+  "docsUrl": "https://www.promigence.ai/docs",
+  "githubUrl": null,
+  "logoUrl": "https://www.promigence.ai/apple-touch-icon.png",
+  "description": "Fast sandboxes for coding agents, CI and RL rollouts",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": "US",
+  "founded": 2026,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "TypeScript"
+  ],
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "$10 credit, no card",
+  "billing": null,
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": null,
+    "unit": null,
+    "sourceQuote": null
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "browser",
+  "rate": null,
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

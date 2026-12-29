@@ -25,7 +25,7 @@ export const checkProvider = async (p, fetcher = fetch) => {
 		});
 		if (!res.ok) return { ...result, status: "unreachable", detail: `HTTP ${res.status}` };
 		const text = normalize(await res.text());
-		const missing = p.watch.filter((v) => !found(text, v));
+		const missing = [p.pricing?.sourceQuote, ...p.watch].filter((v) => v && !found(text, v));
 		return missing.length ? { ...result, status: "changed", missing } : { ...result, status: "confirmed" };
 	} catch (e) {
 		return { ...result, status: "unreachable", detail: e.name === "TimeoutError" ? "timed out" : "fetch failed" };

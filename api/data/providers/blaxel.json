@@ -1,0 +1,47 @@
+{
+  "id": "blaxel",
+  "name": "Blaxel",
+  "website": "https://blaxel.ai/pricing",
+  "pricingUrl": "https://blaxel.ai/pricing",
+  "docsUrl": "https://docs.blaxel.ai/Get-started",
+  "githubUrl": "https://github.com/blaxel-ai",
+  "logoUrl": "https://blaxel.ai/apple-touch-icon.png",
+  "description": "Instant-resume microVMs; part of Baseten since Sept 2026",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "Up to $200",
+  "billing": "active time",
+  "pricing": {
+    "perVcpuHour": 0,
+    "perGbRamHour": 0.0414,
+    "hourly2x4": 0.1656,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "count towards active CPU. $0.0000115 / GB RAM · second Snapshots storage"
+  },
+  "notes": "Billed by allocated memory while active; CPU scales with it.",
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0,
+    "gibHour": 0.0414
+  },
+  "watch": [
+    "$0.0000115/GBRAM"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

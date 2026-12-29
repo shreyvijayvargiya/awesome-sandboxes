@@ -1,0 +1,47 @@
+{
+  "id": "pilldrops",
+  "name": "PillDrops",
+  "website": "https://pilldrops.com/pricing",
+  "pricingUrl": "https://pilldrops.com/pricing",
+  "docsUrl": "https://pilldrops.com/docs",
+  "githubUrl": "https://github.com/pilldrops-oss/pilldrops",
+  "logoUrl": null,
+  "description": "Sandboxes and persistent workstations, self-hostable",
+  "category": "managed sandbox",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "selfHostable": true,
+  "hq": null,
+  "founded": null,
+  "isolation": "VM",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": true,
+  "mcpServerUrl": "https://pilldrops.com/mcp-server",
+  "freeTier": "$5 credit, no card",
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.0504,
+    "perGbRamHour": 0.0162,
+    "hourly2x4": 0.1656,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "vCPU $0.0000140 $0.0504"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.0504,
+    "gibHour": 0.0162
+  },
+  "watch": [
+    "$0.0162"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

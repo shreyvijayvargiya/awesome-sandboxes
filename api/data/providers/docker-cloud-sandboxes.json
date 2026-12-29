@@ -1,0 +1,48 @@
+{
+  "id": "docker-cloud-sandboxes",
+  "name": "Docker Cloud Sandboxes",
+  "website": "https://www.docker.com/products/docker-sandboxes/",
+  "pricingUrl": "https://www.docker.com/products/docker-sandboxes/",
+  "docsUrl": "https://docs.docker.com/",
+  "githubUrl": "https://github.com/docker",
+  "logoUrl": null,
+  "description": "Docker's `sbx` coding-agent microVMs, local or in Docker's cloud",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": "VM",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "Local free; $250 promo",
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": 0.14,
+    "currency": "USD",
+    "unit": "per 2 vCPU / 4 GB sandbox hour",
+    "sourceQuote": "Small 2 4 GB $ 0.14 Medium 4 8 GB"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "size",
+    "hour": 0.14,
+    "vcpu": 2,
+    "gib": 4
+  },
+  "watch": [
+    "$0.14"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

@@ -1,0 +1,48 @@
+{
+  "id": "beam",
+  "name": "Beam",
+  "website": "https://www.beam.cloud/pricing",
+  "pricingUrl": "https://www.beam.cloud/pricing",
+  "docsUrl": "https://docs.beam.cloud/v2/getting-started/introduction",
+  "githubUrl": null,
+  "logoUrl": "https://www.beam.cloud/apple-touch-icon.png",
+  "description": "Serverless GPU inference, sandboxes and VMs on open-source Beta9",
+  "category": "managed sandbox",
+  "openSource": true,
+  "license": null,
+  "selfHostable": true,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": true,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": true,
+  "mcpServerUrl": "https://docs.beam.cloud/v2/operations/mcp",
+  "freeTier": "$20 / month with plan",
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.05,
+    "perGbRamHour": 0.01,
+    "hourly2x4": 0.14,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "up to 5.7 GHz. $0.05 /hr $0.01 /hr $0.28 /hr"
+  },
+  "notes": "Performance tier, the default for new accounts.",
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.05,
+    "gibHour": 0.01
+  },
+  "watch": [
+    "$0.05/hr",
+    "$0.01/hr"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

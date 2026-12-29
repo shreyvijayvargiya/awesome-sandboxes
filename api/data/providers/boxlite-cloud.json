@@ -1,0 +1,47 @@
+{
+  "id": "boxlite-cloud",
+  "name": "BoxLite Cloud",
+  "website": "https://boxlite.ai/pricing",
+  "pricingUrl": "https://boxlite.ai/pricing",
+  "docsUrl": "https://docs.boxlite.ai/",
+  "githubUrl": "https://github.com/boxlite-ai/boxlite",
+  "logoUrl": "https://boxlite.ai/apple-icon.png?e21ffc7877715850",
+  "description": "Cloud for the open-source BoxLite microVM runtime",
+  "category": "managed sandbox",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "selfHostable": true,
+  "hq": null,
+  "founded": null,
+  "isolation": "VM",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.0504,
+    "perGbRamHour": 0.0144,
+    "hourly2x4": 0.1584,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "$0.0504 / vCPU / hr"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.0504,
+    "gibHour": 0.0144
+  },
+  "watch": [
+    "$0.0144 / GiB"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

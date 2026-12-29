@@ -1,0 +1,48 @@
+{
+  "id": "eqvps-sandboxes",
+  "name": "EQVPS Sandboxes",
+  "website": "https://eqvps.com/en/sandboxes",
+  "pricingUrl": "https://eqvps.com/en/sandboxes",
+  "docsUrl": "https://eqvps.com/en/docs",
+  "githubUrl": null,
+  "logoUrl": "https://eqvps.com/apple-icon.png?7952c217d2e1786e",
+  "description": "Firecracker sandboxes sharing one balance with VPS",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": "Firecracker",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "Python",
+    "TypeScript"
+  ],
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": null,
+  "billing": "while running",
+  "pricing": {
+    "perVcpuHour": 0.04,
+    "perGbRamHour": 0.013,
+    "hourly2x4": 0.132,
+    "currency": "USD",
+    "unit": "per vCPU-hour and GiB-hour",
+    "sourceQuote": "$0.040 per vCPU-hour + $0.013 per GiB-hour"
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "resources",
+    "vcpuHour": 0.04,
+    "gibHour": 0.013
+  },
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

@@ -13,7 +13,7 @@ export const hourlyPrice = (rate, vcpu, gib) => {
 };
 
 export const estimate = (p, { agents, hours, days, vcpu, ram, alwaysOn }) => {
-	const billed = alwaysOn && p.billing !== "active" ? HOURS_ALWAYS_ON : hours * days;
+	const billed = alwaysOn && p.billing !== "active time" ? HOURS_ALWAYS_ON : hours * days;
 	const perHour = hourlyPrice(p.rate, vcpu, ram);
 	return {
 		id: p.id,
@@ -22,7 +22,7 @@ export const estimate = (p, { agents, hours, days, vcpu, ram, alwaysOn }) => {
 		monthly: money(perHour * billed * agents),
 		billing: p.billing,
 		comparable: p.comparable,
-		note: p.note || null,
+		note: p.notes || null,
 	};
 };
 

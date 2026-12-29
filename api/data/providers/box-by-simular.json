@@ -1,0 +1,48 @@
+{
+  "id": "box-by-simular",
+  "name": "box by Simular",
+  "website": "https://box.simular.ai",
+  "pricingUrl": "https://box.simular.ai/docs/pricing.md",
+  "docsUrl": "https://box.simular.ai/docs/pricing.md",
+  "githubUrl": null,
+  "logoUrl": "https://box.simular.ai/apple-touch-icon.png",
+  "description": "A desktop computer for your agent that sleeps when idle",
+  "category": "browser sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": null,
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": null,
+  "mcpServer": true,
+  "mcpServerUrl": "https://box.simular.ai/docs/mcp.md",
+  "freeTier": "3,000 credits",
+  "billing": "active time",
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": 0.2,
+    "currency": "USD",
+    "unit": "credits (1,000 = $1)",
+    "sourceQuote": "200 credits an hour"
+  },
+  "notes": "Smallest box is 4 vCPU / 8 GB.",
+  "comparable": true,
+  "checkMode": "http",
+  "rate": {
+    "type": "size",
+    "hour": 0.2,
+    "vcpu": 4,
+    "gib": 8
+  },
+  "watch": [
+    "1,000 credits = $1"
+  ],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}

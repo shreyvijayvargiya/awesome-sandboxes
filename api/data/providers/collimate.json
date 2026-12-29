@@ -1,0 +1,43 @@
+{
+  "id": "collimate",
+  "name": "Collimate",
+  "website": "https://collimate.ai",
+  "pricingUrl": "https://collimate.ai/pricing",
+  "docsUrl": "https://docs.collimate.ai/",
+  "githubUrl": null,
+  "logoUrl": "https://collimate.ai/favicon.svg",
+  "description": "Managed Firecracker cloud with live fork of running sandboxes",
+  "category": "managed sandbox",
+  "openSource": null,
+  "license": null,
+  "selfHostable": null,
+  "hq": null,
+  "founded": null,
+  "isolation": "Firecracker",
+  "regions": null,
+  "gpu": null,
+  "maxSessionLength": null,
+  "coldStartMs": null,
+  "sdks": [
+    "Python"
+  ],
+  "mcpServer": null,
+  "mcpServerUrl": null,
+  "freeTier": "Demo plan free",
+  "billing": null,
+  "pricing": {
+    "perVcpuHour": null,
+    "perGbRamHour": null,
+    "hourly2x4": null,
+    "currency": null,
+    "unit": null,
+    "sourceQuote": null
+  },
+  "notes": null,
+  "comparable": true,
+  "checkMode": "http",
+  "rate": null,
+  "watch": [],
+  "recordedAt": "2026-12-29",
+  "lastCheckedAt": null
+}
