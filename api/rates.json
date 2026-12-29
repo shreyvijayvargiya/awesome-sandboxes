@@ -15,7 +15,8 @@
         "$0.000014/s",
         "$0.0000045/s"
       ],
-      "note": ""
+      "note": "",
+      "comparable": true
     },
     {
       "id": "daytona",
@@ -31,7 +32,8 @@
         "$0.0706",
         "$0.0113"
       ],
-      "note": "On-demand rate of the lowest CPU tier, where one core is 2 vCPUs. Faster CPU tiers cost more."
+      "note": "On-demand rate of the lowest CPU tier, where one core is 2 vCPUs. Faster CPU tiers cost more.",
+      "comparable": true
     },
     {
       "id": "modal-sandboxes",
@@ -47,7 +49,8 @@
         "$0.00003942",
         "$0.00000667"
       ],
-      "note": "Modal prices a physical core (2 vCPUs)."
+      "note": "Modal prices a physical core (2 vCPUs).",
+      "comparable": true
     },
     {
       "id": "northflank-sandboxes",
@@ -63,7 +66,8 @@
         "$0.01667",
         "$0.00833"
       ],
-      "note": ""
+      "note": "",
+      "comparable": true
     },
     {
       "id": "vercel-sandbox",
@@ -79,7 +83,8 @@
         "$0.128/hour",
         "$0.0212/GB-hour"
       ],
-      "note": "CPU is billed on active time; estimates leave out memory billed while idle."
+      "note": "CPU is billed on active time; estimates leave out memory billed while idle.",
+      "comparable": true
     },
     {
       "id": "cloudflare-sandbox",
@@ -95,7 +100,8 @@
         "$0.000020",
         "$0.0000025"
       ],
-      "note": "Needs the Workers Paid plan. Disk is extra."
+      "note": "Needs the Workers Paid plan. Disk is extra.",
+      "comparable": true
     },
     {
       "id": "fly-io-sprites",
@@ -111,7 +117,8 @@
         "$0.0385",
         "$0.021875"
       ],
-      "note": ""
+      "note": "",
+      "comparable": true
     },
     {
       "id": "upstash-box",
@@ -126,7 +133,8 @@
       "watch": [
         "$0.10peractiveCPUhour"
       ],
-      "note": "Billed per active CPU-hour; RAM is free."
+      "note": "Billed per active CPU-hour; RAM is free.",
+      "comparable": true
     },
     {
       "id": "agent-37",
@@ -142,7 +150,8 @@
       "watch": [
         "$0.0065"
       ],
-      "note": "Shared compute."
+      "note": "Shared compute.",
+      "comparable": false
     },
     {
       "id": "blaxel",
@@ -157,7 +166,8 @@
       "watch": [
         "$0.0000115/GBRAM"
       ],
-      "note": "Billed by allocated memory while active; CPU scales with it."
+      "note": "Billed by allocated memory while active; CPU scales with it.",
+      "comparable": true
     },
     {
       "id": "beam",
@@ -173,7 +183,8 @@
         "$0.05/hr",
         "$0.01/hr"
       ],
-      "note": "Performance tier, the default for new accounts."
+      "note": "Performance tier, the default for new accounts.",
+      "comparable": true
     },
     {
       "id": "docker-cloud-sandboxes",
@@ -189,7 +200,8 @@
       "watch": [
         "$0.14"
       ],
-      "note": ""
+      "note": "",
+      "comparable": true
     },
     {
       "id": "freestyle",
@@ -205,7 +217,8 @@
         "$0.04032",
         "$0.0129"
       ],
-      "note": "Usage rate; paid plans have a monthly fee."
+      "note": "Usage rate; paid plans have a monthly fee.",
+      "comparable": true
     },
     {
       "id": "digitalocean-harness-runtime",
@@ -221,7 +234,8 @@
         "$0.044",
         "$0.0095"
       ],
-      "note": ""
+      "note": "",
+      "comparable": true
     },
     {
       "id": "aws-bedrock-agentcore",
@@ -237,7 +251,8 @@
         "$0.1276",
         "$0.0169"
       ],
-      "note": "Runtime v2 on ARM, consumption pricing. x86 costs more."
+      "note": "Runtime v2 on ARM, consumption pricing. x86 costs more.",
+      "comparable": true
     },
     {
       "id": "codewire",
@@ -253,7 +268,8 @@
         "$0.01",
         "$0.005"
       ],
-      "note": "Shared VM; disk is extra."
+      "note": "Shared VM; disk is extra.",
+      "comparable": false
     },
     {
       "id": "chalk-compute",
@@ -269,7 +285,8 @@
         "$0.0249",
         "$0.0080"
       ],
-      "note": "Preemptible rate. Non-preemptible is three times higher."
+      "note": "Preemptible rate. Non-preemptible is three times higher.",
+      "comparable": false
     },
     {
       "id": "pandastack",
@@ -285,7 +302,8 @@
         "$0.054",
         "$0.0162"
       ],
-      "note": ""
+      "note": "",
+      "comparable": true
     },
     {
       "id": "inngest-sandboxes",
@@ -301,7 +319,8 @@
         "$0.0396",
         "$0.0108"
       ],
-      "note": ""
+      "note": "",
+      "comparable": true
     },
     {
       "id": "superserve",
@@ -317,7 +336,8 @@
         "$0.0504",
         "$0.0162"
       ],
-      "note": ""
+      "note": "",
+      "comparable": true
     },
     {
       "id": "hyperbrowser-sandboxes",
@@ -333,7 +353,8 @@
         "$0.045/vCPU-hour",
         "$0.015/GiB-hour"
       ],
-      "note": ""
+      "note": "",
+      "comparable": true
     },
     {
       "id": "mastra-platform",
@@ -349,7 +370,8 @@
         "$0.25/GB-hour",
         "$0.25/vCPU-hour"
       ],
-      "note": "Price beyond the plan's included usage."
+      "note": "Price beyond the plan's included usage.",
+      "comparable": false
     },
     {
       "id": "exe-dev",
@@ -365,7 +387,8 @@
       "watch": [
         "$0.105/hour"
       ],
-      "note": "Hourly price of a 2 vCPU / 4 GB pool."
+      "note": "Hourly price of a 2 vCPU / 4 GB pool.",
+      "comparable": true
     },
     {
       "id": "together-code-sandbox",
@@ -381,7 +404,8 @@
         "$0.0446",
         "$0.0149"
       ],
-      "note": ""
+      "note": "",
+      "comparable": true
     },
     {
       "id": "novita-agent-sandbox",
@@ -397,7 +421,8 @@
         "$0.03528",
         "$0.01152"
       ],
-      "note": ""
+      "note": "",
+      "comparable": true
     },
     {
       "id": "morph-cloud",
@@ -414,7 +439,8 @@
         "$0.05",
         "1vCPU-hour+4GBRAM-hours"
       ],
-      "note": "Billed in MCUs: the larger of vCPUs and RAM / 4 GB."
+      "note": "Billed in MCUs: the larger of vCPUs and RAM / 4 GB.",
+      "comparable": true
     }
   ]
 }

@@ -1,11 +1,12 @@
 import { Hono } from "hono";
 import { cors } from "hono/cors";
-import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js";
 import { z } from "zod";
 import data from "./rates.json" with { type: "json" };
 import { checkAll } from "./lib/check.js";
-import { estimate, hourlyPrice } from "./lib/estimate.js";
+import { hourly, hourlyPrice, rank } from "./lib/estimate.js";
+import { InputError, comparableOnly, fromQuery, parse, workloadShape } from "./lib/inputs.js";
+import { createMcpServer } from "./lib/mcp.js";
 
 const { providers, recordedAt } = data;
 const byId = new Map(providers.map((p) => [p.id, p]));
@@ -13,29 +14,25 @@ const byId = new Map(providers.map((p) => [p.id, p]));
 const view = (p) => ({
 	id: p.id,
 	name: p.name,
-	hourly2vcpu4gb: Math.round(hourlyPrice(p.rate, 2, 4) * 10000) / 10000,
+	hourly2vcpu4gb: hourly(hourlyPrice(p.rate, 2, 4)),
 	billing: p.billing,
 	rate: p.rate,
-	note: p.note,
+	note: p.note || null,
+	comparable: p.comparable,
 	pricingUrl: p.pricingUrl,
 	recordedAt,
 });
 const list = () => providers.map(view).sort((a, b) => a.hourly2vcpu4gb - b.hourly2vcpu4gb);
 
-const LIMITS = { agents: [1, 500, 10], hours: [0.5, 24, 4], days: [1, 30, 30], vcpu: [1, 32, 2], ram: [1, 128, 4] };
-export const parseWorkload = (q) => {
-	const w = {};
-	for (const [key, [lo, hi, fallback]] of Object.entries(LIMITS)) {
-		const n = parseFloat(q[key]);
-		w[key] = Number.isFinite(n) ? Math.min(hi, Math.max(lo, n)) : fallback;
-	}
-	w.alwaysOn = q.alwaysOn === "1" || q.alwaysOn === "true" || q.alwaysOn === true;
-	return w;
+const estimateShape = { ...workloadShape, providers: z.array(z.string({ error: "providers must be a list of ids." })).max(500).optional().describe("Provider ids from list_providers; all when omitted."), comparableOnly };
+const estimateInput = z.strictObject(estimateShape);
+
+const estimates = ({ providers: ids, comparableOnly: only, ...workload }) => {
+	const unknown = (ids || []).filter((id) => !byId.has(id));
+	if (unknown.length) throw new InputError(`Unknown provider id: ${unknown.join(", ")}. Use list_providers to see ids.`);
+	const chosen = ids?.length ? ids.map((id) => byId.get(id)) : providers;
+	return { workload, recordedAt, results: rank(chosen, workload, { comparableOnly: only }) };
 };
-const estimates = (w, ids) =>
-	(ids?.length ? ids.map((i) => byId.get(i)).filter(Boolean) : providers)
-		.map((p) => estimate(p, w))
-		.sort((a, b) => a.monthly - b.monthly);
 
 export const markdown = (origin) =>
 	[
@@ -59,49 +56,58 @@ export const markdown = (origin) =>
 	].join("\n");
 
 const openapi = (origin) => {
-	const query = (name, type = "number") => ({ name, in: "query", required: false, schema: { type } });
-	const get = (operationId, summary, parameters = []) => ({ get: { operationId, summary, parameters, responses: { 200: { description: "OK" } } } });
+	const schema = z.toJSONSchema(estimateInput, { io: "input" });
+	const parameters = Object.entries(schema.properties).map(([name, s]) => ({ name, in: "query", required: false, description: s.description, schema: s }));
+	const get = (operationId, summary, extra = []) => ({
+		get: { operationId, summary, parameters: extra, responses: { 200: { description: "OK" }, 400: { description: "Invalid input: {\"error\": message}" } } },
+	});
 	return {
 		openapi: "3.1.0",
-		info: { title: "AI agent sandbox prices", version: "1.0.0" },
+		info: { title: "AI agent sandbox prices", version: "2.0.0" },
 		servers: [{ url: origin }],
 		paths: {
 			"/v1/providers": get("listProviders", "List sandbox providers with rates, cheapest first"),
 			"/v1/providers/{id}": get("getProvider", "One provider", [{ name: "id", in: "path", required: true, schema: { type: "string" } }]),
-			"/v1/estimate": get("estimateCost", "Monthly cost of a workload per provider", [...Object.keys(LIMITS).map((k) => query(k)), query("alwaysOn", "boolean"), query("providers", "string")]),
+			"/v1/estimate": get("estimateCost", "Monthly cost of a workload per provider", parameters),
 			"/v1/status": get("priceStatus", "Whether recorded prices are still on each pricing page"),
 		},
 	};
 };
 
-const reply = (value) => ({ content: [{ type: "text", text: typeof value === "string" ? value : JSON.stringify(value) }] });
-const mcpServer = (origin) => {
-	const server = new McpServer({ name: "sandbox-prices", version: "1.0.0" });
-	const readOnly = { readOnlyHint: true };
-	server.registerTool("list_providers", { description: "Markdown table of AI agent sandbox providers and hourly prices.", annotations: readOnly }, async () => reply(markdown(origin)));
-	server.registerTool(
-		"estimate_cost",
-		{
-			description: "Monthly USD cost of running AI agent sandboxes, cheapest first. hours is active hours per agent per day.",
-			inputSchema: {
-				agents: z.number().optional(),
-				hours: z.number().optional(),
-				days: z.number().optional(),
-				vcpu: z.number().optional(),
-				ram: z.number().optional(),
-				alwaysOn: z.boolean().optional(),
-				providers: z.array(z.string()).optional().describe("Provider ids; all when omitted"),
-			},
-			annotations: readOnly,
+const row = z.looseObject({ id: z.string(), name: z.string(), billing: z.string(), comparable: z.boolean(), note: z.string().nullable() });
+const tools = (origin) => [
+	{
+		name: "list_providers",
+		title: "List sandbox providers",
+		description: "AI agent sandbox providers with their price per hour for 2 vCPU / 4 GB, cheapest first.",
+		input: z.strictObject({}),
+		output: z.looseObject({ recordedAt: z.string(), providers: z.array(row) }),
+		run: async () => ({ text: markdown(origin), data: { recordedAt, providers: list() } }),
+	},
+	{
+		name: "estimate_cost",
+		title: "Estimate monthly cost",
+		description: "Monthly USD cost of running AI agent sandboxes, cheapest first. Check comparable and note before calling a provider cheapest.",
+		input: estimateInput,
+		output: z.looseObject({ workload: z.looseObject({}), recordedAt: z.string(), results: z.array(row) }),
+		run: async (args) => {
+			const data = estimates(args);
+			const lines = data.results.map((r) => `${r.name} (${r.id}): $${r.monthly}/mo, $${r.hourly}/h${r.comparable ? "" : " [not comparable]"}${r.note ? ` - ${r.note}` : ""}`);
+			return { text: `Cheapest first. Rates recorded ${recordedAt}.\n${lines.join("\n")}`, data };
 		},
-		async (args) => {
-			const w = parseWorkload(args);
-			return reply({ workload: w, recordedAt, results: estimates(w, args.providers) });
+	},
+	{
+		name: "price_status",
+		title: "Check recorded prices",
+		description: "Whether each recorded price text is still on the provider's pricing page. confirmed means it was found there in the check at checkedAt.",
+		input: z.strictObject({}),
+		output: z.looseObject({ checkedAt: z.string(), summary: z.looseObject({}), providers: z.array(z.looseObject({ id: z.string(), status: z.string() })) }),
+		run: async () => {
+			const data = await checkAll(providers);
+			return { text: `Checked ${data.checkedAt}: ${JSON.stringify(data.summary)}`, data };
 		},
-	);
-	server.registerTool("price_status", { description: "Checks whether each recorded price is still on the provider's pricing page.", annotations: readOnly }, async () => reply(await checkAll(providers)));
-	return server;
-};
+	},
+];
 
 export const app = new Hono();
 app.use("*", cors({ origin: "*", allowHeaders: ["content-type", "accept", "mcp-protocol-version", "mcp-session-id"] }));
@@ -119,10 +125,11 @@ app.get("/v1/providers/:id", (c) => {
 	const p = byId.get(c.req.param("id"));
 	return p ? c.json(view(p)) : c.json({ error: "Unknown provider id" }, 404);
 });
-app.get("/v1/estimate", (c) => {
-	const q = c.req.query();
-	const w = parseWorkload(q);
-	return c.json({ workload: w, recordedAt, results: estimates(w, q.providers?.split(",")) });
+app.get("/v1/estimate", (c) => c.json(estimates(parse(estimateInput, fromQuery(estimateShape, c.req.query())))));
+app.onError((e, c) => {
+	if (e instanceof InputError) return c.json({ error: e.message }, 400);
+	console.error(e);
+	return c.json({ error: "Internal error" }, 500);
 });
 app.get("/v1/status", async (c) => {
 	const refresh = c.req.query("refresh") === "1";
@@ -133,7 +140,7 @@ app.all("/mcp", async (c) => {
 	// Stateless: a fresh server per request, which suits serverless.
 	if (c.req.method !== "POST") return c.json({ error: "Send MCP requests with POST" }, 405);
 	const transport = new WebStandardStreamableHTTPServerTransport({ sessionIdGenerator: undefined, enableJsonResponse: true });
-	const server = mcpServer(originOf(c));
+	const server = createMcpServer(tools(originOf(c)));
 	await server.connect(transport);
 	return transport.handleRequest(c.req.raw);
 });
