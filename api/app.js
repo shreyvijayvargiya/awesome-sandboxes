@@ -137,3 +137,5 @@ app.all("/mcp", async (c) => {
 	await server.connect(transport);
 	return transport.handleRequest(c.req.raw);
 });
+
+export default app;
