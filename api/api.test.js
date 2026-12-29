@@ -5,8 +5,19 @@ import { priced as dataset } from "./lib/data.js";
 import { checkProvider, found, newChanges, normalize, runChecks } from "./lib/check.js";
 import { startRun } from "./lib/refresh.js";
 import { statusReport } from "./lib/status.js";
+import { paginate } from "./lib/query.js";
 
 const json = async (path) => (await app.request(path)).json();
+const everyPage = async (path) => {
+	const items = [];
+	let body = await json(path);
+	items.push(...body.items);
+	while (body.nextCursor) {
+		body = await json(`${path}${path.includes("?") ? "&" : "?"}cursor=${body.nextCursor}`);
+		items.push(...body.items);
+	}
+	return items;
+};
 
 test("price matching ignores markup but not extra digits", () => {
 	assert.ok(found(normalize("<b>$</b> 0.05 <span>0 . 0 5</span>"), "$0.05"));
@@ -68,7 +79,7 @@ test("refresh needs both secrets and the right token", async () => {
 });
 
 test("providers have unique ids, https sources and positive prices", async () => {
-	const { providers } = await json("/v1/providers");
+	const providers = await everyPage("/v1/providers?limit=100");
 	assert.equal(new Set(providers.map((p) => p.id)).size, providers.length);
 	assert.ok(providers.length >= 180);
 	for (const p of providers.filter((x) => x.rate)) assert.ok(p.pricingUrl.startsWith("https://") && p.hourly2vcpu4gb > 0 && p.pricing.sourceQuote, p.id);
@@ -126,9 +137,9 @@ test("estimate math: alwaysOn, rounding and comparableOnly", async () => {
 	// E2B bills while running: 730 h a box when always on. Sprites bills active time only.
 	assert.equal((await one("providers=e2b&alwaysOn=1"))[0].monthly, Math.round(0.1656 * 730 * 2 * 100) / 100);
 	assert.equal((await one("providers=fly-io-sprites&alwaysOn=1"))[0].monthly, (await one("providers=fly-io-sprites"))[0].monthly);
-	const all = await one("comparableOnly=true");
+	const all = await one("comparableOnly=true&limit=100");
 	assert.ok(all.every((r) => r.comparable) && all.length < dataset.length);
-	assert.ok((await one("")).some((r) => r.id === "agent-37" && !r.comparable && r.note));
+	assert.ok((await one("limit=100")).some((r) => r.id === "agent-37" && !r.comparable && r.note));
 });
 
 test("every tool has a title, schemas and instructions are sent", async () => {
@@ -142,4 +153,45 @@ test("every tool has a title, schemas and instructions are sent", async () => {
 	for (const t of tools) assert.ok(t.title && t.outputSchema && t.inputSchema, t.name);
 	const agents = tools.find((t) => t.name === "estimate_cost").inputSchema.properties.agents;
 	assert.deepEqual([agents.minimum, agents.maximum, agents.default, Boolean(agents.description)], [1, 10000, 10, true]);
+});
+
+test("cursors give every row once, in order, for each sort", async () => {
+	for (const sort of ["price", "name", "recordedAt"]) {
+		const paged = await everyPage(`/v1/providers?limit=7&sort=${sort}`);
+		const whole = await everyPage(`/v1/providers?limit=100&sort=${sort}`);
+		assert.deepEqual(paged.map((p) => p.id), whole.map((p) => p.id), sort);
+		assert.equal(new Set(paged.map((p) => p.id)).size, (await json("/v1/providers")).total, sort);
+	}
+	const byPrice = await everyPage("/v1/providers?limit=100");
+	const prices = byPrice.map((p) => p.hourly2vcpu4gb ?? Infinity);
+	assert.deepEqual(prices, [...prices].sort((a, b) => a - b));
+});
+
+test("cursors are stable when a row before them disappears", () => {
+	const rows = ["a", "b", "c", "d", "e"].map((id) => ({ id, n: 1 }));
+	const args = { keyOf: (r) => r.n, scope: "s", limit: 2 };
+	const first = paginate(rows, args);
+	const second = paginate(rows.filter((r) => r.id !== "a"), { ...args, cursor: first.nextCursor });
+	assert.deepEqual(second.items.map((r) => r.id), ["c", "d"]);
+	assert.throws(() => paginate(rows, { ...args, scope: "other", cursor: first.nextCursor }), /Invalid cursor/);
+});
+
+test("list filters", async () => {
+	const list = async (q) => everyPage(`/v1/providers?limit=100&${q}`);
+	assert.ok((await list("q=firecracker")).length > 0);
+	assert.ok((await list("category=browser%20sandbox")).every((p) => p.category === "browser sandbox"));
+	assert.ok((await list("billing=active%20time")).every((p) => p.billing === "active time"));
+	for (const key of ["gpu", "openSource", "selfHostable", "mcpServer"]) assert.ok((await list(`${key}=true`)).every((p) => p[key] === true), key);
+	assert.ok((await list("freeTier=true")).every((p) => p.freeTier));
+	assert.ok((await list("maxHourly=0.1")).every((p) => p.hourly2vcpu4gb <= 0.1));
+	assert.ok((await list("comparableOnly=true")).every((p) => p.comparable));
+	assert.equal((await list("region=nowhere")).length, 0);
+	for (const bad of ["limit=0", "limit=101", "sort=cost", "cursor=junk", "gpu=maybe", "category=x", "colour=red"]) assert.equal((await app.request(`/v1/providers?${bad}`)).status, 400, bad);
+});
+
+test("ETag lets a client skip an unchanged page", async () => {
+	const first = await app.request("/v1/providers");
+	assert.match(first.headers.get("cache-control"), /max-age/);
+	const again = await app.request("/v1/providers", { headers: { "if-none-match": first.headers.get("etag") } });
+	assert.equal(again.status, 304);
 });
