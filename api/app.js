@@ -3,10 +3,11 @@ import { cors } from "hono/cors";
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js";
 import { z } from "zod";
 import { byId, priced, providers, recordedAt } from "./lib/data.js";
-import { checkAll } from "./lib/check.js";
 import { rank } from "./lib/estimate.js";
 import { InputError, comparableOnly, fromQuery, parse, workloadShape } from "./lib/inputs.js";
 import { createMcpServer } from "./lib/mcp.js";
+import { startRun } from "./lib/refresh.js";
+import { statusReport } from "./lib/status.js";
 
 const view = ({ checkMode, watch, notes, ...p }) => ({ ...p, note: notes || null });
 // Priced providers first, cheapest first; the rest follow by name.
@@ -35,7 +36,7 @@ export const markdown = (origin) =>
 		"## API",
 		`- ${origin}/v1/providers (JSON; add /{id} for one)`,
 		`- ${origin}/v1/estimate?agents=10&hours=4&days=30&vcpu=2&ram=4&providers=e2b,daytona`,
-		`- ${origin}/v1/status (is each price still on its pricing page)`,
+		`- ${origin}/v1/status (results of the daily price check)`,
 		`- ${origin}/openapi.json`,
 		`- ${origin}/mcp (MCP server for Claude and ChatGPT)`,
 		"",
@@ -53,11 +54,13 @@ const openapi = (origin) => {
 		openapi: "3.1.0",
 		info: { title: "AI agent sandbox prices", version: "2.0.0" },
 		servers: [{ url: origin }],
+		components: { securitySchemes: { bearer: { type: "http", scheme: "bearer" } } },
 		paths: {
 			"/v1/providers": get("listProviders", "List sandbox providers with rates, cheapest first"),
 			"/v1/providers/{id}": get("getProvider", "One provider", [{ name: "id", in: "path", required: true, schema: { type: "string" } }]),
 			"/v1/estimate": get("estimateCost", "Monthly cost of a workload per provider", parameters),
-			"/v1/status": get("priceStatus", "Whether recorded prices are still on each pricing page"),
+			"/v1/status": get("priceStatus", "Stored results of the daily price check"),
+			"/v1/status/refresh": { post: { operationId: "startPriceCheck", summary: "Start a price check (needs a bearer token)", security: [{ bearer: [] }], responses: { 202: { description: "Started" }, 401: { description: "Unauthorized" }, 503: { description: "Not configured" } } } },
 		},
 	};
 };
@@ -86,13 +89,13 @@ const tools = (origin) => [
 	},
 	{
 		name: "price_status",
-		title: "Check recorded prices",
-		description: "Whether each recorded price text is still on the provider's pricing page. confirmed means it was found there in the check at checkedAt.",
+		title: "Stored price check results",
+		description: "Stored results of the daily price check. confirmed means the recorded quote was found on the pricing page at checkedAt; unchecked means there is no quote to look for.",
 		input: z.strictObject({}),
-		output: z.looseObject({ checkedAt: z.string(), summary: z.looseObject({}), providers: z.array(z.looseObject({ id: z.string(), status: z.string() })) }),
+		output: z.looseObject({ lastRunAt: z.string().nullable(), stale: z.boolean(), summary: z.looseObject({}), providers: z.array(z.looseObject({ id: z.string(), status: z.string() })) }),
 		run: async () => {
-			const data = await checkAll(priced);
-			return { text: `Checked ${data.checkedAt}: ${JSON.stringify(data.summary)}`, data };
+			const data = statusReport();
+			return { text: `Last run ${data.lastRunAt || "never"}${data.stale ? " (stale)" : ""}: ${JSON.stringify(data.summary)}`, data };
 		},
 	},
 ];
@@ -119,10 +122,14 @@ app.onError((e, c) => {
 	console.error(e);
 	return c.json({ error: "Internal error" }, 500);
 });
-app.get("/v1/status", async (c) => {
-	const refresh = c.req.query("refresh") === "1";
-	c.header("cache-control", refresh ? "no-store" : "public, s-maxage=3600, stale-while-revalidate=86400");
-	return c.json(await checkAll(priced, { refresh }));
+app.get("/v1/status", (c) => {
+	const report = statusReport();
+	c.header("cache-control", "public, max-age=60, s-maxage=600, stale-while-revalidate=3600");
+	return c.json({ ...report, checkedAt: report.lastRunAt });
+});
+app.post("/v1/status/refresh", async (c) => {
+	const { code, body } = await startRun(c.req.header("authorization"));
+	return c.json(body, code);
 });
 app.all("/mcp", async (c) => {
 	// Stateless: a fresh server per request, which suits serverless.

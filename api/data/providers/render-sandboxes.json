@@ -32,7 +32,7 @@
     "hourly2x4": 0.316,
     "currency": "USD",
     "unit": "per vCPU-hour and GiB-hour",
-    "sourceQuote": "$0.12 / active CPU hour 4 GB RAM $0.076/hour"
+    "sourceQuote": "2 CPU 4 GB $0.076/hour for provisioned memory $0.12 / active CPU hour"
   },
   "notes": "CPU billed on active time, memory as provisioned.",
   "comparable": true,

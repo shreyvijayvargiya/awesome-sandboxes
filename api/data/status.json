@@ -1,0 +1,1590 @@
+{
+ "run": {
+  "startedAt": "2026-12-29T16:24:24.638Z",
+  "finishedAt": "2026-12-29T16:24:29.725Z",
+  "durationMs": 5087,
+  "totals": {
+   "total": 187,
+   "confirmed": 104,
+   "changed": 0,
+   "unreachable": 0,
+   "needs_browser": 4,
+   "unchecked": 79
+  }
+ },
+ "providers": {
+  "aio-sandbox": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 1,
+   "snippet": null
+  },
+  "agent-37": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:24.850Z",
+   "httpStatus": 200,
+   "durationMs": 212,
+   "snippet": null,
+   "etag": "W/\"ed32e0b65b99f0522b732534be4e67f4\"",
+   "wanted": "4 GB 4 GB $0.0065 4 8 GB 6|$0.0065"
+  },
+  "agnt-sandbox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:24.856Z",
+   "httpStatus": 200,
+   "durationMs": 177,
+   "snippet": null,
+   "etag": "W/\"6b32e579-167ff\"",
+   "lastModified": "Mon, 28 Dec 2026 22:40:57 GMT",
+   "wanted": "remote runs from $29/mo"
+  },
+  "alibaba-cloud-agent-sandbox": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:24.861Z",
+   "httpStatus": 200,
+   "durationMs": 180,
+   "snippet": null,
+   "etag": "W/\"d620b82f3f797d71e90d61e22aafab1d\"",
+   "lastModified": "Tue, 29 Dec 2026 15:05:15 GMT",
+   "wanted": ""
+  },
+  "amazon-workspaces-for-ai-agents": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:24.872Z",
+   "httpStatus": 200,
+   "durationMs": 190,
+   "snippet": null,
+   "lastModified": "Thu, 17 Dec 2026 03:45:14 GMT",
+   "wanted": "Windows stream.standard.medium is $0.10 per hour"
+  },
+  "alibaba-cloud-agentbay": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:24.892Z",
+   "httpStatus": 200,
+   "durationMs": 31,
+   "snippet": null,
+   "etag": "W/\"d620b82f3f797d71e90d61e22aafab1d\"",
+   "lastModified": "Tue, 29 Dec 2026 15:05:15 GMT",
+   "wanted": ""
+  },
+  "amika": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:24.904Z",
+   "httpStatus": 200,
+   "durationMs": 221,
+   "snippet": null,
+   "etag": "W/\"7d4924aa9d538294f1bc5c0bcf95ef75\"",
+   "wanted": "and new products $100 / mo"
+  },
+  "aws-lambda-microvms": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "azure-container-apps-sandboxes": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "archal": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:24.950Z",
+   "httpStatus": 200,
+   "durationMs": 263,
+   "snippet": null,
+   "wanted": ""
+  },
+  "aws-bedrock-agentcore": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:24.988Z",
+   "httpStatus": 200,
+   "durationMs": 96,
+   "snippet": null,
+   "lastModified": "Thu, 17 Dec 2026 03:28:30 GMT",
+   "wanted": "microVMs v2 CPU (arm) $0.1276 per vCPU-hour (consumption) $0.0997|$0.1276|$0.0169"
+  },
+  "agentcomputer": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:24.995Z",
+   "httpStatus": 200,
+   "durationMs": 317,
+   "snippet": null,
+   "wanted": ""
+  },
+  "archil": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.025Z",
+   "httpStatus": 200,
+   "durationMs": 175,
+   "snippet": null,
+   "etag": "W/\"b5a4376e07b99476b1cb97c3e8ff2f7a\"",
+   "wanted": "hitting a wall. $10 /month"
+  },
+  "apify-ai-code-sandbox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.032Z",
+   "httpStatus": 200,
+   "durationMs": 347,
+   "snippet": null,
+   "wanted": "1 GB of RAM/hour $0.2 / CU"
+  },
+  "arker": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:25.101Z",
+   "httpStatus": 200,
+   "durationMs": 245,
+   "snippet": null,
+   "wanted": ""
+  },
+  "blockrun-modal-sandbox": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "bitrise-remote-dev-environments": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.134Z",
+   "httpStatus": 200,
+   "durationMs": 139,
+   "snippet": null,
+   "wanted": "4vCPU, 16GB RAM @3.1GHz Hobby $0.0044"
+  },
+  "baponi": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.160Z",
+   "httpStatus": 200,
+   "durationMs": 256,
+   "snippet": null,
+   "wanted": "Seats | Pro $97/mo"
+  },
+  "box-by-simular": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.175Z",
+   "httpStatus": 200,
+   "durationMs": 41,
+   "snippet": null,
+   "etag": "\"6b331b88-12de\"",
+   "lastModified": "Tue, 29 Dec 2026 02:31:36 GMT",
+   "wanted": "200 credits an hour|1,000 credits = $1"
+  },
+  "blaxel": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.194Z",
+   "httpStatus": 200,
+   "durationMs": 169,
+   "snippet": null,
+   "wanted": "count towards active CPU. $0.0000115 / GB RAM · second Snapshots storage|$0.0000115/GBRAM"
+  },
+  "baseten": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:25.199Z",
+   "httpStatus": 200,
+   "durationMs": 249,
+   "snippet": null,
+   "etag": "W/\"bu3ubitx0y51vm\"",
+   "wanted": ""
+  },
+  "anona-compute": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.216Z",
+   "httpStatus": 200,
+   "durationMs": 532,
+   "snippet": null,
+   "wanted": "$0.04 per vCPU-hour plus $0.01 per GiB-hour"
+  },
+  "blazebox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.247Z",
+   "httpStatus": 200,
+   "durationMs": 215,
+   "snippet": null,
+   "wanted": "Medium 2 vCPU 4 GiB 2 GiB $0.1492 / hour"
+  },
+  "buddy-sandboxes": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.290Z",
+   "httpStatus": 200,
+   "durationMs": 74,
+   "snippet": null,
+   "etag": "W/\"q9lidsdh4k1wnq\"",
+   "wanted": "1 seat (extra: $20 /mo"
+  },
+  "burrowbox": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "beam": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.304Z",
+   "httpStatus": 200,
+   "durationMs": 316,
+   "snippet": null,
+   "etag": "W/\"igz4dvheq940q5\"",
+   "wanted": "up to 5.7 GHz. $0.05 /hr $0.01 /hr $0.28 /hr|$0.05/hr|$0.01/hr"
+  },
+  "boxes-dev": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:25.310Z",
+   "httpStatus": 200,
+   "durationMs": 116,
+   "snippet": null,
+   "etag": "W/\"bab4353a601005e9c46643bdc42492f3\"",
+   "lastModified": "Tue, 29 Dec 2026 16:18:41 GMT",
+   "wanted": ""
+  },
+  "boxlite-cloud": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.356Z",
+   "httpStatus": 200,
+   "durationMs": 157,
+   "snippet": null,
+   "etag": "W/\"ab37ee0998657b800125ef3c55136b44\"",
+   "wanted": "$0.0504 / vCPU / hr|$0.0144 / GiB"
+  },
+  "buildfunctions": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.400Z",
+   "httpStatus": 200,
+   "durationMs": 153,
+   "snippet": null,
+   "etag": "W/\"994c76affc29055a384494836f103f73\"",
+   "wanted": "$ 0.00001667 /GB-s"
+  },
+  "boat": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.424Z",
+   "httpStatus": 200,
+   "durationMs": 323,
+   "snippet": null,
+   "etag": "\"r9tcmo0r382x1o\"",
+   "wanted": "2 vCPU · 4 GB RAM · 51 GB disk · $0.018/h"
+  },
+  "avrea-sandboxes": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.450Z",
+   "httpStatus": 200,
+   "durationMs": 578,
+   "snippet": null,
+   "lastModified": "Wed, 23 Dec 2026 12:39:11 GMT",
+   "wanted": "2 8 $0.004"
+  },
+  "boxcompute": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.456Z",
+   "httpStatus": 200,
+   "durationMs": 296,
+   "snippet": null,
+   "wanted": "hour Starter includes $40 per month"
+  },
+  "capy": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.487Z",
+   "httpStatus": 200,
+   "durationMs": 183,
+   "snippet": null,
+   "etag": "W/\"d3733d0e9eedc7f36ecf3d49c3ab52e0\"",
+   "wanted": "first week, then $20/mo"
+  },
+  "celesto-cloud": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.508Z",
+   "httpStatus": 200,
+   "durationMs": 198,
+   "snippet": null,
+   "wanted": "on Celesto Memory $13.33 / month"
+  },
+  "cloudish": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "chalk-compute": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.559Z",
+   "httpStatus": 200,
+   "durationMs": 159,
+   "snippet": null,
+   "etag": "W/\"j2ufebse5g1xcb\"",
+   "wanted": "memory Preemptible Non-preemptible CPU $0.0249 / vCPU / hr|$0.0249|$0.0080"
+  },
+  "codesandbox-sdk": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "click": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.568Z",
+   "httpStatus": 200,
+   "durationMs": 118,
+   "snippet": null,
+   "etag": "W/\"3016421eb72760beb0a59bbd8e76870b\"",
+   "wanted": "your usage grows. $199 / month"
+  },
+  "boxd": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:25.574Z",
+   "httpStatus": 200,
+   "durationMs": 399,
+   "snippet": null,
+   "wanted": ""
+  },
+  "cloud-run-sandboxes": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.599Z",
+   "httpStatus": 200,
+   "durationMs": 143,
+   "snippet": null,
+   "wanted": "CPU (per vCPU-second) $0.000018|$0.000002"
+  },
+  "claude-managed-agents": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.617Z",
+   "httpStatus": 200,
+   "durationMs": 193,
+   "snippet": null,
+   "lastModified": "Tue, 29 Dec 2026 16:22:16 GMT",
+   "wanted": "$0.08 per session-hour"
+  },
+  "collimate": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:25.661Z",
+   "httpStatus": 200,
+   "durationMs": 93,
+   "snippet": null,
+   "etag": "W/\"6a5d6040-3037\"",
+   "lastModified": "Sun, 19 Jul 2026 23:39:44 GMT",
+   "wanted": ""
+  },
+  "capsulate": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.673Z",
+   "httpStatus": 200,
+   "durationMs": 383,
+   "snippet": null,
+   "lastModified": "Tue, 29 Dec 2026 09:24:58 GMT",
+   "wanted": "Standard 2c4g 2 4 GB $0.16"
+  },
+  "cloudflare-sandbox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.726Z",
+   "httpStatus": 200,
+   "durationMs": 239,
+   "snippet": null,
+   "wanted": "GiB-second 375 vCPU-minutes/month + $0.000020 per additional vCPU-second 200|$0.000020|$0.0000025"
+  },
+  "crusoe": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:25.745Z",
+   "httpStatus": 200,
+   "durationMs": 128,
+   "snippet": null,
+   "lastModified": "Tue, 29 Dec 2026 14:17:44 GMT",
+   "wanted": ""
+  },
+  "coasty": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.771Z",
+   "httpStatus": 200,
+   "durationMs": 262,
+   "snippet": null,
+   "wanted": "on the API. $19 per month"
+  },
+  "cua": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:25.817Z",
+   "httpStatus": 200,
+   "durationMs": 156,
+   "snippet": null,
+   "etag": "W/\"6ea37540a9cced3b5076c469e8f62874\"",
+   "lastModified": "Tue, 29 Dec 2026 16:18:39 GMT",
+   "wanted": ""
+  },
+  "datalayer": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:25.820Z",
+   "httpStatus": 200,
+   "durationMs": 147,
+   "snippet": null,
+   "etag": "W/\"7d3f5873c85d92b8b45a00f116f1b7be\"",
+   "lastModified": "Tue, 29 Dec 2026 16:18:01 GMT",
+   "wanted": ""
+  },
+  "coreweave-sandboxes": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.843Z",
+   "httpStatus": 200,
+   "durationMs": 269,
+   "snippet": null,
+   "wanted": "per CPU-core / hour Price $0.128|$0.0212"
+  },
+  "deno-sandbox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.868Z",
+   "httpStatus": 200,
+   "durationMs": 97,
+   "snippet": null,
+   "wanted": "Start free Pro $20 /month"
+  },
+  "digitalocean-harness-runtime": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.914Z",
+   "httpStatus": 200,
+   "durationMs": 94,
+   "snippet": null,
+   "etag": "\"kzr1qeh1725dy9\"",
+   "wanted": "Price Billing basis CPU $0.044 per vCPU-hour Actual CPU|$0.044|$0.0095"
+  },
+  "codewire": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.930Z",
+   "httpStatus": 200,
+   "durationMs": 371,
+   "snippet": null,
+   "wanted": "SEV-SNP vCPU / hour $0.01 $0.005 $0.035 $0.055 RAM|$0.01|$0.005"
+  },
+  "daytona": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.946Z",
+   "httpStatus": 200,
+   "durationMs": 219,
+   "snippet": null,
+   "wanted": "Cortex · Apple M4 $0.0706 AMD Zen 4 ·|$0.0706|$0.0113"
+  },
+  "digitalocean-microvms": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.951Z",
+   "httpStatus": 200,
+   "durationMs": 37,
+   "snippet": null,
+   "etag": "\"17924mqnlzb751y\"",
+   "wanted": "Droplets Starting at $4 /month"
+  },
+  "docker-cloud-sandboxes": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:25.960Z",
+   "httpStatus": 200,
+   "durationMs": 92,
+   "snippet": null,
+   "wanted": "Small 2 4 GB $ 0.14 Medium 4 8 GB|$0.14"
+  },
+  "ellipsis": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:26.019Z",
+   "httpStatus": 200,
+   "durationMs": 73,
+   "snippet": null,
+   "etag": "W/\"66b33hbqk33r61\"",
+   "wanted": ""
+  },
+  "createos-sandbox": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:26.025Z",
+   "httpStatus": 200,
+   "durationMs": 426,
+   "snippet": null,
+   "wanted": ""
+  },
+  "fence": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "e2b": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:26.077Z",
+   "httpStatus": 200,
+   "durationMs": 147,
+   "snippet": null,
+   "etag": "W/\"x93ssg4tl54yj\"",
+   "wanted": "1 Hobby / Pro $0.000014/s 2 Hobby / Pro|$0.000014/s|$0.0000045/s"
+  },
+  "dedalus-labs": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:26.117Z",
+   "httpStatus": 200,
+   "durationMs": 372,
+   "snippet": null,
+   "wanted": ""
+  },
+  "floo": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:26.136Z",
+   "httpStatus": 200,
+   "durationMs": 111,
+   "snippet": null,
+   "etag": "\"c9pst6zhcf2h8v\"",
+   "wanted": ""
+  },
+  "exe-dev": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:26.145Z",
+   "httpStatus": 200,
+   "durationMs": 126,
+   "snippet": null,
+   "etag": "\"dnwsezwaj11c-trial\"",
+   "wanted": "64 128 256 512 +$0.105 / hour / pool Hourly Monthly|$0.105/hour"
+  },
+  "epho": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:26.201Z",
+   "httpStatus": 200,
+   "durationMs": 250,
+   "snippet": null,
+   "wanted": "$0.0000164 per vCPU|$0.0000053 per GiB"
+  },
+  "github-codespaces": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "github-copilot-cloud-sandboxes": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "fly-io-sprites": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:26.214Z",
+   "httpStatus": 200,
+   "durationMs": 137,
+   "snippet": null,
+   "wanted": "usage measured by cpu.stat $0.0385 /CPU-hour Memory Time Actual|$0.0385|$0.021875"
+  },
+  "gmi-cloud-agentbox": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "freestyle": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:26.235Z",
+   "httpStatus": 200,
+   "durationMs": 118,
+   "snippet": null,
+   "wanted": "Included Hour of vCPU $0.04032 200 per month Hour|$0.04032|$0.0129"
+  },
+  "depot": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:26.262Z",
+   "httpStatus": 200,
+   "durationMs": 445,
+   "snippet": null,
+   "wanted": "you use. Developer $20 per month"
+  },
+  "cerebrium": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:26.342Z",
+   "httpStatus": 200,
+   "durationMs": 986,
+   "snippet": null,
+   "wanted": ""
+  },
+  "gbox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:26.367Z",
+   "httpStatus": 200,
+   "durationMs": 231,
+   "snippet": null,
+   "lastModified": "Tue, 29 Dec 2026 03:54:50 GMT",
+   "wanted": "vCPU $0.054|$0.0144 / GiB"
+  },
+  "gravix-layer": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:26.378Z",
+   "httpStatus": 200,
+   "durationMs": 164,
+   "snippet": null,
+   "wanted": "$0.0436 per vCPU / hou|$0.0096"
+  },
+  "huawei-cloud-agentarts": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:26.424Z",
+   "httpStatus": 200,
+   "durationMs": 162,
+   "snippet": null,
+   "wanted": ""
+  },
+  "eqvps-sandboxes": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:26.467Z",
+   "httpStatus": 200,
+   "durationMs": 507,
+   "snippet": null,
+   "wanted": "$0.040 per vCPU-hour + $0.013 per GiB-hour"
+  },
+  "genspark-sb-box": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:26.498Z",
+   "httpStatus": 200,
+   "durationMs": 353,
+   "snippet": null,
+   "wanted": ""
+  },
+  "inngest-sandboxes": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:26.568Z",
+   "httpStatus": 200,
+   "durationMs": 190,
+   "snippet": null,
+   "etag": "W/\"87a0e02addf5b3a3c5300ca95410d6e8\"",
+   "wanted": "1 vCPU Compute $0.000011 $0.0396 1 GB Memory $0.000003|$0.0396|$0.0108"
+  },
+  "isorun": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "instavm": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:26.585Z",
+   "httpStatus": 200,
+   "durationMs": 118,
+   "snippet": null,
+   "etag": "\"11yrw1acp0817go\"",
+   "wanted": "Most Popular Pro $100 /mo"
+  },
+  "judge0": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "kedge": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "hyperbrowser-sandboxes": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:26.623Z",
+   "httpStatus": 200,
+   "durationMs": 281,
+   "snippet": null,
+   "etag": "W/\"349874b38a28c64e54dad6bd6408ae7a\"",
+   "wanted": "45 credits / vCPU-hour $0.045 / vCPU-hour Memory 15 credits /|$0.045/vCPU-hour|$0.015/GiB-hour"
+  },
+  "instabox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:26.627Z",
+   "httpStatus": 200,
+   "durationMs": 203,
+   "snippet": null,
+   "wanted": "Free $0, Pro $20/month"
+  },
+  "langsmith-sandboxes": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "leap0": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "gke-agent-sandbox": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:26.642Z",
+   "httpStatus": 200,
+   "durationMs": 441,
+   "snippet": null,
+   "wanted": ""
+  },
+  "islo": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:26.679Z",
+   "httpStatus": 200,
+   "durationMs": 181,
+   "snippet": null,
+   "lastModified": "Mon, 28 Dec 2026 10:38:40 GMT",
+   "wanted": "day free trial $200 / month"
+  },
+  "google-agent-platform-sandbox": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:26.707Z",
+   "httpStatus": 200,
+   "durationMs": 65,
+   "snippet": null,
+   "wanted": ""
+  },
+  "lightning-ai": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:26.743Z",
+   "httpStatus": 200,
+   "durationMs": 116,
+   "snippet": null,
+   "wanted": ""
+  },
+  "google-agent-runtime": {
+   "status": "needs_browser",
+   "checkedAt": "2026-12-29T16:24:26.786Z",
+   "httpStatus": 200,
+   "durationMs": 79,
+   "snippet": null,
+   "wanted": ""
+  },
+  "hopx": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:26.796Z",
+   "httpStatus": 200,
+   "durationMs": 561,
+   "snippet": null,
+   "wanted": ""
+  },
+  "hyperstack": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:26.820Z",
+   "httpStatus": 200,
+   "durationMs": 453,
+   "snippet": null,
+   "lastModified": "Wed, 23 Dec 2026 08:24:30 GMT",
+   "wanted": ""
+  },
+  "diploi": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:26.845Z",
+   "httpStatus": 200,
+   "durationMs": 1002,
+   "snippet": null,
+   "etag": "W/\"29e8d-1a144801880\"",
+   "lastModified": "Fri, 16 Oct 2026 11:36:48 GMT",
+   "wanted": ""
+  },
+  "manus-cloud-computer": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "keln-sandboxes": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:26.852Z",
+   "httpStatus": 200,
+   "durationMs": 267,
+   "snippet": null,
+   "etag": "W/\"b4bfb9ea9354b8b67a85055826f60379\"",
+   "lastModified": "Sun, 27 Dec 2026 06:13:19 GMT",
+   "wanted": "$0.0226 per vCPU-hour $0.0162 per GiB-hour"
+  },
+  "jarvislabs": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:26.865Z",
+   "httpStatus": 200,
+   "durationMs": 297,
+   "snippet": null,
+   "etag": "W/\"5zdon1mtcj44vy\"",
+   "wanted": ""
+  },
+  "koyeb": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:26.885Z",
+   "httpStatus": 200,
+   "durationMs": 262,
+   "snippet": null,
+   "wanted": "and capacity. Pro $ 29 /mo"
+  },
+  "linear-code": {
+   "status": "needs_browser",
+   "checkedAt": "2026-12-29T16:24:26.905Z",
+   "httpStatus": 200,
+   "durationMs": 226,
+   "snippet": null,
+   "wanted": ""
+  },
+  "lizard": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.005Z",
+   "httpStatus": 200,
+   "durationMs": 262,
+   "snippet": null,
+   "etag": "W/\"6b33ac84-509e2\"",
+   "lastModified": "Tue, 29 Dec 2026 12:50:12 GMT",
+   "wanted": "x 25 x $19 /month"
+  },
+  "microsandbox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.033Z",
+   "httpStatus": 200,
+   "durationMs": 181,
+   "snippet": null,
+   "wanted": "plans start at $20/month"
+  },
+  "machine0": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:27.038Z",
+   "httpStatus": 200,
+   "durationMs": 242,
+   "snippet": null,
+   "wanted": ""
+  },
+  "mastra-platform": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.044Z",
+   "httpStatus": 200,
+   "durationMs": 199,
+   "snippet": null,
+   "etag": "W/\"flm75mrnvobo9w\"",
+   "wanted": "Memory 360 GB-hours then $0.25 / GB-hour 720 GB-hours then $0.25|$0.25/GB-hour|$0.25/vCPU-hour"
+  },
+  "miosa": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.049Z",
+   "httpStatus": 200,
+   "durationMs": 164,
+   "snippet": null,
+   "wanted": "Free Developer Popular $20 / mo"
+  },
+  "nebius": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "mandala-computer": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.062Z",
+   "httpStatus": 200,
+   "durationMs": 242,
+   "snippet": null,
+   "lastModified": "Sat, 12 Dec 2026 13:43:38 GMT",
+   "wanted": "$0.03 per vCPU-hour + $0.015 per GB-hour"
+  },
+  "morph-cloud": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.081Z",
+   "httpStatus": 200,
+   "durationMs": 76,
+   "snippet": null,
+   "wanted": "standard MCU rate of $0.05 Tier Free Developer Popular|$0.05|1vCPU-hour+4GBRAM-hours"
+  },
+  "nvidia-openshell": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "northflank-sandboxes": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.122Z",
+   "httpStatus": 200,
+   "durationMs": 73,
+   "snippet": null,
+   "wanted": "you go Usage-based From $0.01667 per vCPU hour Deploy|$0.01667|$0.00833"
+  },
+  "google-cloud-workstations": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:27.170Z",
+   "httpStatus": 200,
+   "durationMs": 384,
+   "snippet": null,
+   "wanted": ""
+  },
+  "mosaic-sandbox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.177Z",
+   "httpStatus": 200,
+   "durationMs": 144,
+   "snippet": null,
+   "wanted": "2vCPU / 4GB RAM $0.05 per active hour"
+  },
+  "namespace": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.187Z",
+   "httpStatus": 200,
+   "durationMs": 143,
+   "snippet": null,
+   "etag": "W/\"d55a41fe10bde06e2b898ecbe91f6d83\"",
+   "lastModified": "Mon, 28 Dec 2026 16:39:31 GMT",
+   "wanted": "card required Team $ 100 per month"
+  },
+  "modal-sandboxes": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.262Z",
+   "httpStatus": 200,
+   "durationMs": 357,
+   "snippet": null,
+   "wanted": "0.125 cores per sandbox $ 0.00003942 0 . 0 0|$0.00003942|$0.00000667"
+  },
+  "offstage": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.294Z",
+   "httpStatus": 200,
+   "durationMs": 172,
+   "snippet": null,
+   "lastModified": "Tue, 29 Dec 2026 05:31:09 GMT",
+   "wanted": "Sandboxes and tasks cost $1.10 an hour"
+  },
+  "novita-agent-sandbox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.329Z",
+   "httpStatus": 200,
+   "durationMs": 267,
+   "snippet": null,
+   "lastModified": "Tue, 29 Dec 2026 14:04:17 GMT",
+   "wanted": "Configuration CPU Virtual CPU $0.03528 / vCPU / hour|$0.03528|$0.01152"
+  },
+  "ona-ex-gitpod": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:27.367Z",
+   "httpStatus": 200,
+   "durationMs": 180,
+   "snippet": null,
+   "wanted": ""
+  },
+  "modal-vm-sandboxes": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:27.382Z",
+   "httpStatus": 200,
+   "durationMs": 119,
+   "snippet": null,
+   "wanted": ""
+  },
+  "openreward": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "opensandbox-alibaba": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "microsoft-foundry-hosted-agents": {
+   "status": "needs_browser",
+   "checkedAt": "2026-12-29T16:24:27.398Z",
+   "httpStatus": 200,
+   "durationMs": 533,
+   "snippet": null,
+   "wanted": ""
+  },
+  "orgo": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.466Z",
+   "httpStatus": 200,
+   "durationMs": 84,
+   "snippet": null,
+   "etag": "W/\"c983-1a2ba6de148\"",
+   "lastModified": "Mon, 28 Dec 2026 02:14:53 GMT",
+   "wanted": "Starter plan | $29/mo"
+  },
+  "ovhcloud-gpu": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "opencomputer": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.470Z",
+   "httpStatus": 200,
+   "durationMs": 141,
+   "snippet": null,
+   "etag": "W/\"3967c0e0125ba39897802144283ef6d2\"",
+   "wanted": "first month then $200/month"
+  },
+  "openai-containers": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:27.473Z",
+   "httpStatus": 200,
+   "durationMs": 178,
+   "snippet": null,
+   "etag": "W/\"727366d6091efd50df4e7b234188844d\"",
+   "lastModified": "Tue, 29 Dec 2026 15:05:15 GMT",
+   "wanted": ""
+  },
+  "orkestr": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:27.499Z",
+   "httpStatus": 200,
+   "durationMs": 101,
+   "snippet": null,
+   "etag": "W/\"6b33c70f-366f\"",
+   "lastModified": "Tue, 29 Dec 2026 14:43:27 GMT",
+   "wanted": ""
+  },
+  "openpond": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:27.580Z",
+   "httpStatus": 200,
+   "durationMs": 213,
+   "snippet": null,
+   "wanted": ""
+  },
+  "omnara": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:27.582Z",
+   "httpStatus": 200,
+   "durationMs": 412,
+   "snippet": null,
+   "lastModified": "Mon, 21 Dec 2026 23:55:26 GMT",
+   "wanted": ""
+  },
+  "paperspace": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.584Z",
+   "httpStatus": 200,
+   "durationMs": 114,
+   "snippet": null,
+   "lastModified": "Tue, 01 Sep 2026 13:43:21 GMT",
+   "wanted": "scientists, and researchers $ 8 per month"
+  },
+  "omnirun": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:27.642Z",
+   "httpStatus": 200,
+   "durationMs": 465,
+   "snippet": null,
+   "etag": "\"7ruwipqtnx1bhq\"",
+   "wanted": ""
+  },
+  "pilldrops": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.648Z",
+   "httpStatus": 200,
+   "durationMs": 175,
+   "snippet": null,
+   "wanted": "vCPU $0.0000140 $0.0504|$0.0162"
+  },
+  "prized": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:27.728Z",
+   "httpStatus": 200,
+   "durationMs": 144,
+   "snippet": null,
+   "etag": "W/\"fb81801d9d4e7202535b3b65f46b0c4e\"",
+   "wanted": ""
+  },
+  "platinum": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.756Z",
+   "httpStatus": 200,
+   "durationMs": 257,
+   "snippet": null,
+   "etag": "W/\"de27617341e72bd17b668a09152316ea\"",
+   "wanted": "$0.0324 / vCPU·hr · $0.0108 / GiB RAM·hr"
+  },
+  "promigence": {
+   "status": "needs_browser",
+   "checkedAt": "2026-12-29T16:24:27.759Z",
+   "httpStatus": 200,
+   "durationMs": 116,
+   "snippet": null,
+   "etag": "W/\"729ef7c666ff3addf1291982a76e1bbe\"",
+   "lastModified": "Thu, 24 Dec 2026 20:13:04 GMT",
+   "wanted": ""
+  },
+  "prime-intellect-sandboxes": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:27.784Z",
+   "httpStatus": 200,
+   "durationMs": 202,
+   "snippet": null,
+   "lastModified": "Tue, 29 Dec 2026 01:52:45 GMT",
+   "wanted": ""
+  },
+  "quave-one": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.816Z",
+   "httpStatus": 200,
+   "durationMs": 168,
+   "snippet": null,
+   "etag": "\"cqycirkcia2p29\"",
+   "wanted": "credits. Starts at $399 /month"
+  },
+  "pandastack": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.834Z",
+   "httpStatus": 200,
+   "durationMs": 368,
+   "snippet": null,
+   "wanted": "included · each vCPU $0.054 an hour · memory|$0.054|$0.0162"
+  },
+  "railway-sandboxes": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.841Z",
+   "httpStatus": 200,
+   "durationMs": 84,
+   "snippet": null,
+   "wanted": "$0.000926 per vCPU|$0.000463 per GB-minute"
+  },
+  "replicas": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.917Z",
+   "httpStatus": 200,
+   "durationMs": 133,
+   "snippet": null,
+   "etag": "W/\"qyfverzmbe4eld\"",
+   "wanted": "/min after Developer $50/mo"
+  },
+  "quiet-robot": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:27.962Z",
+   "httpStatus": 200,
+   "durationMs": 234,
+   "snippet": null,
+   "etag": "W/\"1d94759db045bd7d2b381d5bb45832d0\"",
+   "wanted": "Eco, 2 vCPU, 4 GB $0.09"
+  },
+  "runpod": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:27.980Z",
+   "httpStatus": 200,
+   "durationMs": 139,
+   "snippet": null,
+   "lastModified": "Sat, 26 Dec 2026 23:35:04 GMT",
+   "wanted": ""
+  },
+  "oblien": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.025Z",
+   "httpStatus": 200,
+   "durationMs": 944,
+   "snippet": null,
+   "wanted": "use one slot. $5 / month"
+  },
+  "amp-orbs": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.033Z",
+   "httpStatus": 200,
+   "durationMs": 3349,
+   "snippet": null,
+   "wanted": "Gigawatt Teams Enterprise $20/mo"
+  },
+  "rivet": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.042Z",
+   "httpStatus": 200,
+   "durationMs": 208,
+   "snippet": null,
+   "wanted": "Get Started Hobby $18 /mo"
+  },
+  "runta": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.082Z",
+   "httpStatus": 200,
+   "durationMs": 165,
+   "snippet": null,
+   "wanted": "own cloud home $30 /month"
+  },
+  "runtime": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.150Z",
+   "httpStatus": 200,
+   "durationMs": 188,
+   "snippet": null,
+   "wanted": "building and launching. $25 / month"
+  },
+  "sail": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.163Z",
+   "httpStatus": 200,
+   "durationMs": 183,
+   "snippet": null,
+   "etag": "W/\"20386ef4044f2c0e6d9370ad649fc919\"",
+   "wanted": "teams getting started $5 / month"
+  },
+  "render-sandboxes": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.179Z",
+   "httpStatus": 200,
+   "durationMs": 420,
+   "snippet": null,
+   "etag": "\"11xfeatl0i0ewif\"",
+   "wanted": "2 CPU 4 GB $0.076/hour for provisioned memory $0.12 / active CPU hour"
+  },
+  "shardflux": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "shellbox": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "sandbox-router": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:28.183Z",
+   "httpStatus": 200,
+   "durationMs": 150,
+   "snippet": null,
+   "etag": "W/\"sodma3ge2r49bu\"",
+   "wanted": ""
+  },
+  "sandbox0": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.198Z",
+   "httpStatus": 200,
+   "durationMs": 156,
+   "snippet": null,
+   "wanted": "Hobby $0; Pro $150/month"
+  },
+  "replicate": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:28.211Z",
+   "httpStatus": 200,
+   "durationMs": 395,
+   "snippet": null,
+   "wanted": ""
+  },
+  "sendblue-sandboxes": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.263Z",
+   "httpStatus": 200,
+   "durationMs": 113,
+   "snippet": null,
+   "etag": "W/\"af8ee404b3e2498095332bf16a4ef7f4\"",
+   "lastModified": "Tue, 29 Dec 2026 05:29:31 GMT",
+   "wanted": "$0.33 per awake-hour"
+  },
+  "sandbox-as-a-service": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:28.272Z",
+   "httpStatus": 200,
+   "durationMs": 247,
+   "snippet": null,
+   "etag": "W/\"3d23-ZFzJ+ejtjZJkpR+EL8jokI34V1Y\"",
+   "wanted": ""
+  },
+  "sealos-devbox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.337Z",
+   "httpStatus": 200,
+   "durationMs": 255,
+   "snippet": null,
+   "wanted": "New user price $7 / month"
+  },
+  "stateset-sandbox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.350Z",
+   "httpStatus": 200,
+   "durationMs": 87,
+   "snippet": null,
+   "etag": "\"9pmgdm1o0b2zkb\"",
+   "wanted": "Pro Most Popular $49 /month"
+  },
+  "shelter41": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.367Z",
+   "httpStatus": 200,
+   "durationMs": 187,
+   "snippet": null,
+   "wanted": "Small 2 / 4 GiB $0.25"
+  },
+  "starsling": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.378Z",
+   "httpStatus": 200,
+   "durationMs": 167,
+   "snippet": null,
+   "etag": "W/\"93f1b27849e8bda10742312036428c09\"",
+   "lastModified": "Tue, 29 Dec 2026 16:18:41 GMT",
+   "wanted": "billed min Save $124.00 per month"
+  },
+  "naive": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.391Z",
+   "httpStatus": 200,
+   "durationMs": 1353,
+   "snippet": null,
+   "lastModified": "Tue, 29 Dec 2026 10:25:01 GMT",
+   "wanted": "paid plan: Standard $20/mo"
+  },
+  "solari": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.396Z",
+   "httpStatus": 200,
+   "durationMs": 198,
+   "snippet": null,
+   "etag": "\"3223141776aba29a3b952a38b692d9f2\"",
+   "lastModified": "Tue, 29 Dec 2026 14:11:40 GMT",
+   "wanted": "started free Starter $20 / month"
+  },
+  "sf-compute": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:28.435Z",
+   "httpStatus": 200,
+   "durationMs": 272,
+   "snippet": null,
+   "wanted": ""
+  },
+  "superhq-nanite": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.500Z",
+   "httpStatus": 200,
+   "durationMs": 228,
+   "snippet": null,
+   "wanted": "$0.072 per vCPU hour|$0.0432 per GB hour"
+  },
+  "tangle-sandbox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.556Z",
+   "httpStatus": 200,
+   "durationMs": 189,
+   "snippet": null,
+   "wanted": "Dedicated cores $0.0313 per vCPU-hour|$0.007051"
+  },
+  "tensorlake": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:28.574Z",
+   "httpStatus": 200,
+   "durationMs": 178,
+   "snippet": null,
+   "etag": "W/\"e9e4f9683dadbc948c8b95dc805ccb47\"",
+   "wanted": ""
+  },
+  "ucloud-agent-sandbox": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "testmu-embody": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.588Z",
+   "httpStatus": 200,
+   "durationMs": 153,
+   "snippet": null,
+   "lastModified": "Tue, 29 Dec 2026 15:37:06 GMT",
+   "wanted": "CLI KaneAI Starter $19 /month"
+  },
+  "smol-machines": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:28.592Z",
+   "httpStatus": 200,
+   "durationMs": 409,
+   "snippet": null,
+   "wanted": ""
+  },
+  "tama": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:28.634Z",
+   "httpStatus": 200,
+   "durationMs": 284,
+   "snippet": null,
+   "etag": "W/\"b20663386690fab60e7b923e24b52d99\"",
+   "lastModified": "Thu, 03 Sep 2026 21:03:12 GMT",
+   "wanted": ""
+  },
+  "thunder-compute": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.679Z",
+   "httpStatus": 200,
+   "durationMs": 179,
+   "snippet": null,
+   "wanted": "vCPU $0.051 /vCPU-hr|$0.016 /GiB-hr"
+  },
+  "together-code-sandbox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.697Z",
+   "httpStatus": 200,
+   "durationMs": 141,
+   "snippet": null,
+   "lastModified": "Tue, 29 Dec 2026 08:01:41 GMT",
+   "wanted": "costs Price/Hour Per vCPU $0.0446 Per GiB RAM $0.0149|$0.0446|$0.0149"
+  },
+  "superserve": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.706Z",
+   "httpStatus": 200,
+   "durationMs": 369,
+   "snippet": null,
+   "etag": "W/\"f50gsjoch01pgm\"",
+   "wanted": "while sandboxes are running. $0.0504 / hour Memory [|$0.0504|$0.0162"
+  },
+  "unikraft-cloud": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.725Z",
+   "httpStatus": 200,
+   "durationMs": 151,
+   "snippet": null,
+   "etag": "\"dnrc8ibboidc1whl-gzip\"",
+   "lastModified": "Tue, 22 Dec 2026 14:40:33 GMT",
+   "wanted": "a full team. $ 39 / month"
+  },
+  "upstash-box": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.734Z",
+   "httpStatus": 200,
+   "durationMs": 142,
+   "snippet": null,
+   "etag": "W/\"61d589240517049c3e704a7f3e5048a4\"",
+   "wanted": "PAYG Medium PAYG Large $ 0.10 per active CPU hour Pay for active time|$0.10peractiveCPUhour"
+  },
+  "unsandbox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.785Z",
+   "httpStatus": 200,
+   "durationMs": 197,
+   "snippet": null,
+   "wanted": "2 vCPU 4 GiB $0.18"
+  },
+  "verda": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:28.820Z",
+   "httpStatus": 200,
+   "durationMs": 141,
+   "snippet": null,
+   "lastModified": "Tue, 29 Dec 2026 16:22:15 GMT",
+   "wanted": ""
+  },
+  "webcontainers": {
+   "status": "unchecked",
+   "checkedAt": null,
+   "httpStatus": null,
+   "durationMs": 0,
+   "snippet": null
+  },
+  "vers": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.897Z",
+   "httpStatus": 200,
+   "durationMs": 200,
+   "snippet": null,
+   "wanted": "$0.04/vCPU-hr + $0.01/GiB-hr"
+  },
+  "vercel-sandbox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:28.927Z",
+   "httpStatus": 200,
+   "durationMs": 293,
+   "snippet": null,
+   "etag": "W/\"fb335f5b60e7cacb7fff305f39d8f118\"",
+   "wanted": "Active CPU 5 hours/month $0.128/hour $0.128/hour Sandbox Provisioned Memory|$0.128/hour|$0.0212/GB-hour"
+  },
+  "tenki": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:28.937Z",
+   "httpStatus": 200,
+   "durationMs": 546,
+   "snippet": null,
+   "wanted": ""
+  },
+  "voidrun": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:29.017Z",
+   "httpStatus": 200,
+   "durationMs": 311,
+   "snippet": null,
+   "wanted": ""
+  },
+  "windmill": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:29.062Z",
+   "httpStatus": 200,
+   "durationMs": 242,
+   "snippet": null,
+   "wanted": "seat Enterprise from $ 120 /mo"
+  },
+  "zipbox": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:29.075Z",
+   "httpStatus": 200,
+   "durationMs": 178,
+   "snippet": null,
+   "wanted": ""
+  },
+  "zo-computer": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:29.107Z",
+   "httpStatus": 200,
+   "durationMs": 180,
+   "snippet": null,
+   "etag": "W/\"235b47c054c1cff6b5945cf3700cc9e8\"",
+   "wanted": "and small teams. $30 / month"
+  },
+  "tencent-cloud-agent-runtime": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:29.184Z",
+   "httpStatus": 200,
+   "durationMs": 806,
+   "snippet": null,
+   "wanted": ""
+  },
+  "watasu-sandboxes": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:29.359Z",
+   "httpStatus": 200,
+   "durationMs": 625,
+   "snippet": null,
+   "etag": "\"b07eab6f1522b0ec90420b6a7a24a78353ced8d5\"",
+   "wanted": "€0.000020 per vCPU-second|€0.000004 per GiB-second"
+  },
+  "tencent-cloud-studio": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:29.548Z",
+   "httpStatus": 200,
+   "durationMs": 364,
+   "snippet": null,
+   "wanted": ""
+  },
+  "ppio-agent-sandbox": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:29.602Z",
+   "httpStatus": 200,
+   "durationMs": 2022,
+   "snippet": null,
+   "wanted": ""
+  },
+  "wbx-sandbox": {
+   "status": "confirmed",
+   "checkedAt": "2026-12-29T16:24:29.606Z",
+   "httpStatus": 200,
+   "durationMs": 822,
+   "snippet": null,
+   "wanted": "$0.038 $0.013 $0.128"
+  },
+  "volcano-engine-agentkit": {
+   "status": "unchecked",
+   "checkedAt": "2026-12-29T16:24:29.725Z",
+   "httpStatus": 200,
+   "durationMs": 1000,
+   "snippet": null,
+   "wanted": ""
+  }
+ }
+}

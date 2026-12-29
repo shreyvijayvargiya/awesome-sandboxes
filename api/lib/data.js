@@ -1,5 +1,6 @@
 /* Reads the built dataset. Requests only ever read this; nothing is fetched here. */
 import data from "../data/providers.json" with { type: "json" };
+import status from "../data/status.json" with { type: "json" };
 import { hourly, hourlyPrice } from "./estimate.js";
 
 /** ECB euro reference rate used to show euro prices in USD. */
@@ -15,6 +16,6 @@ const withUsd = (p) => {
 };
 
 export const recordedAt = data.recordedAt;
-export const providers = data.providers.map(withUsd);
+export const providers = data.providers.map(withUsd).map((p) => ({ ...p, lastCheckedAt: status.providers[p.id]?.checkedAt ?? p.lastCheckedAt }));
 export const priced = providers.filter((p) => p.rate);
 export const byId = new Map(providers.map((p) => [p.id, p]));

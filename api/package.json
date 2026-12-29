@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "node dev.js",
     "test": "node scripts/build.js --check && node --test",
-    "check": "node cli.js",
+    "check": "node scripts/check.js",
     "build": "node scripts/build.js"
   },
   "engines": {

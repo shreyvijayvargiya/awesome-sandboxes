@@ -2,7 +2,9 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { app } from "./app.js";
 import { priced as dataset } from "./lib/data.js";
-import { checkProvider, found, normalize } from "./lib/check.js";
+import { checkProvider, found, newChanges, normalize, runChecks } from "./lib/check.js";
+import { startRun } from "./lib/refresh.js";
+import { statusReport } from "./lib/status.js";
 
 const json = async (path) => (await app.request(path)).json();
 
@@ -12,12 +14,57 @@ test("price matching ignores markup but not extra digits", () => {
 	assert.ok(!found(normalize("$0.0504 / hour"), "$0.05"));
 });
 
-test("a missing price is reported, never rewritten", async () => {
-	const p = dataset[0];
-	const r = await checkProvider(p, async () => new Response("<p>$9</p>"));
-	assert.equal(r.status, "changed");
-	assert.deepEqual(r.missing, [p.pricing.sourceQuote, ...p.watch]);
-	assert.equal((await checkProvider(p, async () => new Response("", { status: 403 }))).status, "unreachable");
+const page = (body, status = 200) => async () => new Response(status === 304 ? null : body, { status, headers: { etag: "v1" } });
+const sample = { id: "x", name: "X", pricingUrl: "https://x.test/pricing", checkMode: "http", pricing: { sourceQuote: "$0.05 per hour" }, watch: [] };
+const fast = { backoff: 1 };
+const long = (s) => `<p>${"filler ".repeat(100)}</p>${s}`;
+
+test("checker statuses, and a changed price is reported without being rewritten", async () => {
+	const run = async (fetcher, p = sample, previous) => checkProvider(p, previous, { ...fast, fetcher });
+	const ok = await run(page("<b>$0.05</b> per hour"));
+	assert.deepEqual([ok.status, ok.httpStatus, ok.snippet], ["confirmed", 200, null]);
+	const changed = await run(page(long("now $0.09 per hour")));
+	assert.equal(changed.status, "changed");
+	assert.match(changed.snippet, /\$0\.09/);
+	assert.equal((await run(page("<div id=app></div>"))).status, "needs_browser");
+	assert.equal((await run(page("", 404))).status, "unreachable");
+	assert.equal((await run(page(""), { ...sample, pricingUrl: null })).status, "unchecked");
+	assert.equal((await run(page("", 304), sample, ok)).status, "confirmed");
+	const found_ = newChanges([sample], { x: ok }, { x: changed });
+	assert.deepEqual([found_.length, found_[0].recordedQuote], [1, "$0.05 per hour"]);
+	assert.equal(newChanges([sample], { x: changed }, { x: changed }).length, 0);
+});
+
+test("checker retries server errors and takes one page per host at a time", async () => {
+	let calls = 0;
+	const flaky = async () => new Response("$0.05 per hour", { status: ++calls < 3 ? 503 : 200 });
+	assert.equal((await checkProvider(sample, {}, { ...fast, fetcher: flaky })).status, "confirmed");
+	assert.equal(calls, 3);
+	let live = 0;
+	let most = 0;
+	const slow = async () => {
+		most = Math.max(most, ++live);
+		await new Promise((r) => setTimeout(r, 5));
+		live -= 1;
+		return new Response("$0.05 per hour");
+	};
+	const { run } = await runChecks([sample, { ...sample, id: "y" }, { ...sample, id: "z" }], {}, { ...fast, fetcher: slow });
+	assert.equal(most, 1);
+	assert.equal(run.totals.confirmed, 3);
+});
+
+test("status is read from storage and goes stale after 36 hours", async () => {
+	const fresh = statusReport(Date.parse(statusReport().lastRunAt) + 3600e3);
+	assert.equal(fresh.stale, false);
+	assert.equal(statusReport(Date.parse(fresh.lastRunAt) + 37 * 3600e3).stale, true);
+	assert.equal(fresh.providers.length, fresh.summary.total);
+});
+
+test("refresh needs both secrets and the right token", async () => {
+	const env = { REFRESH_TOKEN: "secret", GITHUB_DISPATCH_TOKEN: "gh" };
+	assert.equal((await startRun("Bearer secret", { env: {} })).code, 503);
+	assert.equal((await startRun("Bearer wrong", { env })).code, 401);
+	assert.equal((await startRun("Bearer secret", { env, fetcher: async () => new Response(null, { status: 204 }) })).code, 202);
 });
 
 test("providers have unique ids, https sources and positive prices", async () => {
